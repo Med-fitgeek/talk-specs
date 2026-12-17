@@ -25,3 +25,7 @@ Le Worker `apps/api` (Hono) utilise Workers AI, Workers KV et des secrets, et do
 - Un seul fichier de configuration, compris par tous les outils actuels du projet.
 - Si Cloudflare arrête Wrangler, une migration sera à faire. `cf migrate --dry-run` donne son périmètre.
 - **Réexamen** quand le premier de ces événements se produit : le pool Vitest pour Workers documente la prise en charge de `cloudflare.config.ts`, Cloudflare annonce une date de fin de support de Wrangler, ou le jalon 5 est terminé.
+
+## Note du 2026-12-17 (T0.4)
+
+`@cloudflare/vitest-pool-workers` 0.23.0 n'accepte que Vitest 4, alors que le dépôt de code utilise Vitest 5. Les routes du Worker sont donc testées sous Node, avec Hono et un fournisseur `SpeechToText` simulé. Le pool reviendra quand il prendra en charge Vitest 5. Le reste de la décision ne change pas.
