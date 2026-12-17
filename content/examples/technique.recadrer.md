@@ -12,7 +12,7 @@ whenToUse:
   - Quand la question repose sur un critère qui vous désavantage (le prix, la rapidité, un détail).
   - Quand l'autre réduit un sujet large à un seul aspect.
 whenToAvoid:
-  - Quand la question est légitime et appelle une réponse directe : recadrer passe alors pour une esquive.
+  - "Quand la question est légitime et appelle une réponse directe : recadrer passe alors pour une esquive."
   - Plusieurs fois de suite face à la même personne.
 examples:
   - register: pro-assertif

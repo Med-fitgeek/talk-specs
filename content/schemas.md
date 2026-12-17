@@ -6,6 +6,21 @@ Ces schémas sont la référence pour `packages/shared` dans le dépôt de code.
 
 Un élément = un fichier Markdown dans `content/<kind>/<slug>.md`. L'en-tête YAML porte les champs structurés, le corps Markdown porte les explications longues si besoin.
 
+## Validation au build
+
+Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le build au premier problème, en les listant tous :
+
+- en-tête YAML présent et lisible, sans clé en double ;
+- champs conformes aux schémas ci-dessous, sans champ inconnu (une faute de frappe dans un nom de champ casse le build) ;
+- `id` égal à `<kind>.<nom du fichier>`, fichier rangé dans le dossier de son `kind` ;
+- chaque clé de `sources` présente dans `content/SOURCES.md` ;
+- chaque technique citée par un scénario existe, et elle est validée si le scénario l'est ;
+- pour un cadre, `example.parts` reprend exactement les clés des étapes.
+
+Seuls les éléments `validated` sont embarqués dans l'app.
+
+En YAML, une valeur qui contient « : » (espace avant les deux-points, comme en français) doit être entre guillemets, sinon elle est lue comme une clé.
+
 ## Éléments communs
 
 ```ts
@@ -148,11 +163,15 @@ export const ProductionEvaluation = z.object({
 
 ## Transcription
 
+Sortie de `POST /transcribe`. Les temps sont en millisecondes entières depuis le début de l'enregistrement.
+
 ```ts
 export const Transcript = z.object({
   text: z.string(),
-  words: z.array(z.object({ word: z.string(), start: z.number(), end: z.number() })),
-  durationSec: z.number(),
-  provider: z.string(),
+  words: z.array(z.object({ word: z.string(), startMs: z.number().int(), endMs: z.number().int() })),
+  durationMs: z.number().int().nullable(),
+  language: z.string().nullable(),
 });
 ```
+
+Le fournisseur n'est pas renvoyé au client : il est fixé côté serveur derrière l'interface `SpeechToText`.

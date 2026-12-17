@@ -34,6 +34,7 @@ talk/
 │   └── api/                 Hono sur Cloudflare Workers
 ├── packages/
 │   ├── shared/              Schémas Zod, types, constantes de rubriques
+│   ├── corpus/              Chargement et validation du corpus au build (Node)
 │   ├── engine/              Moteur pédagogique pur (sans UI ni I/O)
 │   └── prompts/             Prompts versionnés, exemples d'ancrage, tests
 ├── content/                 Corpus (Markdown + frontmatter YAML), SOURCES.md
@@ -48,6 +49,7 @@ talk/
 | Paquet | Responsabilité | Dépend de |
 |---|---|---|
 | `shared` | Schémas Zod partagés (corpus, évaluations, requêtes API), types | rien |
+| `corpus` | Lecture de `content/`, validation au build, module `virtual:corpus` pour l'app. Outil de build, jamais embarqué. | `shared` |
 | `engine` | Planification FSRS, composition de session, calcul des mesures, niveaux et déblocages, règles d'acquisition. Fonctions pures, entièrement testées. | `shared`, `ts-fsrs` |
 | `prompts` | Gabarits de prompts versionnés, exemples d'ancrage, jeux de tests d'évaluation | `shared` |
 | `web` | UI, stockage Dexie, enregistrement audio, synthèse vocale, service worker | `shared`, `engine` |
