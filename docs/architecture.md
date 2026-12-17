@@ -106,19 +106,19 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | Champ | Type | Note |
 |---|---|---|
 | sessionId | string \| null | null en mode libre |
-| exerciseType | ExerciseType | |
+| exerciseType | ExerciseType | `flash-drill` au jalon 1, la liste grandit avec les formats |
 | itemIds | string[] | éléments du corpus concernés |
 | prompt | object | situation, consigne, contraintes |
 | answerMode | "text" \| "voice" | |
 | answerText | string | transcription corrigée ou texte |
 | transcript | object \| null | mots horodatés |
 | metrics | { latencyMs, wordsPerMinute, ... } | |
-| evaluation | object | sortie validée de l'évaluateur |
+| evaluation | object \| null | sortie validée de l'évaluateur, null tant qu'elle attend le réseau |
 | selfEvaluation | object \| null | |
 | disputed | boolean | marquée « injuste » |
 | promptVersion | string | par exemple `repartie-drill@3` |
 | rubricVersion | string | par exemple `repartie-v1` |
-| model | string | identifiant du modèle utilisé |
+| model | string \| null | identifiant du modèle utilisé, null sans évaluation |
 
 ### Session
 | Champ | Type | Note |

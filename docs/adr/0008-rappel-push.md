@@ -28,5 +28,5 @@ F-52 demande une notification push quotidienne à l'heure choisie, y compris sur
 
 - Le serveur garde une donnée par appareil : l'adresse d'abonnement, qui identifie le navigateur auprès d'Apple ou de Google, et l'heure du rappel. Aucun contenu d'exercice. L'export et l'effacement (F-04) devront aussi désactiver le rappel.
 - Le rappel n'est pas lié au profil local : chaque appareil qui l'active a le sien.
-- L'heure choisie est gardée dans `localStorage` jusqu'à l'arrivée du profil Dexie (T1.3).
+- L'heure choisie est gardée dans le profil local (`Profile.reminderTime`) depuis T1.3.
 - La réception réelle ne se teste que sur l'appareil cible, PWA installée : Chrome sans fenêtre refuse l'abonnement push.
