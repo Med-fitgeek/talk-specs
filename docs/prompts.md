@@ -11,17 +11,17 @@ Les prompts sont du code : versionnés, relus, testés. Ils vivent dans `package
 ## Organisation
 
 ```
-packages/prompts/
-├── repartie-drill/
-│   ├── prompt.ts          gabarit, version, schéma de sortie
-│   ├── anchors/           exemples notés de référence (YAML)
-│   └── prompt.test.ts     tests sur les ancrages
-├── repartie-evaluate/
-├── joute/
-├── structuration-evaluate/
-├── production-evaluate/
-└── anonymize/
+packages/prompts/src/
+├── types.ts                    BuiltPrompt : système, tour utilisateur, schéma de sortie, contrôles
+└── repartie-evaluate/
+    ├── prompt.ts               gabarit et version (repartie-evaluate@1)
+    ├── rubric.ts               rubrique transcrite, comparée à docs/rubrics/ par un test
+    ├── anchors.ts              exemples notés par l'utilisateur
+    └── *.test.ts               tests sans appel réseau
+apps/api/src/prompt-tests/      tests d'ancrage contre l'API réelle (`pnpm test:prompts`)
 ```
+
+Les ancrages sont écrits en TypeScript plutôt qu'en YAML : le Worker les embarque sans analyseur. Les tests d'ancrage vivent dans `apps/api` pour passer par le même client, le même modèle et la même forme de requête que la production.
 
 ## Règles
 
@@ -37,6 +37,8 @@ packages/prompts/
 ## Tests
 
 - **Ancrages** : pour chaque prompt d'évaluation, un jeu de réponses déjà notées (validées par l'utilisateur). Le test vérifie que chaque note est à 1 point près de la note de référence, et que l'écart moyen reste sous un seuil (0,5 par défaut).
+- **Calibration et test séparés** : chaque ancrage sert soit à calibrer (montré dans le prompt), soit à tester (jamais montré). Noter le modèle sur des exemples qu'il a sous les yeux ne prouverait rien.
+- **Notes proposées** : Claude peut proposer des notes (`gradedBy: "claude-proposal"`) pour accélérer la relecture. Le prompt les ignore et le test d'ancrage refuse de tourner tant qu'il en reste.
 - **Contestations** : une tentative marquée « injuste » dans l'app peut être exportée en nouvel ancrage, après correction de la note.
 - **Exécution** : les tests de prompts appellent l'API réelle. Ils ne tournent pas à chaque commit, mais avant toute fusion qui touche `packages/prompts` ou change de modèle.
 - **Générateurs** : pour les prompts de génération, le test vérifie la validité du schéma et des règles simples (registre respecté, longueur, absence de nom propre).

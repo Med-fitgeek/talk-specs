@@ -77,4 +77,4 @@ Le schéma exact est défini dans [content/schemas.md](../../content/schemas.md)
 
 ## Exemples d'ancrage
 
-À compléter dans le dépôt de code (`prompts/repartie/anchors/`) : au moins un exemple noté par niveau et par critère, validé par l'utilisateur. Ces exemples servent à la fois au prompt (calibration) et aux tests de non-régression.
+Dans le dépôt de code, `packages/prompts/src/repartie-evaluate/anchors.ts` : des exemples notés par l'utilisateur. Une partie calibre le prompt (au moins un par niveau de Ton et d'Effet), l'autre sert aux tests de non-régression et n'est jamais montrée au modèle. Voir [prompts.md](../prompts.md).
