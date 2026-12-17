@@ -1,0 +1,180 @@
+# Architecture
+
+## Vue d'ensemble
+
+```
+┌───────────────────────────── Appareil ─────────────────────────────┐
+│  PWA React (apps/web)                                              │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐  │
+│  │ UI (modules, │  │ Moteur       │  │ Stockage local           │  │
+│  │ session,     │─▶│ pédagogique  │─▶│ Dexie / IndexedDB        │  │
+│  │ progression) │  │ (FSRS, compo-│  │ profil, tentatives, FSRS │  │
+│  └──────────────┘  │ sition, mesu-│  └──────────────────────────┘  │
+│         │          │ res, niveaux)│                                │
+│         │          └──────────────┘   Corpus embarqué au build     │
+│         │ audio / texte                                            │
+└─────────┼──────────────────────────────────────────────────────────┘
+          ▼
+┌──────────── Cloudflare Worker (apps/api, Hono) ─────────────┐
+│  Auth par jeton d'app · quota journalier · plafond mensuel  │
+│  /transcribe  ─▶ Workers AI whisper-large-v3-turbo          │
+│  /evaluate    ─▶ API Anthropic (Sonnet), streaming          │
+│  /generate    ─▶ API Anthropic (Haiku)                      │
+│  /joute       ─▶ API Anthropic (Sonnet), streaming          │
+│  Validation Zod des entrées et des sorties                  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+## Monorepo (dépôt `talk`)
+
+```
+talk/
+├── apps/
+│   ├── web/                 React, Vite, vite-plugin-pwa, Dexie
+│   └── api/                 Hono sur Cloudflare Workers
+├── packages/
+│   ├── shared/              Schémas Zod, types, constantes de rubriques
+│   ├── engine/              Moteur pédagogique pur (sans UI ni I/O)
+│   └── prompts/             Prompts versionnés, exemples d'ancrage, tests
+├── content/                 Corpus (Markdown + frontmatter YAML), SOURCES.md
+├── docs/                    Copie des specs utiles au code (ou lien vers talk-specs)
+├── .claude/skills/          Skills du projet
+├── CLAUDE.md
+└── CONTEXT.md
+```
+
+### Responsabilités
+
+| Paquet | Responsabilité | Dépend de |
+|---|---|---|
+| `shared` | Schémas Zod partagés (corpus, évaluations, requêtes API), types | rien |
+| `engine` | Planification FSRS, composition de session, calcul des mesures, niveaux et déblocages, règles d'acquisition. Fonctions pures, entièrement testées. | `shared`, `ts-fsrs` |
+| `prompts` | Gabarits de prompts versionnés, exemples d'ancrage, jeux de tests d'évaluation | `shared` |
+| `web` | UI, stockage Dexie, enregistrement audio, synthèse vocale, service worker | `shared`, `engine` |
+| `api` | Proxy sécurisé vers Anthropic et Workers AI, quotas, validation | `shared`, `prompts` |
+
+Le moteur pédagogique est un module profond : une interface petite (`composeSession`, `recordAttempt`, `nextReviews`, `computeProgress`) qui cache la complexité (FSRS, règles de niveaux, entrelacement). C'est la partie la plus testée du projet.
+
+## Interfaces remplaçables
+
+Les fournisseurs externes passent par des interfaces, pour pouvoir changer sans toucher au reste :
+
+| Interface | Implémentation v1 | Alternatives |
+|---|---|---|
+| `SpeechToText` (côté api) | Workers AI `whisper-large-v3-turbo` | Groq Whisper, Mistral Voxtral |
+| `TextToSpeech` (côté web) | `speechSynthesis` du navigateur | Piper ou Kokoro dans le navigateur |
+| `LlmClient` (côté api) | SDK Anthropic | autre modèle Claude, autre fournisseur |
+| `Store` (côté web) | Dexie | synchronisation distante (v2) |
+
+## Modèle de données (IndexedDB)
+
+Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updatedAt`.
+
+### Profile
+| Champ | Type | Note |
+|---|---|---|
+| displayName | string | |
+| sessionMinutes | 10 \| 15 | |
+| reminderTime | string \| null | « HH:mm » |
+| defaultAnswerMode | "text" \| "voice" | |
+| opponentVoice | boolean | synthèse vocale en joute |
+| levels | Record<ModuleId, number> | niveau courant par module |
+| privacyAcknowledgedAt | Date \| null | |
+
+### ContentItem (corpus, embarqué au build, lecture seule)
+| Champ | Type | Note |
+|---|---|---|
+| id | string | identifiant stable, par exemple `technique.recadrer` |
+| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" | |
+| module | ModuleId | |
+| level | number | niveau de la roadmap |
+| version | number | incrémenté à chaque modification de fond |
+| data | selon `kind` | voir [content/schemas.md](../content/schemas.md) |
+
+### ReviewState
+| Champ | Type | Note |
+|---|---|---|
+| itemId | string | |
+| cardType | string | par exemple `definition-to-word` |
+| fsrs | objet FSRS | état sérialisé de `ts-fsrs` |
+| status | "new" \| "learning" \| "recognized" \| "acquired" | |
+| validProductions | Date[] | jours des productions valides |
+
+### Attempt
+| Champ | Type | Note |
+|---|---|---|
+| sessionId | string \| null | null en mode libre |
+| exerciseType | ExerciseType | |
+| itemIds | string[] | éléments du corpus concernés |
+| prompt | object | situation, consigne, contraintes |
+| answerMode | "text" \| "voice" | |
+| answerText | string | transcription corrigée ou texte |
+| transcript | object \| null | mots horodatés |
+| metrics | { latencyMs, wordsPerMinute, ... } | |
+| evaluation | object | sortie validée de l'évaluateur |
+| selfEvaluation | object \| null | |
+| disputed | boolean | marquée « injuste » |
+| promptVersion | string | par exemple `repartie-drill@3` |
+| rubricVersion | string | par exemple `repartie-v1` |
+| model | string | identifiant du modèle utilisé |
+
+### Session
+| Champ | Type | Note |
+|---|---|---|
+| kind | "daily" \| "weekend" \| "free" \| "assessment" | |
+| plan | object | étapes prévues |
+| startedAt, endedAt | Date | |
+| attemptIds | string[] | |
+
+### EscalierEntry
+| Champ | Type | Note |
+|---|---|---|
+| context | string | anonymisé |
+| theirLine | string | |
+| myLine | string \| null | |
+| wishedLine | string \| null | |
+| register | Register | |
+| variants | object[] | scénarios générés |
+| anonymizedAt | Date | |
+
+### Assessment
+| Champ | Type | Note |
+|---|---|---|
+| kind | "baseline" \| "monthly" | |
+| attemptIds | string[] | |
+| scores | object | agrégats par indicateur |
+
+## API du Worker
+
+| Route | Entrée | Sortie | Modèle |
+|---|---|---|---|
+| `POST /transcribe` | audio (webm/mp4), langue | mots horodatés, texte | Whisper sur Workers AI |
+| `POST /generate` | type d'exercice, éléments du corpus, niveau, registre | situation(s) validée(s) | Haiku |
+| `POST /evaluate` | type d'exercice, consigne, réponse, mesures, version de rubrique | évaluation validée (streaming) | Sonnet |
+| `POST /joute` | personnage, historique, réponse | réplique (streaming), puis debrief au dernier tour | Sonnet |
+| `POST /anonymize` | texte du carnet | proposition anonymisée | Haiku |
+| `GET /budget` | | consommation du mois | |
+
+Règles communes :
+
+- Entrées et sorties validées par les schémas de `shared`.
+- Le Worker n'enregistre ni l'audio ni les textes. Les journaux ne contiennent que des métadonnées (route, durée, jetons consommés).
+- Le corpus nécessaire à un appel est envoyé par le client (il est embarqué dans l'app), pour que le Worker reste sans état.
+- Mise en cache des générations de situations par clé (type, éléments, niveau) dans Workers KV, pour réduire le coût.
+
+## Hors-ligne
+
+- Le service worker met en cache l'app et le corpus.
+- Fonctionnent hors-ligne : révisions espacées (cartes à réponse fermée), consultation des fiches, historique, progression.
+- Les cartes qui demandent une évaluation par Claude sont mises en file et évaluées au retour du réseau, ou remplacées par une carte fermée.
+- Une réserve de situations de drill déjà générées est stockée localement pour permettre des drills hors-ligne, avec évaluation différée.
+
+## Tests
+
+| Niveau | Cible | Outil |
+|---|---|---|
+| Unitaires | `engine`, schémas, calcul des mesures | Vitest |
+| Prompts | Évaluations sur les exemples d'ancrage, écart toléré | Vitest + appels réels, lancés à la demande |
+| Composants | Écrans clés | Vitest + Testing Library |
+| De bout en bout | Parcours session, installation PWA | Playwright |
+| Manuel | Enregistrement audio et notifications sur l'appareil cible, PWA installée | Liste de contrôle par jalon |

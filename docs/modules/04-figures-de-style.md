@@ -1,0 +1,49 @@
+# Module 4 : Figures de style
+
+**Priorité** : moyenne. Version légère dans le MVP.
+
+## Objectif
+
+Reconnaître les figures de style, puis savoir en produire à l'oral pour rendre un propos plus vivant et plus mémorable. L'accent porte sur les figures utiles en conversation et en argumentation, pas sur l'analyse littéraire.
+
+## Familles et figures du lot de départ
+
+| Famille | Figures |
+|---|---|
+| Analogie | comparaison, métaphore, personnification, allégorie |
+| Insistance | anaphore, accumulation, gradation, répétition, hyperbole |
+| Atténuation | litote, euphémisme |
+| Opposition | antithèse, oxymore, chiasme, paradoxe |
+| Substitution | métonymie, synecdoque, périphrase |
+| Construction | question rhétorique, parallélisme, ellipse, prétérition |
+| Ironie et jeu | ironie, antiphrase, zeugme, calembour |
+
+Chaque élément (`figure`) contient : nom, définition, effet produit, usage à l'oral, deux exemples classiques et deux exemples de conversation, confusions fréquentes.
+
+## Formats d'exercice
+
+| Format | Description | MVP |
+|---|---|---|
+| Carte reconnaissance | Un exemple, nommer la figure | Oui |
+| Carte définition | Une figure, donner sa définition et son effet | Oui |
+| Production guidée | Produire une figure imposée sur un sujet donné | Oui |
+| Figure en repartie | Drill de repartie qui impose une figure (hyperbole, antithèse, question rhétorique) | v2 |
+| Chasse aux figures | Un texte ou discours court, repérer toutes les figures | v2 |
+
+## Statuts
+
+Identiques au module Vocabulaire : nouveau, en apprentissage, reconnu, acquis (produit correctement deux fois à des jours différents).
+
+## Roadmap par niveaux
+
+| Niveau | Contenu |
+|---|---|
+| 1 | Analogie et insistance (reconnaître) |
+| 2 | Opposition et atténuation (reconnaître) |
+| 3 | Production des figures des niveaux 1 et 2 |
+| 4 | Substitution, construction, ironie et jeu |
+| 5 | Figures en repartie et en prise de parole structurée |
+
+## Évaluation
+
+Rubrique : [rubrics/production.md](../rubrics/production.md).

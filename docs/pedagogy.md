@@ -1,0 +1,80 @@
+# Pédagogie
+
+Ce document fixe les méthodes d'apprentissage de Talk et les règles que tout exercice doit respecter. Il fait autorité : en cas de conflit avec une autre spec, il l'emporte, sauf décision contraire consignée dans un ADR.
+
+## Méthodes retenues
+
+| Méthode | Ce qu'elle dit | Application dans Talk |
+|---|---|---|
+| Répétition espacée | On retient mieux en révisant juste avant d'oublier, à intervalles croissants. | Algorithme FSRS (bibliothèque `ts-fsrs`) pour tous les éléments mémorisables : mots, figures, techniques, cadres. |
+| Pratique de rappel | Se forcer à produire la réponse ancre mieux que relire. | La réponse est toujours produite avant d'être montrée. Pas de mode « lecture seule » dans les révisions. |
+| Pratique délibérée | Progresser demande un objectif précis, un effort à la limite de ses capacités et un feedback immédiat. | Un exercice = un sous-objectif nommé. Difficulté ajustée au niveau. Feedback juste après la réponse. |
+| Entrelacement | Mélanger les types de problèmes améliore la capacité à choisir la bonne stratégie. | La session du jour mélange modules et formats au lieu d'enchaîner un bloc par module. |
+| Transfert en production | Reconnaître n'est pas savoir utiliser. | Un mot, une figure ou une technique n'est « acquis » qu'après un emploi correct dans une production libre. |
+| Feedback par rubrique | Un feedback utile dit quoi améliorer et comment. | Chaque évaluation suit une rubrique publiée ([rubrics/](rubrics/)), critère par critère, avec un exemple de meilleure réponse. |
+| Auto-évaluation | Savoir juger sa propre performance est une compétence à part. | Auto-évaluation optionnelle sur la même rubrique. L'écart avec l'évaluation de Claude est suivi. |
+| Ancrage dans le vécu | On apprend mieux sur des situations qui nous concernent. | Carnet de l'esprit de l'escalier : les situations réelles deviennent des drills. |
+
+## Règles de conception d'un exercice
+
+Un type d'exercice n'est accepté que s'il respecte toutes ces règles. Le skill `new-exercise-type` les vérifie.
+
+1. **Objectif unique et nommé** : l'exercice déclare le sous-objectif travaillé (par exemple « appliquer la technique *recadrer* sous 15 secondes »).
+2. **Production avant correction** : l'apprenant répond avant de voir une réponse modèle.
+3. **Feedback immédiat et explicite** : rubrique détaillée, au moins une piste d'amélioration concrète, une ou plusieurs réponses modèles.
+4. **Contrainte réaliste** : les exercices de repartie et de structuration ont un chronomètre. La pression fait partie de l'entraînement.
+5. **Traçabilité** : chaque tentative enregistre la version du prompt et de la rubrique utilisées, pour que les progrès restent comparables.
+6. **Alimentation de la planification** : le résultat met à jour l'état de répétition espacée des éléments concernés.
+7. **Durée bornée** : un exercice tient en moins de 3 minutes, une joute en moins de 6.
+8. **Contenu sourcé** : la théorie vient du corpus validé, jamais d'une génération libre.
+
+## Composition d'une session quotidienne
+
+La session est composée automatiquement pour durer 10 à 15 minutes :
+
+1. **Échauffement** (2 à 3 min) : révisions espacées dues, toutes catégories mélangées.
+2. **Production** (3 à 4 min) : un exercice de structuration ou d'emploi de vocabulaire et de figures.
+3. **Repartie** (4 à 6 min) : plusieurs drills éclairs, ou une joute, ou un drill tiré du carnet.
+4. **Clôture** (1 min) : résumé, un point fort, un point à travailler.
+
+Règles de composition :
+
+- Les révisions dues passent en premier, plafonnées pour ne pas manger la session.
+- Les éléments récemment ratés reviennent plus vite dans les drills de production.
+- Une nouvelle notion au maximum par session.
+- Le week-end, une session longue (30 min) propose des joutes et un cadre de structuration plus exigeant.
+- Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques.
+
+## Mesure des progrès
+
+### Test de départ
+
+Fait au premier lancement, en 15 à 20 minutes :
+
+- 5 drills éclairs de repartie (registres variés), évalués sur la rubrique.
+- 2 prises de parole de 60 secondes sur un sujet imposé, évaluées sur la rubrique de structuration.
+- Un test de vocabulaire actif : produire un mot plus précis pour 10 phrases.
+- Un test de reconnaissance de 10 figures de style.
+
+### Indicateurs suivis
+
+| Indicateur | Source | Disponible |
+|---|---|---|
+| Score moyen par critère de repartie | Évaluations | MVP |
+| Délai avant la première parole | Horodatage de la transcription, ou première frappe à l'écrit | MVP |
+| Débit (mots par minute) | Transcription | MVP |
+| Score de structure | Évaluations PREP | MVP |
+| Vocabulaire actif (éléments employés correctement) | Évaluations de production | MVP |
+| Rétention (taux de réussite en révision) | FSRS | MVP |
+| Écart entre auto-évaluation et évaluation de Claude | Évaluations | MVP |
+| Régularité (série de jours, sessions par semaine) | Sessions | MVP |
+| Pauses et tics de langage | Transcription horodatée | v2 |
+
+### Bilan mensuel
+
+Toutes les 4 semaines, l'app propose de refaire un test équivalent au test de départ (contenu différent, même structure et mêmes rubriques). Le tableau de progression compare les bilans entre eux.
+
+## Limites connues
+
+- L'évaluation par un LLM est bruitée. On la stabilise avec des rubriques précises, des exemples d'ancrage et des tests de non-régression ([prompts.md](prompts.md)), et on regarde les tendances plutôt que les notes isolées.
+- La transcription efface une partie des hésitations. Les métriques d'oral qui en dépendent sont des estimations.

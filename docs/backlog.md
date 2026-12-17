@@ -1,0 +1,78 @@
+# Backlog du MVP
+
+Découpage en jalons. Chaque jalon se termine sur une version utilisable au quotidien. Les identifiants `F-xx` renvoient au [PRD](PRD.md). Chaque ticket commence par une passe du skill `grilling` si sa conception n'est pas évidente.
+
+## Jalon 0 : Fondations et levée des risques
+
+Objectif : prouver sur l'appareil cible que les points risqués fonctionnent.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T0.1 | Monorepo pnpm, TypeScript strict, Vitest, lint, hook de pré-commit (schémas et tests) | `pnpm test` passe sur un dépôt vide de logique |
+| T0.2 | Copie des skills, `CLAUDE.md` et `CONTEXT.md` adaptés au dépôt de code | Les skills sont listés dans Claude Code |
+| T0.3 | PWA minimale installable (F-01) | Installée sur l'appareil cible |
+| T0.4 | Enregistrement audio dans la PWA installée, envoi au Worker, transcription Whisper (F-11, F-12) | Une phrase dite sur l'appareil revient transcrite avec horodatage |
+| T0.5 | Worker Hono : jeton d'app, quota journalier, plafond mensuel, route `/evaluate` en streaming (NF-02, NF-03) | Un appel au-delà du quota est refusé proprement |
+| T0.6 | Notification push sur la PWA installée (F-52) | Une notification de test arrive à l'heure prévue |
+
+## Jalon 1 : Premier drill de repartie
+
+Objectif : faire chaque jour des drills éclairs réels.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T1.1 | Schémas Zod du corpus et validation au build (ADR 0005) | Un élément invalide casse le build |
+| T1.2 | Corpus : 5 techniques du niveau 1, 30 scénarios pro assertif, validés | Éléments en `validated` |
+| T1.3 | Stockage Dexie : Profile, Attempt (F-03) | Les tentatives survivent à un redémarrage |
+| T1.4 | Prompt `repartie-evaluate@1`, rubrique `repartie-v1`, 15 ancrages notés par l'utilisateur | Tests d'ancrage au vert |
+| T1.5 | Écran drill éclair : situation, chrono, réponse texte ou voix, mesures (F-10, F-13, F-20) | Un drill complet en moins de 1 min |
+| T1.6 | Écran de feedback : rubrique détaillée, réponses modèles, auto-évaluation optionnelle (F-60, F-61) | Affichage en streaming en moins de 4 s (NF-01) |
+| T1.7 | Avertissement de confidentialité (F-05) | Affiché au premier lancement et dans les champs libres |
+
+## Jalon 2 : Moteur pédagogique et révisions
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T2.1 | `engine` : FSRS, statuts d'éléments, règle d'acquisition (TDD) | Couverture complète des règles de [pedagogy.md](pedagogy.md) |
+| T2.2 | Cartes de révision des techniques (F-22) | Révisions dues présentées chaque jour |
+| T2.3 | Corpus : 150 mots et 25 figures validés (F-42) | Éléments en `validated` |
+| T2.4 | Révisions et production pour vocabulaire et figures, prompt `production-evaluate@1` (F-40, F-41) | Un élément passe à « acquis » après deux productions valides |
+| T2.5 | Hors-ligne : révisions fermées et consultation sans réseau (F-02) | Mode avion : une session de révision complète |
+
+## Jalon 3 : Structuration PREP
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T3.1 | Fiche et cartes PREP (F-30) | |
+| T3.2 | Exercice PREP chronométré, prompt `structuration-evaluate@1`, ancrages (F-31) | Découpage par étape affiché |
+| T3.3 | Drills PREP express en repartie (F-32) | |
+
+## Jalon 4 : Session du jour et progression
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T4.1 | Composition de session dans `engine` (F-50) | Session de 10 ou 15 min générée selon les règles |
+| T4.2 | Mode libre (F-51), série de jours (F-53) | |
+| T4.3 | Test de départ et bilan mensuel (F-54) | Résultats stockés en `Assessment` |
+| T4.4 | Tableau de progression et historique (F-55, F-56) | Tous les indicateurs MVP affichés |
+| T4.5 | Export, import, effacement (F-04) | Aller-retour export puis import sans perte |
+
+## Jalon 5 : Joute et carnet
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T5.1 | Corpus : 7 personnages validés | |
+| T5.2 | Joute : tours chronométrés, prompt `joute@1`, debrief (F-21) | Une joute de 4 tours en moins de 6 min |
+| T5.3 | Voix de l'adversaire avec `speechSynthesis` (F-14) | Désactivable dans le profil |
+| T5.4 | Carnet : saisie, anonymisation, génération de variantes (F-23) | Une situation réelle devient trois drills |
+| T5.5 | Registres et déblocage des niveaux de repartie (F-24) | |
+| T5.6 | Contestation d'une évaluation et export en ancrage (F-62) | |
+
+## Après le MVP
+
+- Calibrer les seuils de niveaux après deux semaines d'usage.
+- Cadres de structuration 2 à 9.
+- Module Aisance orale : pauses, tics, exercices dédiés.
+- Voix de synthèse plus naturelle (Piper ou Kokoro).
+- Synchronisation entre appareils.
+- Anglais.
