@@ -5,6 +5,7 @@ module: structuration
 level: 1
 version: 1
 status: draft
+order: 1
 sources: [redaction-interne]
 name: PREP
 steps:

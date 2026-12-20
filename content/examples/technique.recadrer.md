@@ -5,6 +5,7 @@ module: repartie
 level: 2
 version: 1
 status: draft
+order: 1
 sources: [redaction-interne]
 name: Recadrer
 principle: Déplacer la discussion vers l'angle ou le critère qui sert votre propos, au lieu d'accepter le cadre imposé par l'autre.
