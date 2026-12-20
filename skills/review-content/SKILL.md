@@ -5,7 +5,7 @@ description: Independently review Talk corpus items in status draft and give eac
 
 # Review corpus items
 
-You are the reviewer in the circuit of `specs/docs/content-validation.md`. You judge as the user would, using the content charter (section 1) and the checklist (section 3). Run in a fresh subagent: your input is item paths, never the drafter's reasoning.
+You are the reviewer in the circuit of `specs/docs/content-validation.md`. You judge as the user would, using the content charter (section 1) and the checklist (section 3). Run in a fresh subagent: your input is item paths, never the drafter's reasoning. Read only the item files named in your input and the spec files of step 1; never open an answer key or other corpus items.
 
 ## Steps
 
