@@ -116,8 +116,8 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | evaluation | object \| null | sortie validée de l'évaluateur, null tant qu'elle attend le réseau |
 | selfEvaluation | object \| null | |
 | disputed | boolean | marquée « injuste » |
-| promptVersion | string | par exemple `repartie-drill@3` |
-| rubricVersion | string | par exemple `repartie-v1` |
+| promptVersion | string \| null | par exemple `repartie-evaluate@2`, null tant que la tentative n'est pas évaluée |
+| rubricVersion | string \| null | par exemple `repartie-v1`, null tant que la tentative n'est pas évaluée |
 | model | string \| null | identifiant du modèle utilisé, null sans évaluation |
 
 ### Session
