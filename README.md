@@ -71,4 +71,4 @@ React, Vite et `vite-plugin-pwa` côté client, Dexie (IndexedDB) pour le stocka
 
 ## Confidentialité
 
-Le texte et l'audio saisis partent vers Cloudflare (transcription) et Anthropic (évaluation). L'app rappelle de ne jamais saisir de données confidentielles d'Evertrust ou de clients, ni de noms réels. Si l'app sert un jour dans un cadre professionnel, son usage est à faire valider par l'équipe Compliance.
+Le texte et l'audio saisis partent vers Cloudflare (transcription) et Anthropic (évaluation). L'app rappelle de ne jamais saisir de données confidentielles de son employeur ou de ses clients, ni de noms réels. Talk ne conserve ni l'audio ni les textes côté serveur. Si l'app sert un jour dans un cadre professionnel, son usage est à faire valider par l'équipe Compliance de l'employeur.
