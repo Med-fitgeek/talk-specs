@@ -38,7 +38,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 | TC.1 | Champs `validatedBy` et `validatedAt` dans le schéma du corpus (requis si `validated`, les 35 éléments existants passent à `user`) ; valeur `agent-consensus` pour `gradedBy` ; la validation au build rapporte les comptes par `validatedBy` | `pnpm check` au vert, 35 éléments `user` |
 | TC.2 | Copier les skills `review-content` et `grade-anchors`, mettre à jour `write-content` et `edit-prompt` depuis `specs/skills/` | Skills listés dans Claude Code |
 | TC.3 | Jeu de test du relecteur : copies d'éléments validés avec erreurs introduites (au moins 12 cas, 6 types d'erreur) et quelques éléments corrects ; le relecteur tourne en sous-agent Claude Code (pas d'appel API), un script calcule détection et faux refus à partir de ses rapports | Détection ≥ 90 %, faux refus ≤ 10 % ([content-validation.md](content-validation.md), section 5) |
-| TC.4 | Contrôle d'accord des notateurs sur les 16 ancrages de l'utilisateur, en sous-agents Claude Code (pas d'appel API) | Accord ≥ 90 % à 1 point près, aucun écart de 2 points sur Ton ou Effet |
+| TC.4 | Contrôle d'accord des notateurs sur les 15 ancrages de l'utilisateur, en sous-agents Claude Code (pas d'appel API) | Accord ≥ 90 % à 1 point près, aucun écart de 2 points sur Ton ou Effet |
 | TC.5 | Commande `pnpm content:audit` : tire l'échantillon d'audit d'un lot (10 % des éléments `agent`, 20 % des ancrages `agent-consensus`) et produit une fiche d'audit à remplir | Fiche générée pour un lot de test |
 
 ## Jalon 2 : Moteur pédagogique et révisions
@@ -47,7 +47,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 |---|---|---|
 | T2.1 | `engine` : FSRS, statuts d'éléments, règle d'acquisition (TDD) | Couverture complète des règles de [pedagogy.md](pedagogy.md) |
 | T2.2 | Cartes de révision des techniques (F-22) | Révisions dues présentées chaque jour |
-| T2.3 | Corpus : 150 mots et 25 figures validés (F-42) | Éléments en `validated` |
+| T2.3 | Corpus : 150 mots et 25 figures validés (F-42). Prérequis : jeu de test du relecteur étendu aux mots et aux figures (dont « mauvaise figure »), contrôle repassé | Éléments en `validated` |
 | T2.4 | Révisions et production pour vocabulaire et figures, prompt `production-evaluate@1` (F-40, F-41) | Un élément passe à « acquis » après deux productions valides |
 | T2.5 | Hors-ligne : révisions fermées et consultation sans réseau (F-02) | Mode avion : une session de révision complète |
 

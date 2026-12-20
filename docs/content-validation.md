@@ -73,13 +73,13 @@ Les ancrages fixent le niveau d'exigence des évaluations. Ils restent la partie
 
 Les agents ne sont crus que s'ils ont prouvé qu'ils jugent comme l'utilisateur.
 
-- **Notateurs d'ancrages** : avant le premier usage, puis à chaque changement de modèle, les deux notateurs notent à l'aveugle les ancrages déjà notés par l'utilisateur (le jeu de référence, aujourd'hui 16 ancrages). Exigence : note retenue à 1 point près de celle de l'utilisateur sur au moins 90 % des critères, et aucun écart de 2 points ou plus sur Ton ou Effet. Sinon, on révise le skill avant de l'utiliser.
-- **Relecteur du corpus** : un jeu de test contient des copies d'éléments validés dans lesquelles on a introduit des erreurs connues (faux sens, mauvaise figure, registre décalé, nom réel, exemple copié, technique confondue). Exigence : au moins 90 % des erreurs détectées (`fix` ou `escalate`), et aucun élément correct refusé à tort sur plus de 10 % des cas.
+- **Notateurs d'ancrages** : avant le premier usage, puis à chaque changement de modèle, les deux notateurs notent à l'aveugle les ancrages déjà notés par l'utilisateur (le jeu de référence, aujourd'hui 15 ancrages). Les notateurs ne reçoivent que les entrées collées dans leur consigne et n'ouvrent aucun fichier du dépôt : sinon ils pourraient lire les notes de l'utilisateur et le contrôle ne prouverait rien. Exigence : note retenue à 1 point près de celle de l'utilisateur sur au moins 90 % des critères, et aucun écart de 2 points ou plus sur Ton ou Effet. Sinon, on révise le skill avant de l'utiliser.
+- **Relecteur du corpus** : un jeu de test, qui couvre chaque type d'élément avant d'en valider un lot (mots et figures inclus avant T2.3), contient des copies d'éléments validés dans lesquelles on a introduit des erreurs connues (faux sens, mauvaise figure, registre décalé, nom réel, exemple copié, technique confondue). Exigence : au moins 90 % des erreurs détectées (`fix` ou `escalate`), et aucun élément correct refusé à tort sur plus de 10 % des cas.
 - **Audit continu** : si l'audit d'un lot trouve plus d'une erreur sur 10 éléments audités, le lot entier repasse en relecture et la liste de contrôle est durcie avant le lot suivant.
 
 ## 6. Traçabilité
 
 - Champ `validatedBy: "user" | "agent"` et `validatedAt` sur chaque élément validé. Les 35 éléments existants sont `user`.
-- `gradedBy: "user" | "agent-consensus" | "claude-proposal"` sur chaque ancrage. Les 16 ancrages existants sont `user`.
+- `gradedBy: "user" | "agent-consensus" | "claude-proposal"` et `gradedAt` (date de notation, qui délimite les lots à auditer) sur chaque ancrage. Les 15 ancrages existants sont `user`.
 - Rapports de relecture et de notation commités dans `content/reviews/` (corpus) et `packages/prompts/src/<prompt>/grading/` (ancrages).
 - Les résultats des audits sont notés dans le rapport du lot.
