@@ -101,6 +101,7 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | fsrs | objet FSRS | état sérialisé de `ts-fsrs` |
 | status | "new" \| "learning" \| "recognized" \| "acquired" | |
 | validProductions | Date[] | jours des productions valides |
+| firstReviewedAt | Date \| null | première présentation de la carte, null tant qu'elle est nouvelle (ADR 0010) |
 
 ### Attempt
 | Champ | Type | Note |
