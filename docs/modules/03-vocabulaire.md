@@ -37,8 +37,10 @@ Chaque élément contient : forme, définition, registre, synonymes et nuances, 
 
 1. **Nouveau** : pas encore vu.
 2. **En apprentissage** : en révision espacée.
-3. **Reconnu** : réussi en révision.
-4. **Acquis** : employé correctement en production libre au moins deux fois, à des jours différents.
+3. **Reconnu** : réussi en révision un jour (heure de Paris) postérieur à sa première présentation. Un échec en révision le fait redescendre en apprentissage.
+4. **Acquis** : employé correctement en production libre au moins deux fois, à des jours différents. Ce statut ne redescend pas, mais les cartes de l'élément restent planifiées.
+
+Règles détaillées : [ADR 0010](../adr/0010-repetition-espacee.md).
 
 ## Roadmap par niveaux
 
