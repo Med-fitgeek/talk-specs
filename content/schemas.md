@@ -138,6 +138,19 @@ export const RepartieEvaluation = z.object({
   privacyFlag: z.boolean(), // vrai si la réponse semble contenir une donnée confidentielle
 });
 
+// Auto-évaluation (F-61), saisie avant de voir l'évaluation de Claude.
+// "rapidite" est mesurée, donc jamais auto-évaluée ; "technique" seulement si une technique est imposée.
+export const RepartieSelfEvaluation = z.object({
+  rubricVersion: z.literal("repartie-v1"),
+  scores: z.object({
+    pertinence: Score,
+    ton: Score,
+    concision: Score,
+    effet: Score,
+    technique: Score.optional(),
+  }),
+});
+
 export const StructurationEvaluation = z.object({
   rubricVersion: z.literal("structuration-v1"),
   criteria: z.object({
