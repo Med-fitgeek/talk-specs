@@ -47,6 +47,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 |---|---|---|
 | T2.1 | `engine` : FSRS, statuts d'éléments, règle d'acquisition (TDD) | Couverture complète des règles de [pedagogy.md](pedagogy.md) |
 | T2.2 | Cartes de révision des techniques (F-22) | Révisions dues présentées chaque jour |
+| T2.2b | Page Techniques : catalogue consultable par niveau, fiche complète, statut de chaque technique (F-22) | Toutes les techniques débloquées consultables hors-ligne |
 | T2.3 | Corpus : 150 mots et 25 figures validés (F-42). Prérequis : jeu de test du relecteur étendu aux mots et aux figures (dont « mauvaise figure »), contrôle repassé | Éléments en `validated` |
 | T2.4 | Révisions et production pour vocabulaire et figures, prompt `production-evaluate@1` (F-40, F-41) | Un élément passe à « acquis » après deux productions valides |
 | T2.5 | Hors-ligne : révisions fermées et consultation sans réseau (F-02) | Mode avion : une session de révision complète |

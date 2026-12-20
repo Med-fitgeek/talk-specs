@@ -34,6 +34,7 @@ const Base = z.object({
   id: z.string().regex(/^[a-z]+\.[a-z0-9-]+$/), // ex. "technique.recadrer"
   module: ModuleId,
   level: z.number().int().min(1),
+  order: z.number().int().min(1).optional(), // ordre d'introduction dans le niveau ; requis pour technique et framework, unique par module et niveau
   version: z.number().int().min(1),
   status: ContentStatus,
   validatedBy: z.enum(["user", "agent"]).optional(), // requis quand status = validated, interdit sinon (ADR 0009)
