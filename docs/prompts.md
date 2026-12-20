@@ -44,6 +44,17 @@ Les ancrages sont écrits en TypeScript plutôt qu'en YAML : le Worker les embar
 - **Rapport versionné** : chaque passage réel des tests d'un prompt écrit un résumé commité dans `packages/prompts/src/<prompt>/reports/<prompt>@<N>.md` : date, modèle, écart moyen par critère, ancrages hors tolérance. On garde ainsi la trace de la calibration de chaque version.
 - **Générateurs** : pour les prompts de génération, le test vérifie la validité du schéma et des règles simples (registre respecté, longueur, absence de nom propre).
 
+## Économie des crédits API
+
+Les crédits Anthropic sont limités : chaque appel réel doit être justifié.
+
+1. **Claude Code d'abord** : la relecture du corpus (`review-content`) et la double notation des ancrages (`grade-anchors`) tournent comme sous-agents dans Claude Code, sur l'abonnement, jamais par un script qui appelle l'API. Seuls les tests qui vérifient le prompt de production (`pnpm test:prompts`) et l'app elle-même consomment des crédits API.
+2. **Itérer sur un échantillon** : pendant la mise au point d'un prompt, lancer un sous-ensemble (3 à 5 ancrages). Le jeu complet tourne une seule fois, juste avant le merge.
+3. **Batch API** pour les passages complets non interactifs (tests d'ancrage) : environ moitié prix, le délai ne compte pas.
+4. **Prompt caching** systématique (règle 8) et **cache des situations générées** (Workers KV).
+5. **Pas d'appel réel dans les tests automatiques** : fournisseurs factices et réponses enregistrées ; le hook de pré-commit et la CI n'appellent jamais l'API.
+6. **Coût dans chaque rapport** : tout ticket qui a consommé des crédits indique le montant ; au-delà de 1 $ pour un ticket, demander avant de continuer.
+
 ## Gabarit d'un prompt d'évaluation
 
 ```
