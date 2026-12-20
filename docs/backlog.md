@@ -24,7 +24,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T1.1 | Schémas Zod du corpus et validation au build (ADR 0005) | Un élément invalide casse le build |
 | T1.2 | Corpus : 5 techniques du niveau 1, 30 scénarios pro assertif, validés | Éléments en `validated` |
 | T1.3 | Stockage Dexie : Profile, Attempt (F-03) | Les tentatives survivent à un redémarrage |
-| T1.4 | Prompt `repartie-evaluate@1`, rubrique `repartie-v1`, 15 ancrages notés par l'utilisateur | Tests d'ancrage au vert |
+| T1.4 | Prompt `repartie-evaluate` (livré en @2), rubrique `repartie-v1`, au moins 15 ancrages notés par l'utilisateur | Tests d'ancrage au vert |
 | T1.5 | Écran drill éclair : situation, chrono, réponse texte ou voix, mesures (F-10, F-13, F-20) | Un drill complet en moins de 1 min |
 | T1.6 | Écran de feedback : rubrique détaillée, réponses modèles, auto-évaluation optionnelle (F-60, F-61) | Affichage en streaming en moins de 4 s (NF-01) |
 | T1.7 | Avertissement de confidentialité (F-05) | Affiché au premier lancement et dans les champs libres |

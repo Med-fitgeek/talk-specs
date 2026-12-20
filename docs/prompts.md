@@ -41,6 +41,7 @@ Les ancrages sont écrits en TypeScript plutôt qu'en YAML : le Worker les embar
 - **Notes proposées** : Claude peut proposer des notes (`gradedBy: "claude-proposal"`) pour accélérer la relecture. Le prompt les ignore et le test d'ancrage refuse de tourner tant qu'il en reste.
 - **Contestations** : une tentative marquée « injuste » dans l'app peut être exportée en nouvel ancrage, après correction de la note.
 - **Exécution** : les tests de prompts appellent l'API réelle. Ils ne tournent pas à chaque commit, mais avant toute fusion qui touche `packages/prompts` ou change de modèle.
+- **Rapport versionné** : chaque passage réel des tests d'un prompt écrit un résumé commité dans `packages/prompts/<prompt>/reports/<prompt>@<N>.md` : date, modèle, écart moyen par critère, ancrages hors tolérance. On garde ainsi la trace de la calibration de chaque version.
 - **Générateurs** : pour les prompts de génération, le test vérifie la validité du schéma et des règles simples (registre respecté, longueur, absence de nom propre).
 
 ## Gabarit d'un prompt d'évaluation
