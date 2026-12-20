@@ -29,6 +29,18 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T1.6 | Écran de feedback : rubrique détaillée, réponses modèles, auto-évaluation optionnelle (F-60, F-61) | Affichage en streaming en moins de 4 s (NF-01) |
 | T1.7 | Avertissement de confidentialité (F-05) | Affiché au premier lancement et dans les champs libres |
 
+## Circuit de validation du contenu (ADR 0009)
+
+À faire avant les gros lots de contenu de T2.3, juste après le jalon 1.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| TC.1 | Champs `validatedBy` et `validatedAt` dans le schéma du corpus (requis si `validated`, les 35 éléments existants passent à `user`) ; valeur `agent-consensus` pour `gradedBy` ; la validation au build rapporte les comptes par `validatedBy` | `pnpm check` au vert, 35 éléments `user` |
+| TC.2 | Copier les skills `review-content` et `grade-anchors`, mettre à jour `write-content` et `edit-prompt` depuis `specs/skills/` | Skills listés dans Claude Code |
+| TC.3 | Jeu de test du relecteur : copies d'éléments validés avec erreurs introduites (au moins 12 cas, 6 types d'erreur) et quelques éléments corrects ; commande qui lance le relecteur et calcule détection et faux refus | Détection ≥ 90 %, faux refus ≤ 10 % ([content-validation.md](content-validation.md), section 5) |
+| TC.4 | Contrôle d'accord des notateurs sur les 16 ancrages de l'utilisateur | Accord ≥ 90 % à 1 point près, aucun écart de 2 points sur Ton ou Effet |
+| TC.5 | Commande `pnpm content:audit` : tire l'échantillon d'audit d'un lot (10 % des éléments `agent`, 20 % des ancrages `agent-consensus`) et produit une fiche d'audit à remplir | Fiche générée pour un lot de test |
+
 ## Jalon 2 : Moteur pédagogique et révisions
 
 | Ticket | Contenu | Fait quand |

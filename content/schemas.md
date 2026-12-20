@@ -36,6 +36,8 @@ const Base = z.object({
   level: z.number().int().min(1),
   version: z.number().int().min(1),
   status: ContentStatus,
+  validatedBy: z.enum(["user", "agent"]).optional(), // requis quand status = validated (ADR 0009)
+  validatedAt: z.string().date().optional(),
   sources: z.array(z.string()).default([]), // clés de content/SOURCES.md
 });
 ```

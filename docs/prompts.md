@@ -36,9 +36,9 @@ Les ancrages sont écrits en TypeScript plutôt qu'en YAML : le Worker les embar
 
 ## Tests
 
-- **Ancrages** : pour chaque prompt d'évaluation, un jeu de réponses déjà notées (validées par l'utilisateur). Le test vérifie que chaque note est à 1 point près de la note de référence, et que l'écart moyen reste sous un seuil (0,5 par défaut).
+- **Ancrages** : pour chaque prompt d'évaluation, un jeu de réponses déjà notées, par l'utilisateur ou par consensus de deux agents (voir [content-validation.md](content-validation.md), section 4). Le test vérifie que chaque note est à 1 point près de la note de référence, et que l'écart moyen reste sous un seuil (0,5 par défaut).
 - **Calibration et test séparés** : chaque ancrage sert soit à calibrer (montré dans le prompt), soit à tester (jamais montré). Noter le modèle sur des exemples qu'il a sous les yeux ne prouverait rien.
-- **Notes proposées** : Claude peut proposer des notes (`gradedBy: "claude-proposal"`) pour accélérer la relecture. Le prompt les ignore et le test d'ancrage refuse de tourner tant qu'il en reste.
+- **Notes proposées** : Claude peut proposer des notes (`gradedBy: "claude-proposal"`) pour accélérer la relecture. Le prompt les ignore et le test d'ancrage refuse de tourner tant qu'il en reste. Une note `agent-consensus` est acceptée pour le test ; la calibration utilise de préférence des notes `user`.
 - **Contestations** : une tentative marquée « injuste » dans l'app peut être exportée en nouvel ancrage, après correction de la note.
 - **Exécution** : les tests de prompts appellent l'API réelle. Ils ne tournent pas à chaque commit, mais avant toute fusion qui touche `packages/prompts` ou change de modèle.
 - **Rapport versionné** : chaque passage réel des tests d'un prompt écrit un résumé commité dans `packages/prompts/src/<prompt>/reports/<prompt>@<N>.md` : date, modèle, écart moyen par critère, ancrages hors tolérance. On garde ainsi la trace de la calibration de chaque version.
