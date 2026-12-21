@@ -23,6 +23,7 @@ Reach for the doc that owns the decision before writing or changing anything:
 - Content criteria and validation circuit (charter, reviewer, anchor grading, audits): [docs/content-validation.md](docs/content-validation.md).
 - Domain vocabulary: [CONTEXT.md](CONTEXT.md). Use its terms verbatim in docs, code and prompts.
 - Milestones and tickets: [docs/backlog.md](docs/backlog.md).
+- Project state, session roles and delegation rules when resuming work: [docs/handoff.md](docs/handoff.md).
 
 ## Rules
 
