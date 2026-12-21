@@ -23,6 +23,9 @@ La charte écrit les critères de l'utilisateur. Le relecteur l'applique comme s
 7. **Fictif** : aucune personne, entreprise, marque ou client réels dans les exemples (sauf citations littéraires classiques, attribuées).
 8. **Original** : aucune définition ou exemple copié d'un dictionnaire, d'un manuel ou d'un site. Les références servent à vérifier.
 
+### Registre d'un mot
+Le champ `register` reprend la marque des références lexicographiques (TLFi, Wiktionnaire). Un mot sans marque est `courant`, même s'il est plus précis ou plus recherché que le vocabulaire de tous les jours : c'est justement le but du module. `soutenu` ou `familier` exigent une marque dans au moins une référence. Le contexte d'usage (professionnel, informel) se montre par les exemples, pas par le registre.
+
 ### Ce qui est refusé d'office
 - Une définition contredite par les références.
 - Un exemple qui illustre en fait une autre notion (confusion litote et euphémisme, recadrer et esquiver, etc.).
@@ -57,7 +60,7 @@ draft ──▶ relecture agent ──▶ validated (validatedBy: agent)
 | `persona` | Objectif caché cohérent avec le style ; répliques d'ouverture dans le registre ; rien d'identifiable |
 | `scenario` | Enjeu clair ; techniques suggérées pertinentes ; réponse possible en moins de 20 secondes |
 
-Le relecteur cite dans son rapport les références consultées (URL) pour chaque point de sens.
+Le relecteur cite dans son rapport les références consultées (URL) pour chaque point de sens. Un verdict `fix` ou `escalate` sur le sens ou une nuance doit s'appuyer sur une référence qui le soutient : une objection que les références ne soutiennent pas n'est pas un défaut. Au second tour, le relecteur reçoit le rapport du premier tour et vérifie les corrections ; il ne soulève un nouveau défaut que s'il cite une référence.
 
 ## 4. Circuit pour les exemples d'ancrage
 

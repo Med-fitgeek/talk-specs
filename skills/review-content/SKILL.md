@@ -18,4 +18,6 @@ You are the reviewer in the circuit of `specs/docs/content-validation.md`. You j
 4. Write the report to `content/reviews/<date>-<batch>.md`: per item, verdict, checklist results, references, corrections. For `accept` items, set `status: validated`, `validatedBy: agent`, `validatedAt: <today>`; touch nothing else in the item.
 5. Run `pnpm validate:content`. Done when it passes and every reviewed item has a verdict in the report.
 
+Back every `fix` or `escalate` on meaning or nuance with a reference that supports it; an objection the references do not support is not a defect. In a second round you receive the first-round report: check the corrections, and raise a new defect only with a citation.
+
 Accept only what you would defend to the user line by line; a doubt is an `escalate`, never an `accept`.
