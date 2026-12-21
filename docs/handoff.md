@@ -10,7 +10,7 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | Jalon 1 (premier drill de repartie) | Terminé : T1.1 à T1.7, PR #1 à #3 fusionnées |
 | Circuit de validation du contenu (ADR 0009) | Terminé : TC.1 à TC.5, PR #4 à #8. Relecteur : 23/23 erreurs détectées, aucun faux refus. Notateurs : 64/64 critères à 1 point de l'utilisateur |
 | Jalon 2 | T2.1 (FSRS, ADR 0010), T2.2 (révisions des techniques, champ `order`), T2.2b (page Techniques) fusionnés, PR #9 à #11 |
-| T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots dans la PR #12, non fusionnée. 11 mots validés par l'agent, 14 en relecture après les règles de registre. Premier audit utilisateur : 3 mots sur 3 justes |
+| T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots dans la PR #12, non fusionnée. 20 mots validés par l'agent après trois tours de relecture ; 5 en brouillon (instaurer, objecter, crucial, décisif à corriger selon le rapport `content/reviews/2026-12-21-lot-1-tour-3.md` ; infime à trancher par l'utilisateur). Audit : majeur, négligeable, disposer justes ; préconiser et déterminant à auditer |
 | Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
 | Tests | 239 tests et 5 e2e au vert sur `main` |
@@ -70,7 +70,7 @@ Accord permanent : les tests qui appellent l'API Anthropic (`pnpm test:prompts`)
 
 ## 5. Prochaines étapes
 
-1. Finir la PR #12 : relecture ciblée des 14 mots, fiche d'audit complétée, fusion.
+1. Finir la PR #12 : corrections des 4 mots, décision sur infime, audit de préconiser et déterminant, puis fusion.
 2. Lots suivants de T2.3 (125 mots, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4 (production pour vocabulaire et figures, prompt `production-evaluate@1`, ancrages), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
