@@ -1,8 +1,8 @@
 # Note de passation
 
-Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code, par exemple sur un autre compte Claude, sans l'historique des conversations. Elle décrit l'état au 2026-12-21, l'organisation du travail et les règles de délégation. Les décisions elles-mêmes sont dans les specs (ADR, backlog, PRD) : cette note n'en est qu'un point d'entrée.
+Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code, par exemple sur un autre compte Claude, sans l'historique des conversations. Elle décrit l'état au 2026-12-22, l'organisation du travail et les règles de délégation. Les décisions elles-mêmes sont dans les specs (ADR, backlog, PRD) : cette note n'en est qu'un point d'entrée.
 
-## 1. État du projet au 2026-12-21
+## 1. État du projet au 2026-12-22
 
 | Élément | État |
 |---|---|
@@ -10,10 +10,10 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | Jalon 1 (premier drill de repartie) | Terminé : T1.1 à T1.7, PR #1 à #3 fusionnées |
 | Circuit de validation du contenu (ADR 0009) | Terminé : TC.1 à TC.5, PR #4 à #8. Relecteur : 23/23 erreurs détectées, aucun faux refus. Notateurs : 64/64 critères à 1 point de l'utilisateur |
 | Jalon 2 | T2.1 (FSRS, ADR 0010), T2.2 (révisions des techniques, champ `order`), T2.2b (page Techniques) fusionnés, PR #9 à #11 |
-| T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots dans la PR #12, non fusionnée. 20 mots validés par l'agent après trois tours de relecture ; 5 en brouillon (instaurer, objecter, crucial, décisif à corriger selon le rapport `content/reviews/2026-12-21-lot-1-tour-3.md` ; infime à trancher par l'utilisateur). Audit : majeur, négligeable, disposer justes ; préconiser et déterminant à auditer |
+| T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots fusionné (PR #12, `ea3876a`). 21 mots validés (20 par l'agent, « infime » par l'utilisateur) ; 4 en brouillon (instaurer, objecter, crucial, décisif, corrigés, à relire avec le lot suivant). Audit du lot : 5 éléments, 0 erreur |
 | Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
-| Tests | 239 tests et 5 e2e au vert sur `main` |
+| Tests | `pnpm check` au vert sur `main` après la fusion (239 tests, 2 ignorés). e2e non relancés depuis le 2026-12-21 (5 au vert) |
 
 Reste à faire par l'utilisateur :
 
@@ -81,8 +81,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Finir la PR #12 (commit `fe09c68`) : instaurer, objecter, crucial et décisif sont corrigés mais restent en `draft`, à relire avec le lot suivant ; « infime » à trancher par l'utilisateur ; préconiser et déterminant à auditer ; puis fusion. Travail suivant proposé, car peu coûteux : T2.4.
-2. Lots suivants de T2.3 (125 mots, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
+1. T2.4 (proposé en premier, car peu coûteux) ou le lot 2 de T2.3, au choix de l'utilisateur.
+2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4 (production pour vocabulaire et figures, prompt `production-evaluate@1`, ancrages), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
 
