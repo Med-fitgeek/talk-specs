@@ -170,7 +170,6 @@ Règles communes :
 - Le service worker met en cache l'app et le corpus.
 - Fonctionnent hors-ligne : révisions espacées (cartes à réponse fermée), consultation des fiches, historique, progression.
 - Les cartes qui demandent une évaluation par Claude sont mises en file et évaluées au retour du réseau, ou remplacées par une carte fermée.
-- Une réserve de situations de drill déjà générées est stockée localement pour permettre des drills hors-ligne, avec évaluation différée.
 
 ## Tests
 

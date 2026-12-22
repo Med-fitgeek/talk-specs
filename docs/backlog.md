@@ -51,7 +51,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T2.3 | Corpus : 150 mots et 25 figures validés (F-42). Prérequis : jeu de test du relecteur étendu aux mots et aux figures (dont « mauvaise figure »), contrôle repassé | Éléments en `validated` |
 | T2.4a | Cartes de révision du vocabulaire et des figures (F-40), sans appel API ; cartes de figures testées avec des données factices tant qu'aucune figure n'est validée | Les cartes de mots dues sont présentées chaque jour |
 | T2.4b | Production libre, prompt `production-evaluate@2`, ancrages sur les mots (F-41) ; ancrages de figures après le lot de figures | Un élément passe à « acquis » après deux productions valides |
-| T2.4c | Format « mot plus précis » (conception à préciser : source des phrases) | Une phrase avec un mot vague reçoit une proposition évaluée |
+| T2.4c | Carte « mot plus précis » (F-40) : champ `vagueSentence` sur une trentaine de mots de niveau 1, corrigée sur l'appareil | Une carte avec un mot vague est corrigée hors-ligne |
 | T2.5 | Hors-ligne : révisions fermées et consultation sans réseau (F-02) | Mode avion : une session de révision complète |
 
 ## Jalon 3 : Structuration PREP
@@ -85,6 +85,7 @@ Objectif : faire chaque jour des drills éclairs réels.
 
 ## Après le MVP
 
+- Drills hors-ligne : réserve locale de situations et évaluation différée.
 - Calibrer les seuils de niveaux après deux semaines d'usage.
 - Cadres de structuration 2 à 9.
 - Module Aisance orale : pauses, tics, exercices dédiés.

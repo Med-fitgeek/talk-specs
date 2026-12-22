@@ -83,6 +83,9 @@ export const Word = Base.extend({
   frequency: z.number().optional(), // fréquence par million, base lexicale ouverte
 });
 
+// Word : champ optionnel `vagueSentence`, phrase contenant entre crochets le mot vague que le mot remplace
+// (exemple : "Il faut [faire] un plan d'action avant vendredi."). Un seul mot du corpus doit y répondre.
+
 export const Figure = Base.extend({
   kind: z.literal("figure"),
   name: z.string(),

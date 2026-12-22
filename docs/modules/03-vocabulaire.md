@@ -47,6 +47,8 @@ Les cartes se corrigent sans appel à Claude et ne font jamais passer un éléme
 - Réponse tapée ou dictée, sans chronomètre.
 - Les productions valides d'un élément sont enregistrées sur sa carte « définition vers mot » (ou « exemple vers figure ») : le statut « acquis » de l'élément se lit sur cette carte.
 
+- **Mot plus précis** : pour un mot qui a une phrase `vagueSentence`, la phrase est affichée avec le mot vague entre crochets, la nature et la première lettre du mot attendu ; la réponse (forme du dictionnaire) est corrigée comme « définition vers mot ». La carte n'apparaît qu'à partir du lendemain de l'introduction du mot.
+
 ## Statuts d'un élément
 
 1. **Nouveau** : pas encore vu.
