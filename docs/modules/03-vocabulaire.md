@@ -42,8 +42,8 @@ Les cartes se corrigent sans appel à Claude et ne font jamais passer un éléme
 
 ### Production libre
 
-- Proposée pour un élément déjà présenté et pas encore acquis, un par exercice ; les éléments récemment ratés passent d'abord.
-- La consigne impose un registre tiré parmi courant, soutenu et professionnel, compatible avec le mot. Pas de situation générée.
+- Proposée pour un élément déjà présenté et pas encore acquis, un par exercice ; les éléments récemment ratés passent d'abord (dernier échec en révision ou en production, effacé par la réussite suivante sur la même carte), puis ceux jamais produits, puis la production la plus ancienne. Un élément produit validement le jour même n'est pas reproposé.
+- La consigne impose un registre tiré parmi courant, soutenu et professionnel, compatible avec le mot : mot courant, les trois ; soutenu, soutenu ou professionnel ; professionnel, courant ou professionnel ; familier, courant. Une figure accepte les trois. Pas de situation générée.
 - Réponse tapée ou dictée, sans chronomètre.
 - Les productions valides d'un élément sont enregistrées sur sa carte « définition vers mot » (ou « exemple vers figure ») : le statut « acquis » de l'élément se lit sur cette carte.
 
