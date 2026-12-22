@@ -93,7 +93,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (4 arbitrages, 25 audits), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
+1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (25 audits ; les 4 arbitrages sont tranchés, PR #23, 25 figures et 153 mots validés, non redéployé), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
