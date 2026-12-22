@@ -66,6 +66,8 @@ Règles détaillées : [ADR 0010](../adr/0010-repetition-espacee.md).
 | 4 | Vocabulaire professionnel soutenu |
 | 5 | Lots personnalisés : mots rencontrés et ajoutés par l'utilisateur (v2) |
 
+Répartition visée des 150 éléments du MVP : environ 60 au niveau 1, 40 au niveau 2, 25 au niveau 3 et 25 au niveau 4.
+
 ## Évaluation
 
 Rubrique : [rubrics/production.md](../rubrics/production.md).
