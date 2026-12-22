@@ -40,6 +40,13 @@ Les cartes se corrigent sans appel à Claude et ne font jamais passer un éléme
 - **Définition vers mot** : la définition est accompagnée de la nature du mot et de sa première lettre, pour écarter les synonymes. La réponse tapée est comparée à la forme sans tenir compte de la casse, des accents, de la forme de l'apostrophe ni des espaces en bordure. Sinon, la forme attendue est affichée et la révision est comptée comme ratée.
 - **Mot vers définition** : réponse libre, puis la définition est affichée et l'apprenant choisit « réussi » ou « raté ».
 
+### Production libre
+
+- Proposée pour un élément déjà présenté et pas encore acquis, un par exercice ; les éléments récemment ratés passent d'abord.
+- La consigne impose un registre tiré parmi courant, soutenu et professionnel, compatible avec le mot. Pas de situation générée.
+- Réponse tapée ou dictée, sans chronomètre.
+- Les productions valides d'un élément sont enregistrées sur sa carte « définition vers mot » (ou « exemple vers figure ») : le statut « acquis » de l'élément se lit sur cette carte.
+
 ## Statuts d'un élément
 
 1. **Nouveau** : pas encore vu.

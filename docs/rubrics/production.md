@@ -2,7 +2,7 @@
 
 Version : `production-v1`
 
-Utilisée quand l'apprenant emploie un mot, une expression ou une figure de style dans une phrase à lui, ou explique un mot avec ses propres mots.
+Utilisée quand l'apprenant emploie un mot, une expression ou une figure de style dans une phrase à lui. Les cartes « mot vers définition » sont auto-évaluées et n'utilisent pas cette rubrique.
 
 ## Critères
 
