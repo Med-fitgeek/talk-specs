@@ -113,7 +113,7 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | answerMode | "text" \| "voice" | |
 | answerText | string | transcription corrigée ou texte |
 | transcript | object \| null | mots horodatés |
-| metrics | { latencyMs, wordsPerMinute, ... } | |
+| metrics | { latencyMs, wordsPerMinute, durationMs?, targetMs?, cutAtLimit? } | les trois derniers pour les prises de parole |
 | evaluation | object \| null | sortie validée de l'évaluateur, null tant qu'elle attend le réseau |
 | selfEvaluation | object \| null | |
 | disputed | boolean | marquée « injuste » |
