@@ -55,7 +55,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 
 ### Modules Vocabulaire et Figures de style
 
-- **F-40 Révisions espacées** : cartes de rappel (définition vers mot, mot vers définition, nuance entre deux mots, exemple vers figure).
+- **F-40 Révisions espacées** : cartes de rappel (définition vers mot, mot vers définition, exemple vers figure, figure vers définition). La carte « nuance entre deux mots » est prévue en v2.
 - **F-41 Production** : employer un mot ou une figure dans une phrase à soi, évaluée par Claude. Un emploi correct marque l'élément comme acquis.
 - **F-42 Lot de départ** : au moins 150 mots et expressions et 25 figures de style validés.
 

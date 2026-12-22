@@ -30,6 +30,10 @@ Chaque élément (`figure`) contient : nom, définition, effet produit, usage à
 | Figure en repartie | Drill de repartie qui impose une figure (hyperbole, antithèse, question rhétorique) | v2 |
 | Chasse aux figures | Un texte ou discours court, repérer toutes les figures | v2 |
 
+### Correction des cartes
+
+Sans appel à Claude. **Reconnaissance** : choix parmi des noms de figures, comme les cartes de technique. **Définition** : réponse libre, puis la définition et l'effet sont affichés et l'apprenant choisit « réussi » ou « raté ».
+
 ## Statuts
 
 Identiques au module Vocabulaire : nouveau, en apprentissage, reconnu, acquis (produit correctement deux fois à des jours différents).

@@ -81,9 +81,9 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. T2.4 (proposé en premier, car peu coûteux) ou le lot 2 de T2.3, au choix de l'utilisateur.
+1. T2.4a (cartes de révision), lancé le 2026-12-22 ; puis T2.4b ou le lot 2 de T2.3, au choix de l'utilisateur.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
-3. T2.4 (production pour vocabulaire et figures, prompt `production-evaluate@1`, ancrages), puis T2.5 (hors-ligne).
+3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
 
 ## 6. Archives

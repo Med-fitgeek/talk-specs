@@ -49,7 +49,9 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T2.2 | Cartes de révision des techniques (F-22) | Révisions dues présentées chaque jour |
 | T2.2b | Page Techniques : catalogue consultable par niveau, fiche complète, statut de chaque technique (F-22) | Toutes les techniques débloquées consultables hors-ligne |
 | T2.3 | Corpus : 150 mots et 25 figures validés (F-42). Prérequis : jeu de test du relecteur étendu aux mots et aux figures (dont « mauvaise figure »), contrôle repassé | Éléments en `validated` |
-| T2.4 | Révisions et production pour vocabulaire et figures, prompt `production-evaluate@1` (F-40, F-41) | Un élément passe à « acquis » après deux productions valides |
+| T2.4a | Cartes de révision du vocabulaire et des figures (F-40), sans appel API ; cartes de figures testées avec des données factices tant qu'aucune figure n'est validée | Les cartes de mots dues sont présentées chaque jour |
+| T2.4b | Production libre, prompt `production-evaluate@1`, ancrages sur les mots (F-41) ; ancrages de figures après le lot de figures | Un élément passe à « acquis » après deux productions valides |
+| T2.4c | Format « mot plus précis » (conception à préciser : source des phrases) | Une phrase avec un mot vague reçoit une proposition évaluée |
 | T2.5 | Hors-ligne : révisions fermées et consultation sans réseau (F-02) | Mode avion : une session de révision complète |
 
 ## Jalon 3 : Structuration PREP

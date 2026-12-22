@@ -27,11 +27,18 @@ Chaque élément contient : forme, définition, registre, synonymes et nuances, 
 | Format | Description | MVP |
 |---|---|---|
 | Carte définition vers mot | Retrouver le mot à partir de sa définition | Oui |
-| Carte mot vers définition | Expliquer le mot avec ses propres mots, évalué par Claude | Oui |
+| Carte mot vers définition | Expliquer le mot avec ses propres mots, puis s'auto-évaluer après affichage de la définition | Oui |
 | Mot plus précis | Une phrase avec un mot vague, proposer un mot plus juste | Oui |
 | Production libre | Employer le mot dans une phrase à soi, évalué par Claude | Oui |
 | Nuance | Choisir entre deux mots proches et expliquer la différence | v2 |
 | Défi de conversation | Placer trois mots imposés dans une joute | v2 |
+
+### Correction des cartes
+
+Les cartes se corrigent sans appel à Claude et ne font jamais passer un élément à « acquis ».
+
+- **Définition vers mot** : réponse tapée, comparée à la forme sans tenir compte de la casse, des accents ni des espaces en bordure. Sinon, la forme attendue est affichée et la révision est comptée comme ratée.
+- **Mot vers définition** : réponse libre, puis la définition est affichée et l'apprenant choisit « réussi » ou « raté ».
 
 ## Statuts d'un élément
 
