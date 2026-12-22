@@ -21,7 +21,7 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | T2.4b, ancrages de figures | Fusionné, PR #20 : `production-evaluate@2` (19 ancrages sur 19 à 1 point près), ligatures ignorées à la saisie. Audit reporté (`content/reviews/2026-12-23-ancrages-figures-audit.md`) |
 | T2.5 (hors-ligne) | Fusionné, PR #21 (`77f8ed5`). Mode avion à essayer sur téléphone |
 | T2.4c (mot plus précis) | Fusionné, PR #22 (`35aa5da`) : 33 phrases. `pnpm check` au vert sur `main` (296 tests, 4 ignorés) |
-| Déploiement | `talk-api` et `talk-web` déployés le 2026-12-23 depuis `main` (`35aa5da`) à la demande de l'utilisateur ; essai sur téléphone à faire |
+| Déploiement | `talk-api` et `talk-web` redéployés le 2026-12-23 depuis `main` (`7eec86e`) à la demande de l'utilisateur ; essai sur téléphone à faire |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
 | Tests | `pnpm check` au vert sur `main` après la PR #15 |
 
@@ -93,7 +93,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (25 audits ; les 4 arbitrages sont tranchés, PR #23, 25 figures et 153 mots validés, non redéployé), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
+1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (25 audits ; les 4 arbitrages sont tranchés, PR #23, 25 figures et 153 mots validés, redéployées), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
