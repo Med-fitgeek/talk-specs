@@ -23,6 +23,7 @@ Termes du produit, à employer tels quels dans les docs, le code et les prompts.
 - **Registre** (`register`) : pro assertif, pro diplomatique, informel, humour.
 - **Technique** (`technique`) : manœuvre de repartie (recadrer, concéder puis contrer, etc.).
 - **Cadre** (`framework`) : structure de prise de parole (PREP, STAR, etc.).
+- **Sujet** (`topic`) : question sur laquelle l'apprenant fait une prise de parole.
 - **Carnet** (`escalier`) : carnet de l'esprit de l'escalier, situations réelles anonymisées transformées en drills.
 
 ## Évaluation et mesure

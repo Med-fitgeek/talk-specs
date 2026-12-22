@@ -87,7 +87,7 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | Champ | Type | Note |
 |---|---|---|
 | id | string | identifiant stable, par exemple `technique.recadrer` |
-| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" | |
+| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" \| "topic" | |
 | module | ModuleId | |
 | level | number | niveau de la roadmap |
 | version | number | incrémenté à chaque modification de fond |

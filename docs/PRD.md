@@ -34,7 +34,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 ### Réponse orale et écrite
 
 - **F-10 Mode de réponse** : chaque exercice de production accepte une réponse écrite ou orale. Le mode par défaut se règle dans le profil.
-- **F-11 Enregistrement** : enregistrement audio dans le navigateur, avec un bouton pour démarrer et arrêter, et un arrêt automatique à la fin du chronomètre.
+- **F-11 Enregistrement** : enregistrement audio dans le navigateur, avec un bouton pour démarrer et arrêter, et un arrêt automatique à la fin du chronomètre (pour une prise de parole PREP, à 150 % du temps visé, ADR 0011).
 - **F-12 Transcription** : l'audio est envoyé au backend, transcrit en français avec horodatage par mot, puis supprimé. La transcription est affichée et peut être corrigée avant évaluation.
 - **F-13 Mesures orales** : délai avant la première parole et débit calculés à partir de l'horodatage. À l'écrit, le délai est mesuré jusqu'à la première frappe.
 - **F-14 Voix de l'adversaire** : en joute, les répliques de Claude peuvent être lues par la synthèse vocale du navigateur. Option désactivable.
@@ -50,7 +50,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 ### Module Structuration
 
 - **F-30 Fiche PREP** : explication du cadre et exemples.
-- **F-31 Exercice PREP** : un sujet ou une question, 30 à 60 secondes pour répondre, réponse orale ou écrite. Évaluation sur la rubrique de structuration : présence et qualité de chaque partie, clarté, concision.
+- **F-31 Exercice PREP** : un sujet ou une question, 30 à 60 secondes visées à l'oral (3 minutes à l'écrit), réponse orale ou écrite. Évaluation sur la rubrique de structuration : présence et qualité de chaque partie, clarté, concision.
 - **F-32 PREP en repartie** : certains drills demandent explicitement une réponse PREP courte.
 
 ### Modules Vocabulaire et Figures de style

@@ -44,6 +44,18 @@ Les cadres les plus faciles à improviser (3 et 4) passent juste après les deux
 | 5. Présenter | Cercle d'or, Minto, STAR | Idem |
 | 6. Choisir | Le cadre n'est plus imposé : choix et justification | Niveau d'entretien |
 
+## PREP au MVP
+
+Décisions : [ADR 0011](../adr/0011-exercice-prep.md).
+
+- **Fiche** : consultable hors-ligne, dans une section « Cadres » de la page Techniques.
+- **Introduction** : le cadre est une nouvelle notion comme les autres ([pedagogy.md](../pedagogy.md), composition d'une session).
+- **Carte de révision** : l'apprenant saisit les étapes dans l'ordre avant de voir le corrigé. Correction sur l'appareil, sans tenir compte de la casse ni des accents. La carte « reconnaître le cadre » attend un deuxième cadre.
+- **Prise de parole** : disponible depuis l'accueil dès que le cadre a été présenté. Objectif nommé, sujet tiré parmi les `topic` validés en évitant les derniers utilisés.
+- **Temps** : à l'oral, 60 s visées, puis 30 s après 5 prises de parole dont le score moyen atteint 2. L'enregistrement continue jusqu'à 150 % avec un signal à 100 %. À l'écrit, 3 minutes, temps non noté.
+- **Score PREP** d'une prise de parole : moyenne des cinq critères de la rubrique, après plafond de concision. Il sert au passage à 30 s et à la condition de passage de niveau.
+- **Statut** : reconnu par la carte, acquis après deux prises de parole notées Cadre ≥ 2 à des jours différents (ADR 0010).
+
 ## Évaluation
 
 Rubrique : [rubrics/structuration.md](../rubrics/structuration.md).

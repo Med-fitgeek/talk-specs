@@ -15,6 +15,7 @@ Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le bu
 - `id` égal à `<kind>.<nom du fichier>`, fichier rangé dans le dossier de son `kind` ;
 - chaque clé de `sources` présente dans `content/SOURCES.md` ;
 - chaque technique citée par un scénario existe, et elle est validée si le scénario l'est ;
+- le cadre cité par `requires` existe, et il est validé si la technique l'est ;
 - pour un cadre, `example.parts` reprend exactement les clés des étapes.
 
 Seuls les éléments `validated` sont embarqués dans l'app.
@@ -58,6 +59,7 @@ export const Technique = Base.extend({
     answer: z.string(),
     comment: z.string(),
   })).min(2),
+  requires: z.string().optional(), // id d'un cadre : disponible dès que ce cadre est reconnu (ADR 0011)
 });
 
 export const Framework = Base.extend({
@@ -118,7 +120,14 @@ export const Scenario = Base.extend({
   suggestedTechniques: z.array(z.string()), // ids de techniques
 });
 
-export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario]);
+// Sujet de prise de parole (ADR 0011), module structuration.
+export const Topic = Base.extend({
+  kind: z.literal("topic"),
+  question: z.string(),
+  theme: z.string(),
+});
+
+export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic]);
 ```
 
 ## Sorties des évaluateurs
@@ -170,6 +179,12 @@ export const StructurationEvaluation = z.object({
   improvement: z.string(),
   restructured: z.string(),
   privacyFlag: z.boolean(),
+});
+
+// Auto-évaluation (F-61) d'une prise de parole.
+export const StructurationSelfEvaluation = z.object({
+  rubricVersion: z.literal("structuration-v1"),
+  scores: z.object({ cadre: Score, clarte: Score, appuis: Score, concision: Score, enchainements: Score }),
 });
 
 export const ProductionEvaluation = z.object({

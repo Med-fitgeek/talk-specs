@@ -46,6 +46,8 @@ Raisons, exemples, faits ou arguments selon le cadre.
 | 2 | Dans le temps, quelques longueurs |
 | 3 | Dans le temps, aucune phrase superflue |
 
+Le respect du temps est appliqué par l'application, après la note de Claude : 1 au plus au-delà du temps visé, 0 si l'enregistrement a été coupé à 150 %. Claude reçoit la durée et le temps visé comme mesures, et juge la longueur du propos. À l'écrit, aucun plafond.
+
 ### 5. Enchaînements
 Transitions entre les parties.
 

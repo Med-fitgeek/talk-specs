@@ -58,9 +58,10 @@ Objectif : faire chaque jour des drills éclairs réels.
 
 | Ticket | Contenu | Fait quand |
 |---|---|---|
-| T3.1 | Fiche et cartes PREP (F-30) | |
-| T3.2 | Exercice PREP chronométré, prompt `structuration-evaluate@1`, ancrages (F-31) | Découpage par étape affiché |
-| T3.3 | Drills PREP express en repartie (F-32) | |
+| T3.1 | Fiche et carte PREP, cadre comme nouvelle notion (F-30, ADR 0011) | Fiche consultable hors-ligne, carte corrigée sur l'appareil |
+| T3.2a | Type `topic`, 20 sujets validés (jeu de test du relecteur étendu), écran de prise de parole écrit ou oral, chrono (F-31) | Une prise de parole est enregistrée |
+| T3.2b | Prompt `structuration-evaluate@1`, ancrages (6 de l'utilisateur, environ 10 par consensus), feedback, auto-évaluation | Découpage par étape affiché, ancrages au vert |
+| T3.3 | Technique « PREP express » (`requires`), ajoutée aux scénarios adaptés ; drills associés (F-32) | Un drill demande une réponse PREP courte |
 
 ## Jalon 4 : Session du jour et progression
 

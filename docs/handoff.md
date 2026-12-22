@@ -72,6 +72,8 @@ Restent à l'utilisateur :
 
 Décision de l'utilisateur du 2026-12-22, jusqu'à la fin du jalon 2 (« j'interviens trop ») : la supervision enchaîne les tickets sans demander, une session de développement à la fois, relit, fusionne et tranche les règles de détail. Les audits sont regroupés en une fiche en fin de jalon et ne bloquent pas la fusion ; un contenu en `escalate` reste en `draft` jusque-là. L'utilisateur n'est sollicité que pour un secret, plus de 1 $ d'API sur un ticket, le déploiement et les tests sur téléphone.
 
+Décision de l'utilisateur du 2026-12-23, jusqu'à la fin du jalon 3 (« lance et enchaîne ») : mêmes règles que ci-dessus. S'ajoutent pour l'utilisateur la validation de la fiche PREP, la notation de 6 ancrages de structuration et les audits du jalon.
+
 Accord permanent : les tests qui appellent l'API Anthropic (`pnpm test:prompts`) peuvent tourner sans redemander, tant que la dépense reste sous le plafond mensuel et selon les règles d'économie de [prompts.md](prompts.md). Au-delà de 1 $ sur un ticket, demander.
 
 ## 4. Points de vigilance
@@ -96,7 +98,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (25 audits ; les 4 arbitrages sont tranchés, PR #23, 25 figures et 153 mots validés, redéployées), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
-4. Jalons 3 à 5 selon le backlog.
+4. Jalon 3 lancé le 2026-12-23 : T3.1, T3.2a, T3.2b, T3.3, une session de développement à la fois (ADR 0011). Jalons 4 et 5 ensuite.
 
 ## 6. Archives
 
