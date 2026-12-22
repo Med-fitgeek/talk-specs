@@ -13,6 +13,7 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots fusionné (PR #12, `ea3876a`). 21 mots validés (20 par l'agent, « infime » par l'utilisateur) ; 4 en brouillon (instaurer, objecter, crucial, décisif, corrigés, à relire avec le lot suivant). Audit du lot : 5 éléments, 0 erreur |
 | T2.3, figures | Fusionné, PR #15 : 22 figures validées ; antiphrase, ironie et synecdoque en `draft`, à arbitrer par l'utilisateur en fin de jalon (`content/reviews/`). Fiche `2026-12-22-audit.md` : 3 figures et 5 ancrages |
 | T2.3, lot 2 de mots | Fusionné, PR #16 : 30 nouveaux mots et les 4 brouillons du lot 1 validés, 55 mots validés sur 150. Audit reporté (`content/reviews/2026-12-22-mots-lot-2-audit.md`) |
+| T2.3, lot 3 de mots | Fusionné, PR #17 : 29 mots de niveau 2, 84 mots validés sur 150 ; `etayer` en `draft` (registre `courant` ou `soutenu` à arbitrer). Audit reporté (`content/reviews/2026-12-22-mots-lot-3-audit.md`) |
 | T2.4a (cartes de révision) | Fusionné, PR #13 (`3f78df6`). Pas encore essayé sur téléphone ni déployé |
 | T2.4b (production libre) | Fusionné, PR #14 (`0491fc9`), prompt testé (11 ancrages sur 11 à 1 point près). Audit de 5 ancrages (`content/reviews/2026-12-22-audit.md`) reporté à la fin du jalon. Ancrages de figures après le lot de figures |
 | Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
@@ -87,7 +88,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Lots 3 à 5 de mots (niveaux 2 à 4), puis les ancrages de figures, T2.4c et T2.5.
+1. Lots 4 et 5 de mots, puis les ancrages de figures, T2.4c et T2.5.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
