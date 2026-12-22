@@ -32,7 +32,7 @@ Chaque élément (`figure`) contient : nom, définition, effet produit, usage à
 
 ### Correction des cartes
 
-Sans appel à Claude. **Reconnaissance** : choix parmi six noms de figures débloquées au plus, dont la bonne, tirés au hasard. **Définition** : réponse libre, puis la définition et l'effet sont affichés et l'apprenant choisit « réussi » ou « raté ».
+Sans appel à Claude. **Reconnaissance** : choix parmi six noms de figures débloquées au plus, dont la bonne, tirés au hasard. Une figure qui recouvre la bonne (champ `overlaps`, lu dans les deux sens : antiphrase et ironie, synecdoque et métonymie) n'est jamais proposée avec elle. **Définition** : réponse libre, puis la définition et l'effet sont affichés et l'apprenant choisit « réussi » ou « raté ».
 
 ## Statuts
 

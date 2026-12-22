@@ -93,6 +93,7 @@ export const Figure = Base.extend({
   classicExamples: z.array(z.string()).min(2),
   conversationExamples: z.array(z.string()).min(2),
   confusions: z.array(z.object({ with: z.string(), difference: z.string() })).default([]),
+  overlaps: z.array(z.string()).default([]), // ids de figures qui répondraient aussi aux mêmes exemples
 });
 
 export const Persona = Base.extend({
