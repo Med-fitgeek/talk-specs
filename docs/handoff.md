@@ -21,7 +21,7 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | T2.4b, ancrages de figures | Fusionné, PR #20 : `production-evaluate@2` (19 ancrages sur 19 à 1 point près), ligatures ignorées à la saisie. Audit reporté (`content/reviews/2026-12-23-ancrages-figures-audit.md`) |
 | T2.5 (hors-ligne) | Fusionné, PR #21 (`77f8ed5`). Mode avion à essayer sur téléphone |
 | T2.4c (mot plus précis) | Fusionné, PR #22 (`35aa5da`) : 33 phrases. `pnpm check` au vert sur `main` (296 tests, 4 ignorés) |
-| Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
+| Déploiement | `talk-api` et `talk-web` déployés le 2026-12-23 depuis `main` (`35aa5da`) à la demande de l'utilisateur ; essai sur téléphone à faire |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
 | Tests | `pnpm check` au vert sur `main` après la PR #15 |
 
