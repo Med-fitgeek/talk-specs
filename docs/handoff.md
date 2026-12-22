@@ -34,7 +34,7 @@ Deux sessions Claude Code travaillent ensemble :
 
 Ouvrir une session dans `~/Documents/talk-specs` et lui donner :
 
-> Lis `docs/handoff.md`, `CLAUDE.md` et `docs/backlog.md`. Tu reprends le rôle de supervision décrit dans la note de passation. Lance une session de développement dans `~/Documents/talk` avec le brief de la section 2 de la note, puis relis ses rapports et ses PR.
+> Lis `docs/handoff.md`, `CLAUDE.md` et `docs/backlog.md`. Tu reprends le rôle de supervision décrit dans la note de passation. Ne lance une session de développement dans `~/Documents/talk`, avec le brief de la section 2 de la note, que lorsque je demande du travail ; puis relis ses rapports et ses PR.
 
 ### Brief de la session de développement
 
@@ -81,7 +81,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Finir la PR #12 : corrections des 4 mots, décision sur infime, audit de préconiser et déterminant, puis fusion.
+1. Finir la PR #12 (commit `fe09c68`) : instaurer, objecter, crucial et décisif sont corrigés mais restent en `draft`, à relire avec le lot suivant ; « infime » à trancher par l'utilisateur ; préconiser et déterminant à auditer ; puis fusion. Travail suivant proposé, car peu coûteux : T2.4.
 2. Lots suivants de T2.3 (125 mots, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4 (production pour vocabulaire et figures, prompt `production-evaluate@1`, ancrages), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
