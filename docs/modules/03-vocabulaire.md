@@ -37,7 +37,7 @@ Chaque élément contient : forme, définition, registre, synonymes et nuances, 
 
 Les cartes se corrigent sans appel à Claude et ne font jamais passer un élément à « acquis ».
 
-- **Définition vers mot** : la définition est accompagnée de la nature du mot et de sa première lettre, pour écarter les synonymes. La réponse tapée est comparée à la forme sans tenir compte de la casse, des accents, de la forme de l'apostrophe ni des espaces en bordure. Sinon, la forme attendue est affichée et la révision est comptée comme ratée.
+- **Définition vers mot** : la définition est accompagnée de la nature du mot et de sa première lettre, pour écarter les synonymes. La réponse tapée est comparée à la forme sans tenir compte de la casse, des accents, de la forme de l'apostrophe, des ligatures (« œ » et « oe », « æ » et « ae ») ni des espaces en bordure. Sinon, la forme attendue est affichée et la révision est comptée comme ratée.
 - **Mot vers définition** : réponse libre, puis la définition est affichée et l'apprenant choisit « réussi » ou « raté ».
 
 ### Production libre
