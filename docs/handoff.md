@@ -12,9 +12,10 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | Jalon 2 | T2.1 (FSRS, ADR 0010), T2.2 (révisions des techniques, champ `order`), T2.2b (page Techniques) fusionnés, PR #9 à #11 |
 | T2.3 (150 mots, 25 figures) | En cours : premier lot de 25 mots fusionné (PR #12, `ea3876a`). 21 mots validés (20 par l'agent, « infime » par l'utilisateur) ; 4 en brouillon (instaurer, objecter, crucial, décisif, corrigés, à relire avec le lot suivant). Audit du lot : 5 éléments, 0 erreur |
 | T2.4a (cartes de révision) | Fusionné, PR #13 (`3f78df6`). Pas encore essayé sur téléphone ni déployé |
+| T2.4b (production libre) | Fusionné, PR #14 (`0491fc9`), prompt testé (11 ancrages sur 11 à 1 point près). Audit de 5 ancrages (`content/reviews/2026-12-22-audit.md`) reporté à la fin du jalon. Ancrages de figures après le lot de figures |
 | Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
-| Tests | `pnpm check` au vert sur `main` après la PR #13 (252 tests, 2 ignorés) ; e2e 6 sur 6 sur la branche |
+| Tests | `pnpm check` au vert sur `main` après la PR #14 (281 tests, 4 ignorés) |
 
 Reste à faire par l'utilisateur :
 
@@ -61,6 +62,8 @@ Restent à l'utilisateur :
 - l'arbitrage des contenus en `escalate` et les audits (10 % des éléments, 20 % des ancrages par lot) ;
 - le déploiement, sauf demande explicite.
 
+Décision de l'utilisateur du 2026-12-22, jusqu'à la fin du jalon 2 (« j'interviens trop ») : la supervision enchaîne les tickets sans demander, une session de développement à la fois, relit, fusionne et tranche les règles de détail. Les audits sont regroupés en une fiche en fin de jalon et ne bloquent pas la fusion ; un contenu en `escalate` reste en `draft` jusque-là. L'utilisateur n'est sollicité que pour un secret, plus de 1 $ d'API sur un ticket, le déploiement et les tests sur téléphone.
+
 Accord permanent : les tests qui appellent l'API Anthropic (`pnpm test:prompts`) peuvent tourner sans redemander, tant que la dépense reste sous le plafond mensuel et selon les règles d'économie de [prompts.md](prompts.md). Au-delà de 1 $ sur un ticket, demander.
 
 ## 4. Points de vigilance
@@ -82,7 +85,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. T2.4b ou le lot 2 de T2.3, au choix de l'utilisateur.
+1. Lot des 25 figures, puis les lots de mots restants (T2.3), les ancrages de figures, T2.4c et T2.5.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
