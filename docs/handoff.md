@@ -68,6 +68,17 @@ Accord permanent : les tests qui appellent l'API Anthropic (`pnpm test:prompts`)
 - Ne jamais exporter `ANTHROPIC_API_KEY` dans le shell : Claude Code facturerait alors l'API au lieu de l'abonnement. La clé de l'app reste dans `apps/api/.dev.vars` et dans les secrets Cloudflare.
 - Les sous-agents de relecture et de notation ne doivent lire que leurs entrées : vérifier leurs transcripts après chaque contrôle de fiabilité.
 
+## Économie de l'abonnement Claude
+
+Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en surveillant les coûts. Ces règles complètent celles de l'API dans [prompts.md](prompts.md).
+
+- **Sessions courtes** : une session de développement neuve par ticket (ou petit groupe de tickets liés), fermée ensuite. Une longue conversation est relue à chaque message.
+- **Sonnet par défaut**, pour le développement comme pour la supervision. Opus seulement pour une décision de conception difficile.
+- **Un sous-agent à la fois**, seulement quand le circuit de validation l'exige.
+- **Relecture de contenu : deux tours au plus**, puis arbitrage ou abandon de l'élément.
+- **Relecture de PR par la supervision** : le diff utile et le résultat des tests, sans relire tout le dépôt.
+- **Rapports courts**, et pas de travail lancé sans demande de l'utilisateur.
+
 ## 5. Prochaines étapes
 
 1. Finir la PR #12 : corrections des 4 mots, décision sur infime, audit de préconiser et déterminant, puis fusion.
