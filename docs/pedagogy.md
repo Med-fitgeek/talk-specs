@@ -45,7 +45,7 @@ Règles de composition :
 - Le week-end, une session longue (30 min) propose des joutes et un cadre de structuration plus exigeant.
 - Une seule nouvelle notion par jour, toutes catégories confondues (technique, mot, figure) : celle qui attend depuis le plus longtemps, dans cet ordre en cas d'égalité. Mots et figures sont introduits par niveau, `order`, puis id.
 - Un mot ou une figure a deux cartes, présentées à l'introduction. Une carte restée sans réponse est reproposée.
-- Plafond des révisions : 10 cartes par jour, toutes catégories. Les deux cartes d'un même élément ne se suivent pas, et celle qui demande le nom passe d'abord.
+- Plafond des révisions : 10 cartes par jour, toutes catégories. Les deux cartes d'un même élément sont séparées quand d'autres cartes permettent de les intercaler, et celle qui demande le nom passe d'abord.
 - Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques.
 
 ## Mesure des progrès
