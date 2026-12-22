@@ -18,6 +18,7 @@ Cette note permet de reprendre le projet dans de nouvelles sessions Claude Code,
 | T2.3, lot 5 de mots | Fusionné, PR #19 : 38 mots, **152 mots validés** (F-42 atteint pour les mots ; 22 figures sur 25, les 3 restantes à arbitrer). Audit reporté (`content/reviews/2026-12-23-mots-lot-5-audit.md`) |
 | T2.4a (cartes de révision) | Fusionné, PR #13 (`3f78df6`). Pas encore essayé sur téléphone ni déployé |
 | T2.4b (production libre) | Fusionné, PR #14 (`0491fc9`), prompt testé (11 ancrages sur 11 à 1 point près). Audit de 5 ancrages (`content/reviews/2026-12-22-audit.md`) reporté à la fin du jalon. Ancrages de figures après le lot de figures |
+| T2.4b, ancrages de figures | Fusionné, PR #20 : `production-evaluate@2` (19 ancrages sur 19 à 1 point près), ligatures ignorées à la saisie. Audit reporté (`content/reviews/2026-12-23-ancrages-figures-audit.md`) |
 | Déploiement | `talk-api` et `talk-web` déployés le 2026-12-21 depuis `main` (`8a8f70f`) sur le compte Cloudflare personnel |
 | Coût API Anthropic de l'app | Environ 0,40 $ en décembre, plafond mensuel 10 $ |
 | Tests | `pnpm check` au vert sur `main` après la PR #15 |
@@ -90,7 +91,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 5. Prochaines étapes
 
-1. Ancrages de production des figures et ligatures dans la saisie des mots, puis T2.4c et T2.5.
+1. T2.5 (hors-ligne), puis T2.4c (« mot plus précis », conception à fixer).
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalons 3 à 5 selon le backlog.
