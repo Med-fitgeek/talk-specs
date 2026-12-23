@@ -52,7 +52,7 @@ draft ──▶ relecture agent ──▶ validated (validatedBy: agent)
 
 | Type | Vérifications |
 |---|---|
-| Tous | Schéma valide ; critères 1 à 8 de la charte ; cohérence avec le niveau et le registre de la roadmap |
+| Tous | Schéma valide ; critères 1 à 8 de la charte ; cohérence avec le niveau et le registre de la roadmap ; « tu » quand le texte s'adresse à l'apprenant (les répliques d'un personnage gardent la forme que la situation appelle, ADR 0013) |
 | `word` | Sens et registre confirmés dans au moins une référence lexicographique (CNRTL / TLFi, Wiktionnaire) ; nuances avec les synonymes exactes ; exemples employant le mot dans le sens défini |
 | `figure` | Définition recoupée dans au moins deux sources ; chaque exemple illustre bien cette figure et pas une voisine ; citations littéraires exactes et correctement attribuées |
 | `technique` | Principe distinct des autres techniques du catalogue ; exemples qui appliquent vraiment la technique ; « quand l'éviter » réaliste |

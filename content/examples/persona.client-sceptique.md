@@ -2,14 +2,14 @@
 id: persona.client-sceptique
 kind: persona
 module: repartie
-level: 2
+level: 1
 version: 1
 status: draft
 sources: [redaction-interne]
 name: Le client sceptique
-role: Responsable achats d'une entreprise cliente fictive, qui évalue votre offre.
+role: Responsable achats d'une entreprise cliente fictive, qui évalue ton offre.
 register: pro-assertif
-hiddenGoal: Obtenir une remise sans s'engager, en testant votre assurance.
+hiddenGoal: Obtenir une remise sans s'engager, en testant ton assurance.
 style: Poli mais froid, phrases courtes, compare sans cesse avec « d'autres fournisseurs », relance sur le prix.
 aggressiveness: 3
 openingLines:
