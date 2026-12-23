@@ -42,3 +42,11 @@ Le jalon 5 ajoute la joute (F-21), le carnet (F-23), le déblocage de la reparti
 - **Joute réservée au niveau 2** : le format resterait fermé des semaines.
 - **Anonymisation sur l'appareil** : peu fiable sur du texte libre.
 - **File d'évaluation automatique** : plus de cas à gérer qu'un bouton, pour un usage rare.
+
+## Précisions (T5.2b)
+
+- Chaque tour garde sa propre évaluation : critères, techniques détectées, piste du debrief, et la meilleure version sur le tour concerné. Un debrief qui échoue se redemande à l'écran ou depuis l'historique.
+- Dans la session du jour, la joute compte pour une unité, quelle que soit la durée. L'alternance commence par la joute ; une joute quittée est reproposée.
+- Les tours d'une joute débriefée entrent dans les courbes de repartie. Un tour muet y compte 0 sur tous les critères. Un tour répondu compte pour la série même si la joute est quittée.
+- Pas d'auto-évaluation en joute, et aucune carte de technique n'est créditée.
+- Le chrono d'un tour attend la fin de la lecture de la réplique. Après une transcription ratée, le tour recommence à l'écrit avec un nouveau chrono.

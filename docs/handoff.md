@@ -112,6 +112,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 10. T5.1 (PR #36) et T5.2a (PR #37) fusionnés le 2026-12-23. Audits en attente pour la fin du jalon, dépôt `talk` : `content/reviews/2026-12-23-personas-audit.md` (3 personnages) et les notes de `joute-test-01` et `joute-test-03` (`packages/prompts/src/joute/grading/2026-12-23.md`).
 
+11. T5.2b et T5.3 fusionnés (PR #38). À essayer sur iPhone : la voix de l'adversaire, puis le micro qui démarre sans toucher après la lecture (sinon la Rapidité reste « non mesurée »). La durée d'une joute de 4 tours (moins de 6 min) n'est pas chronométrée en conditions réelles.
+
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
