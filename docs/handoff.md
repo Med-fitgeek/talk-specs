@@ -116,6 +116,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 12. T5.4 fusionné (PR #39), avec `joute@2`. Au prochain déploiement : déployer `talk-api` (variable `GENERATE_MODEL`) avant `talk-web`. Carnet non essayé sur téléphone.
 
+13. T5.5a fusionné (PR #40) : 8 techniques et 36 scénarios des niveaux 2 à 4. Fiche d'audit `content/reviews/2026-12-23-repartie-niveaux-2-4-audit.md` (5 éléments) pour la fin du jalon.
+
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.

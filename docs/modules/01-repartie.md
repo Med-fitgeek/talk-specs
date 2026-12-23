@@ -86,6 +86,15 @@ L'ouverture de la joute, son déroulement et le choix des personnages : [ADR 001
 
 Les seuils sont à calibrer après deux semaines d'usage.
 
+### Calcul des conditions (T5.5b)
+
+- « 10 drills » : les 10 derniers drills d'entraînement évalués sur des scénarios du corpus (ni test, ni carnet, ni joute). Il en faut 10.
+- « Score moyen » : moyenne de tous les critères notés, Rapidité comprise.
+- Niveau 1 vers 2 : les 5 techniques du niveau 1 au statut « acquis » et le score moyen sur les 10 derniers drills.
+- Niveau 2 vers 3 : délai médian des 10 derniers drills répondus, à l'oral comme à l'écrit, et 3 joutes terminées.
+- Niveau 3 vers 4 : score moyen des 10 derniers drills du registre informel. Niveau 4 vers 5 : note « effet » moyenne des 10 derniers drills du registre humour.
+- La condition est vérifiée sur l'appareil. Un niveau ouvert ne se referme pas, et on monte d'un niveau à la fois.
+
 ## Carnet de l'esprit de l'escalier
 
 Champs d'une entrée :
