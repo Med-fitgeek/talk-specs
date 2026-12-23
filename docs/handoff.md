@@ -98,7 +98,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 1. Jalon 2 développé. Reste à l'utilisateur : la fiche [audit-jalon-2.md](audit-jalon-2.md) (25 audits ; les 4 arbitrages sont tranchés, PR #23, 25 figures et 153 mots validés, redéployées), le déploiement et l'essai sur téléphone. La délégation élargie du 2026-12-22 prend fin ici ; le jalon 3 démarre à sa demande.
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
-4. Jalon 3 lancé le 2026-12-23 : T3.1, T3.2a, T3.2b, T3.3, une session de développement à la fois (ADR 0011). T3.1 fusionné (PR #24), fiche PREP validée par l'utilisateur ; T3.2a fusionné (PR #25, 20 sujets validés, fiche d'audit de 3 sujets à remplir en fin de jalon) ; T3.2b en PR #26, en attente des 6 notes de l'utilisateur avant tests de prompt et fusion ; T3.3 en cours. Jalons 4 et 5 ensuite.
+4. Jalon 3 lancé le 2026-12-23 : T3.1, T3.2a, T3.2b, T3.3, une session de développement à la fois (ADR 0011). T3.1 fusionné (PR #24), fiche PREP validée par l'utilisateur ; T3.2a fusionné (PR #25, 20 sujets validés, fiche d'audit de 3 sujets à remplir en fin de jalon) ; T3.2b en PR #26, en attente des 6 notes de l'utilisateur avant tests de prompt et fusion ; T3.3 fusionné (PR #27 ; fiches d'audit scénarios et technique à remplir en fin de jalon). Jalons 4 et 5 ensuite.
 
 ## 6. Archives
 

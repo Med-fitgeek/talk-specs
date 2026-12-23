@@ -46,7 +46,7 @@ Liste de départ, à rédiger en fiches dans le corpus (`technique`). Chaque fic
 | Pont vers son message | Passer de la question posée au message qu'on veut faire passer |
 | PREP express | Répondre en point, raison, exemple, point en moins de 20 secondes |
 
-**PREP express** porte `requires: framework.prep` : disponible dès que le cadre PREP est reconnu, quel que soit le niveau (F-32, [ADR 0011](../adr/0011-exercice-prep.md)). Elle suit ensuite la règle commune : carte de technique, puis imposable dans les drills une fois reconnue, sur les scénarios qui la suggèrent. Ces drills demandent explicitement une réponse PREP courte.
+**PREP express** porte `requires: framework.prep` : disponible dès que le cadre PREP est reconnu, quel que soit le niveau (F-32, [ADR 0011](../adr/0011-exercice-prep.md)). Elle suit ensuite la règle commune : carte de technique, puis imposable dans les drills une fois reconnue, sur les scénarios qui la suggèrent. Une fois rencontrée, elle reste disponible même si le cadre repasse en apprentissage. Ces drills demandent explicitement une réponse PREP courte.
 
 ## Formats d'exercice
 
