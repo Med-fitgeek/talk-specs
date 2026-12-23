@@ -29,7 +29,7 @@ confusions:
     difference: "La métaphore repose sur une ressemblance ; la métonymie sur un lien réel entre les deux choses."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 6. parallelisme
 
@@ -52,7 +52,7 @@ confusions:
     difference: "L'anaphore répète les mêmes mots en tête ; le parallélisme reproduit une construction."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 7. question-rhetorique
 
@@ -73,7 +73,7 @@ confusions:
     difference: "La question rhétorique affirme sous forme de question ; l'ironie fait entendre le contraire de ce qui est dit, sous n'importe quelle forme."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 8. instaurer
 
@@ -95,7 +95,7 @@ commonMistakes:
   - "Employer « instaurer » pour un objet ou un outil : on installe un serveur, on instaure une règle ou une pratique."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 9. modique
 
@@ -116,7 +116,7 @@ examples:
 commonMistakes: []
 ```
 
-Verdict :
+Verdict : juste
 
 ### 10. suggerer
 
@@ -136,7 +136,7 @@ commonMistakes:
   - "« Suggérer quelqu'un de faire quelque chose » est incorrect : on suggère quelque chose à quelqu'un, ou on lui suggère de faire quelque chose."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 11. vivement
 
@@ -155,7 +155,7 @@ examples:
 commonMistakes: []
 ```
 
-Verdict :
+Verdict : juste
 
 ### 12. autrement-dit
 
@@ -173,7 +173,7 @@ examples:
   - "Elle a beaucoup de travail ce week-end, autrement dit ne l'attends pas."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 13. contre-exemple
 
@@ -191,7 +191,7 @@ examples:
   - "Les ados ne se lèvent jamais tôt ? Ma nièce est un contre-exemple."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 14. neanmoins
 
@@ -209,7 +209,7 @@ examples:
   - "Je comprends que tu sois fatigué, j'aimerais néanmoins que tu passes dire bonjour."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 15. appeler-un-chat-un-chat
 
@@ -227,7 +227,7 @@ examples:
   - "J'aime bien Sofia, avec elle on peut appeler un chat un chat."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 16. couper-la-poire-en-deux
 
@@ -245,7 +245,7 @@ examples:
   - "Tu préfères la mer et moi la montagne, on va couper la poire en deux et faire une semaine de chaque."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 17. prendre-le-taureau-par-les-cornes
 
@@ -263,7 +263,7 @@ examples:
   - "J'ai fini par prendre le taureau par les cornes et appeler mon père pour qu'on s'explique."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 18. arbitrer
 
@@ -278,7 +278,7 @@ examples:
   - "Qui arbitre quand les deux équipes réclament la même personne ?"
 ```
 
-Verdict :
+Verdict : juste
 
 ### 19. moratoire
 
@@ -293,7 +293,7 @@ examples:
   - "La mairie a voté un moratoire sur les nouveaux panneaux publicitaires."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 20. peremptoire
 
@@ -308,7 +308,7 @@ examples:
   - "Mon oncle a des avis péremptoires sur l'éducation des enfants des autres."
 ```
 
-Verdict :
+Verdict : juste
 
 ### 21. remettre-les-pendules-a-l-heure
 
@@ -323,7 +323,7 @@ examples:
   - "Il croyait que je faisais toujours les courses, j'ai dû remettre les pendules à l'heure."
 ```
 
-Verdict :
+Verdict : juste
 
 ## 3. Audit des notes (0 à 3)
 
@@ -334,7 +334,7 @@ Verdict :
 - Réponse : « J'ai recensé mon repas de midi, c'était des pâtes. »
 - Notes : exactitude 0, naturel 0, registre 2
 
-Verdict :
+Verdict : juste
 
 ### 23. prod-test-07
 
@@ -343,7 +343,7 @@ Verdict :
 - Réponse : « Le coût de la licence, il est pas négligeable, franchement ça pique. »
 - Notes : exactitude 3, naturel 2, registre 0
 
-Verdict :
+Verdict : juste
 
 ### 24. prod-test-08
 
@@ -352,7 +352,7 @@ Verdict :
 - Réponse : « J'ai entrepris de faire la peinture du salon, c'est un gros chantier mais je me lance. »
 - Notes : exactitude 3, naturel 2, registre 3
 
-Verdict :
+Verdict : juste
 
 ### 25. prod-test-03
 
@@ -361,7 +361,7 @@ Verdict :
 - Réponse : « Il est capital que nous obtenions leur accord avant de poursuivre. »
 - Notes : exactitude 3, naturel 3, registre 3
 
-Verdict :
+Verdict : juste
 
 ### 26. prod-cal-10
 
@@ -370,7 +370,7 @@ Verdict :
 - Réponse : « On dispose que de deux jours pour boucler la démo. »
 - Notes : exactitude 2, naturel 2, registre 2
 
-Verdict :
+Verdict : juste
 
 ### 27. prod-test-14
 
@@ -379,7 +379,7 @@ Verdict :
 - Réponse : « Mon imprimante a décidé de faire grève juste au moment où je devais partir. »
 - Notes : exactitude 3, naturel 3, registre 3
 
-Verdict :
+Verdict : juste
 
 ### 28. prod-cal-11
 
@@ -388,7 +388,7 @@ Verdict :
 - Réponse : « Chercher un fichier dans notre partage, c'est comme chercher une chaussette dans le tambour : on sait qu'elle y est, mais où ? »
 - Notes : exactitude 3, naturel 3, registre 3
 
-Verdict :
+Verdict : juste
 
 ### 29. prod-test-18
 
@@ -397,6 +397,6 @@ Verdict :
 - Réponse : « Sérieux, tu crois que ce truc va se déployer tout seul ? »
 - Notes : exactitude 3, naturel 3, registre 0
 
-Verdict :
+Verdict : juste
 
 _Fiche préparée par une IA, à relire par un humain._
