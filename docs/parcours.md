@@ -1,6 +1,6 @@
 # Parcours (jalon 6)
 
-Spec de l'onglet « Parcours », d'après l'[ADR 0014](adr/0014-chrono-et-parcours.md). À valider avec la maquette avant tout développement (T6.2).
+Spec de l'onglet « Parcours », d'après l'[ADR 0014](adr/0014-chrono-et-parcours.md). Validée par l'utilisateur le 2026-12-23 avec la maquette ([source](maquettes/parcours.dc.html), progression fictive). La spec fait foi ; la maquette donne l'intention visuelle.
 
 ## Navigation
 

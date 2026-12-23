@@ -95,7 +95,10 @@ Objectif : faire chaque jour des drills éclairs réels.
 |---|---|---|
 | T6.1 | Chrono : lecture avant le lancement (drill, prise de parole), délai de lecture en joute, marque sur la courbe Rapidité ([ADR 0014](adr/0014-chrono-et-parcours.md)) | Aucun texte à lire ne décompte le chrono, sauf la réplique ou le sujet |
 | T6.2 | Parcours : spec et maquette cliquable | Validées par l'utilisateur |
-| T6.3 | Parcours : onglet, pages par catégorie, étapes, introductions de niveau | Découpé après T6.2 |
+| T6.3a | Moteur : états et progression des étapes ([parcours.md](parcours.md)) | Tests du moteur au vert |
+| T6.3b | Onglet « Parcours », accueil, pages de catégorie ; page Techniques supprimée | Chaque étape est atteignable, e2e au vert |
+| T6.3c | Pages d'étape, entraînement limité à l'étape | Une étape se lit hors-ligne et s'entraîne |
+| T6.3d | Introductions des 7 niveaux de vocabulaire et de figures (ADR 0009) | Éléments `validated` |
 
 ## Après le MVP
 
