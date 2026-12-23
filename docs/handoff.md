@@ -140,6 +140,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
     Non couverts par la recette : feedback d'une prise de parole et d'une production, clôture de session, la plupart des questions du test.
 
+26. Nouvelle icône « la réplique » (PR #54) et `talk-web` déployé le 2026-12-23 depuis `main` (`44d70f3`, version `cd711f3a`) à la demande de l'utilisateur. `talk-api` inchangé. Essai sur iPhone à faire.
+
 ## 6. Archives
 16. Essai iPhone fait par l'utilisateur le 2026-12-23 (« pas mal », avec des améliorations) : cadrage dans l'[ADR 0014](adr/0014-chrono-et-parcours.md) et jalon 6 du [backlog](backlog.md). Délégation (« oui aux cinq ») : règles du jalon 5 pour T6.1 à T6.3 ; restent à l'utilisateur le déploiement, le téléphone et la validation de la maquette. T6.1 avant son test de départ.
 17. T6.1 fusionné (PR #43, `main` du dépôt `talk` en `47200f1`), `pnpm check` au vert sur `main`. `talk-api` puis `talk-web` déployés le 2026-12-23 depuis `47200f1` à la demande de l'utilisateur ; non essayé sur iPhone (vérifier à l'oral, voix coupée, que le délai de réponse reste mesuré). La courbe marque le changement au 2026-12-23 (`CHRONO_CHANGE_DAY`). Suite : T6.2, spec et maquette du parcours.
