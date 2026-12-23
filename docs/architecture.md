@@ -174,7 +174,7 @@ Le mode libre ne crée pas de Session. Les tentatives d'un test sont rattachées
 | Route | Entrée | Sortie | Modèle |
 |---|---|---|---|
 | `POST /transcribe` | audio (webm/mp4), langue | mots horodatés, texte | Whisper sur Workers AI |
-| `POST /generate` | type d'exercice, éléments du corpus, niveau, registre | situation(s) validée(s) | Haiku |
+| `POST /generate` | au MVP : une entrée anonymisée du carnet et son registre (ADR 0013) | situation(s) validée(s) | Haiku |
 | `POST /evaluate` | type d'exercice, consigne, réponse, mesures, version de rubrique | évaluation validée (streaming) | Sonnet |
 | `POST /joute` | personnage, historique, réponse | réplique (streaming), puis debrief au dernier tour | Sonnet |
 | `POST /anonymize` | texte du carnet | proposition anonymisée | Haiku |
@@ -185,7 +185,7 @@ Règles communes :
 - Entrées et sorties validées par les schémas de `shared`.
 - Le Worker n'enregistre ni l'audio ni les textes. Les journaux ne contiennent que des métadonnées (route, durée, jetons consommés).
 - Le corpus nécessaire à un appel est envoyé par le client (il est embarqué dans l'app), pour que le Worker reste sans état.
-- Mise en cache des générations de situations par clé (type, éléments, niveau) dans Workers KV, pour réduire le coût.
+- Les variantes du carnet ne sont pas mises en cache : le texte est personnel. Un cache ne se justifierait que pour des générations tirées du seul corpus.
 
 ## Hors-ligne
 

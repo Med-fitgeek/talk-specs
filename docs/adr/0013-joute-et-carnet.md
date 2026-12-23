@@ -50,3 +50,11 @@ Le jalon 5 ajoute la joute (F-21), le carnet (F-23), le déblocage de la reparti
 - Les tours d'une joute débriefée entrent dans les courbes de repartie. Un tour muet y compte 0 sur tous les critères. Un tour répondu compte pour la série même si la joute est quittée.
 - Pas d'auto-évaluation en joute, et aucune carte de technique n'est créditée.
 - Le chrono d'un tour attend la fin de la lecture de la réplique. Après une transcription ratée, le tour recommence à l'écrit avec un nouveau chrono.
+
+## Précisions (T5.4)
+
+- Les quatre registres sont proposés à la saisie, même non débloqués, et les variantes entrent dans les drills quel que soit le niveau.
+- « Prioritaire la première semaine » : une variante a 5 fois plus de chances d'être tirée pendant 7 jours, puis le même poids qu'un autre scénario.
+- Les drills du carnet n'imposent aucune technique ; leur chrono suit le niveau.
+- Une entrée ne se modifie pas. La supprimer conserve dans l'historique les réponses déjà données, avec leur texte anonymisé.
+- `POST /generate` reçoit la situation validée et son registre. Ses réponses ne sont pas mises en cache, le texte étant personnel.
