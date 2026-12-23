@@ -124,6 +124,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 ## 6. Archives
 16. Essai iPhone fait par l'utilisateur le 2026-12-23 (« pas mal », avec des améliorations) : cadrage dans l'[ADR 0014](adr/0014-chrono-et-parcours.md) et jalon 6 du [backlog](backlog.md). Délégation (« oui aux cinq ») : règles du jalon 5 pour T6.1 à T6.3 ; restent à l'utilisateur le déploiement, le téléphone et la validation de la maquette. T6.1 avant son test de départ.
+17. T6.1 fusionné (PR #43, `main` du dépôt `talk` en `47200f1`), `pnpm check` au vert sur `main`. Non déployé ; non essayé sur iPhone (vérifier à l'oral, voix coupée, que le délai de réponse reste mesuré). La courbe marque le changement au 2026-12-23 (`CHRONO_CHANGE_DAY`), à ajuster si le déploiement est plus tardif. Suite : T6.2, spec et maquette du parcours.
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
 
