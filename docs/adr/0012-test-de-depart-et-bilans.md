@@ -21,6 +21,13 @@ F-54 demande un test de départ puis un bilan toutes les 4 semaines, à contenu 
 - **Reprise** : chaque réponse est enregistrée aussitôt, un test interrompu reprend à l'item suivant. Les résultats sont calculés quand toutes les évaluations sont arrivées.
 - **Proposition** : sur l'accueil tant qu'aucun test de départ n'est fini, puis 28 jours après la fin du dernier test. Jamais bloquant.
 
+## Précisions (T4.3b)
+
+- Un drill ou une prise de parole sans réponse n'est pas évalué et compte 0.
+- Les six figures proposées sont tirées des dix figures des tests : avec tout le catalogue, deux réponses pouvaient se défendre.
+- Les réponses modèles des drills s'appuient sur les techniques de niveau 1 dans tous les tests.
+- Une question quittée avant d'y répondre recommence à la reprise.
+
 ## Conséquences
 
 - Environ 80 éléments à rédiger, relire et auditer ; le jeu de test du relecteur est étendu aux phrases et aux extraits avant d'en valider.
