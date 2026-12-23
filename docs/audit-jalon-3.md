@@ -1,5 +1,7 @@
 # Fiche unique de fin de jalon 3
 
+**Résultat (2026-12-23)** : 11 juste, 0 erreur. Aucun lot ne repasse en relecture.
+
 11 audits. Répondez « juste » ou « erreur » (avec une remarque) sous chaque ligne, ou dictez-moi les numéros en erreur. Plus d'une erreur sur 10 éléments audités renvoie le lot concerné en relecture. Les ancrages (8 à 11) sont le seul contrôle humain sur la notation PREP. La fiche du jalon 2 ([audit-jalon-2.md](audit-jalon-2.md)) reste ouverte.
 
 ## 1. topic.cadeau-ou-experience
@@ -9,7 +11,7 @@ question: "Vaut-il mieux offrir un objet ou une sortie à un proche ?"
 theme: "famille et amis"
 ```
 
-Verdict :
+Verdict : juste
 
 ## 2. topic.vacances-organisees
 
@@ -18,7 +20,7 @@ question: "En vacances, vaut-il mieux tout prévoir à l'avance ou improviser su
 theme: "loisirs"
 ```
 
-Verdict :
+Verdict : juste
 
 ## 3. topic.client-insatisfait
 
@@ -27,7 +29,7 @@ question: "Que faire en premier quand un client se dit déçu ?"
 theme: "démos et clients"
 ```
 
-Verdict :
+Verdict : juste
 
 ## 4. scenario.apport-annuel
 
@@ -39,7 +41,7 @@ suggestedTechniques:
   [technique.demander-une-precision, technique.silence-assume, technique.prep-express]
 ```
 
-Verdict :
+Verdict : juste
 
 ## 5. scenario.trop-petits
 
@@ -51,7 +53,7 @@ suggestedTechniques:
   [technique.conceder-puis-contrer, technique.retourner-la-question, technique.prep-express]
 ```
 
-Verdict :
+Verdict : juste
 
 ## 6. scenario.equipe-trop-chere
 
@@ -63,7 +65,7 @@ suggestedTechniques:
   [technique.demander-une-precision, technique.conceder-puis-contrer, technique.prep-express]
 ```
 
-Verdict :
+Verdict : juste
 
 ## 7. technique.prep-express
 
@@ -98,7 +100,7 @@ examples:
     comment: "La position, la raison, l'anecdote et la reprise tiennent en quatre phrases, avec le sourire."
 ```
 
-Verdict :
+Verdict : juste
 
 ## 8. Ancrage prep-cal-02 (calibration)
 
@@ -108,7 +110,7 @@ Sujet : Faut-il bannir le téléphone à table quand on reçoit des amis ?, à l
 
 Notes : cadre 0, clarte 0, appuis 1, concision 0, enchainements 1.
 
-Verdict :
+Verdict : juste
 
 ## 9. Ancrage prep-cal-03 (calibration)
 
@@ -118,7 +120,7 @@ Sujet : La documentation doit-elle s'écrire avant ou après le développement ?
 
 Notes : cadre 1, clarte 2, appuis 1, concision 3, enchainements 2.
 
-Verdict :
+Verdict : juste
 
 ## 10. Ancrage prep-test-05 (test)
 
@@ -128,7 +130,7 @@ Sujet : Vaut-il mieux relire le code à deux, côte à côte, ou chacun de son c
 
 Notes : cadre 3, clarte 3, appuis 3, concision 3, enchainements 3.
 
-Verdict :
+Verdict : juste
 
 ## 11. Ancrage prep-test-10 (test)
 
@@ -138,4 +140,4 @@ Sujet : Pour vivre au quotidien, qu'est-ce qui l'emporte : la ville ou la campag
 
 Notes : cadre 3, clarte 3, appuis 3, concision 2, enchainements 2.
 
-Verdict :
+Verdict : juste

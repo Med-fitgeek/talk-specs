@@ -103,6 +103,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 4. Jalon 3 lancé le 2026-12-23 : T3.1, T3.2a, T3.2b, T3.3, une session de développement à la fois (ADR 0011). T3.1 fusionné (PR #24), fiche PREP validée par l'utilisateur ; T3.2a fusionné (PR #25, 20 sujets validés, fiche d'audit de 3 sujets à remplir en fin de jalon) ; T3.2b fusionné (PR #26, `structuration-evaluate@1`, 16 ancrages par consensus, 10 sur 10 après deux précisions du prompt faites sur les ancrages de test, environ 0,30 $) ; T3.3 fusionné (PR #27 ; fiches d'audit scénarios et technique à remplir en fin de jalon). Jalon 3 terminé le 2026-12-23 (`main` `f2128be`, `pnpm check` et e2e au vert), `talk-api` et `talk-web` déployés à la demande de l'utilisateur. Reste à l'utilisateur : [audit-jalon-3.md](audit-jalon-3.md), [audit-jalon-2.md](audit-jalon-2.md). Essai sur téléphone fait par l'utilisateur le 2026-12-23, sans problème signalé. La délégation élargie prend fin ici. Jalons 4 et 5 ensuite, à sa demande.
 
 5. Jalon 4 lancé le 2026-12-23 : T4.1a, T4.1b, T4.2, T4.3a, T4.3b, T4.4, T4.5 (ADR 0012, règles de session dans pedagogy.md). Session longue du week-end reportée après le jalon 5.
+6. Audit du jalon 3 fait le 2026-12-23 : 11 juste, 0 erreur. Résultats à reporter dans les rapports de lot du dépôt `talk` avec une prochaine PR. L'audit du jalon 2 reste ouvert.
 
 ## 6. Archives
 
