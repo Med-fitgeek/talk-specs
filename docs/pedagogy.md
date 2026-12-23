@@ -46,7 +46,7 @@ Règles de composition :
 - Une seule nouvelle notion par jour, toutes catégories confondues (cadre, technique, mot, figure) : celle qui attend depuis le plus longtemps, dans cet ordre en cas d'égalité. Mots et figures sont introduits par niveau, `order`, puis id.
 - Un mot ou une figure a deux cartes, présentées à l'introduction. Une carte restée sans réponse est reproposée.
 - Plafond des révisions : 10 cartes par jour, toutes catégories. Les deux cartes d'un même élément sont séparées quand d'autres cartes permettent de les intercaler, et celle qui demande le nom passe d'abord.
-- Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques.
+- Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques. Les révisions y sont offertes toutes mêlées ou par module ; la nouvelle notion du jour ne paraît que dans son module.
 
 ### Règles précises
 
