@@ -166,7 +166,7 @@ Une ligne par réponse à une carte, à partir du jalon 4. Elle porte le taux de
 
 Le mode libre ne crée pas de Session. Les tentatives d'un test sont rattachées à une Session `assessment`.
 
-**Export** (F-04) : un fichier JSON avec `formatVersion`, profil, tentatives, états de révision, journal, sessions et bilans. L'import remplace toutes les données, après confirmation. L'effacement vide tout et désactive le rappel.
+**Export** (F-04) : un fichier JSON avec `formatVersion`, profil, tentatives, états de révision, journal, sessions et bilans. L'import remplace toutes les données, après confirmation. L'effacement vide tout et désactive le rappel. Les dates s'écrivent `{"$date": "…"}`. L'import garde l'heure de rappel de l'appareil et refuse un fichier dont des lignes n'appartiennent pas à son profil. Si le serveur de rappel est injoignable, rien n'est effacé tant que l'utilisateur ne l'a pas confirmé.
 
 ## API du Worker
 

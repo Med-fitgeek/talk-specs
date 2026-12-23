@@ -104,6 +104,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 5. Jalon 4 lancé le 2026-12-23 : T4.1a, T4.1b, T4.2, T4.3a, T4.3b, T4.4, T4.5 (ADR 0012, règles de session dans pedagogy.md). Session longue du week-end reportée après le jalon 5.
 6. Audit du jalon 3 fait le 2026-12-23 : 11 juste, 0 erreur. Résultats à reporter dans les rapports de lot du dépôt `talk` avec une prochaine PR. Audit du jalon 2 fait le 2026-12-23 : 25 juste, 0 erreur (fiche `audit-jalon-2.md`) ; à reporter dans les fiches de lot du dépôt `talk` avec la même PR. Essai sur téléphone fait par l'utilisateur (« c'est bon ») : **jalon 2 clos**.
+7. Jalon 4 terminé le 2026-12-23 : PR #28 à #34 fusionnées, non déployé, non essayé sur téléphone. Restent à l'utilisateur, dans cet ordre : déployer, essayer sur téléphone, passer le test de départ, puis seulement remplir la fiche d'audit des versions de test (dépôt `talk`, `content/reviews/2026-12-23-versions-de-test-audit.md`), car la lire avant fausserait le test. Deux phrases de test en `escalate` restent en `draft` ; les versions sont complètes sans elles. La délégation du jalon 4 prend fin ici. Jalon 5 à sa demande.
 
 ## 6. Archives
 
