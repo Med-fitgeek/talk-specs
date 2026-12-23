@@ -130,6 +130,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 20. T6.3a et b fusionnés (PR #44, `main` du dépôt `talk` en `658eea5`, `pnpm check` au vert). Non déployé, non essayé sur iPhone. T6.3c lancé.
 21. T6.3c fusionné (PR #45). À signaler à l'utilisateur : sur une technique découverte mais pas encore reconnue, le drill imposé reste fermé (ADR 0010) ; sans carte due, l'étape n'offre rien à faire ce jour-là. T6.3d lancé (introductions des niveaux).
 22. T6.3d fusionné (PR #46, `main` du dépôt `talk` en `f83c90f`, `pnpm check` au vert, 374 éléments validés) : **jalon 6 développé**, non déployé. Restent à l'utilisateur : déploiement, essai sur iPhone, audit de 3 introductions (dépôt `talk`, `content/reviews/2026-12-23-introduction-audit.md`). À reporter avec une prochaine PR : les copies des skills `write-content` et `review-content` du dépôt `talk`.
+23. Jalon 6 déployé le 2026-12-23 (`talk-api` puis `talk-web`, depuis `f83c90f`) à la demande de l'utilisateur ; non essayé sur iPhone.
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
 
