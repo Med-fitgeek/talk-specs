@@ -127,6 +127,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 17. T6.1 fusionné (PR #43, `main` du dépôt `talk` en `47200f1`), `pnpm check` au vert sur `main`. `talk-api` puis `talk-web` déployés le 2026-12-23 depuis `47200f1` à la demande de l'utilisateur ; non essayé sur iPhone (vérifier à l'oral, voix coupée, que le délai de réponse reste mesuré). La courbe marque le changement au 2026-12-23 (`CHRONO_CHANGE_DAY`). Suite : T6.2, spec et maquette du parcours.
 18. T6.2 en attente de validation par l'utilisateur : spec [parcours.md](parcours.md) et maquette cliquable privée (https://claude.ai/artifact/QGKuE52LDir4oLzjWEshx3). Aucun développement du parcours avant son accord.
 19. Parcours validé par l'utilisateur le 2026-12-23 (T6.2 clos). T6.3 lancé : PR 1 = T6.3a et T6.3b, PR 2 = T6.3c, PR 3 = T6.3d. La supervision relit et fusionne ; déploiement à la demande de l'utilisateur.
+20. T6.3a et b fusionnés (PR #44, `main` du dépôt `talk` en `658eea5`, `pnpm check` au vert). Non déployé, non essayé sur iPhone. T6.3c lancé.
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
 

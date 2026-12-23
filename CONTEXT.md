@@ -44,5 +44,7 @@ Termes du produit, à employer tels quels dans les docs, le code et les prompts.
 
 - **Session du jour** (`daily`) : composée automatiquement, 10 à 15 minutes.
 - **Session longue** (`weekend`) : environ 30 minutes, joutes et cadres exigeants.
-- **Mode libre** (`free`) : exercice choisi à la carte.
+- **Mode libre** (`free`) : exercice choisi à la carte, depuis l'onglet « Parcours ».
+- **Parcours** (`learningPath`) : chemin des étapes d'une catégorie ([docs/parcours.md](docs/parcours.md)).
+- **Étape** (`step`) : technique, cadre ou niveau d'un parcours ; verrouillée, à découvrir, en cours ou acquise. À distinguer de l'étape d'une session du jour.
 - **Série** (`streak`) : nombre de jours consécutifs avec au moins une session.
