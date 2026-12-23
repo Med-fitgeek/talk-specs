@@ -2,11 +2,13 @@
 
 Spec de l'onglet « Parcours », d'après l'[ADR 0014](adr/0014-chrono-et-parcours.md). Validée par l'utilisateur le 2026-12-23 avec la maquette ([source](maquettes/parcours.dc.html), progression fictive). La spec fait foi ; la maquette donne l'intention visuelle.
 
+Depuis l'[ADR 0015](adr/0015-interface-atelier.md), la navigation et la présentation suivent [design.md](design.md). Les étapes, leurs états et leur contenu ci-dessous ne changent pas.
+
 ## Navigation
 
 - Onglets : Aujourd'hui, **Parcours** (ex-« Libre »), Progression, Réglages.
-- L'accueil du parcours liste les quatre catégories, chacune avec sa barre de progression (étapes acquises sur le total) et le nom de l'étape en cours.
-- « Réviser tout » reste sur cet accueil, avec le nombre de cartes dues.
+- L'onglet ouvre la dernière catégorie consultée ; les quatre sont en pastilles. Chaque page montre sa barre de progression (étapes acquises sur le total).
+- « Réviser tout » est sur chaque page de catégorie, avec le nombre de cartes dues.
 - La page Techniques disparaît : ses fiches sont dans les étapes.
 
 ## Page d'une catégorie
@@ -31,7 +33,9 @@ Un chemin vertical d'étapes, groupées par niveau. Chaque niveau affiche sa con
 
 Les règles de déblocage et la règle d'une nouvelle notion par jour ne changent pas. Une étape « à découvrir » propose « Découvrir » si la nouvelle notion du jour est libre et que c'est la suivante dans l'ordre ; sinon elle indique quand elle viendra.
 
-## Page d'une étape
+## Contenu d'une étape
+
+Il s'ouvre dans un panneau, « S'entraîner » en premier.
 
 1. **Comprendre** : la fiche validée (définition, quand l'utiliser, exemples). Pour un niveau de vocabulaire ou de figures, une courte introduction (à rédiger, relue selon l'[ADR 0009](adr/0009-validation-du-contenu.md)), puis la liste des éléments avec leur statut.
 2. **S'entraîner**, limité à l'étape :

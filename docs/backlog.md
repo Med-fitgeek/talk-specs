@@ -100,6 +100,20 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T6.3c | Pages d'étape, entraînement limité à l'étape | Une étape se lit hors-ligne et s'entraîne |
 | T6.3d | Introductions des 7 niveaux de vocabulaire et de figures (ADR 0009) | Éléments `validated` |
 
+## Jalon 7 : interface « Atelier » (ADR 0015)
+
+Spec : [design.md](design.md). Les tickets se font dans l'ordre. Chacun laisse l'app utilisable, avec `pnpm check` et les e2e au vert, et des captures à 375 × 812 en clair et en sombre. Un seul déploiement, à la fin.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T7.1 | Fondations : jetons, thèmes clair et sombre, typographie, boutons et champs, barre d'onglets en bas, en-tête supprimé, manifeste | Tous les écrans existants sont lisibles dans les deux thèmes |
+| T7.2 | Aujourd'hui : jours de la semaine (moteur, en TDD), carte de session et ses états, place du test, clôture, annonce de niveau | Les états de la section 5 sont atteignables |
+| T7.3 | Exercices en plein écran : drill, chrono, transcription, auto-évaluation, feedback, prise de parole, production, états d'erreur | Aucun onglet pendant un exercice ; « Valider » visible clavier ouvert |
+| T7.4 | Cartes de révision, nouvelle notion, joute, carnet, test de départ et bilans | Même règle générale : rien n'est retiré |
+| T7.5 | Parcours : pastilles, chemin, niveau replié, panneau d'étape | Chaque étape est atteignable et lisible hors-ligne |
+| T7.6 | Progression (une mesure à la fois, historique par jour) et Réglages | Toutes les mesures et actions actuelles sont présentes |
+| T7.7 | Recette : contrastes, cibles de 44 px, focus, réduction des animations, hors-ligne | Recette notée dans la note de passation |
+
 ## Après le MVP
 
 - Drills hors-ligne : réserve locale de situations et évaluation différée.

@@ -65,7 +65,8 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 - **F-50 Session du jour** : composée automatiquement selon [pedagogy.md](pedagogy.md), durée cible configurable (10 ou 15 minutes).
 - **F-51 Mode libre** : choisir un module et un format. Présenté comme un parcours par catégorie ([ADR 0014](adr/0014-chrono-et-parcours.md), jalon 6).
 - **F-52 Rappel** : notification push quotidienne à l'heure choisie (sur iOS, uniquement avec l'app installée).
-- **F-53 Série de jours** affichée sur l'accueil.
+- **F-53 Série de jours** affichée sur l'accueil, avec la semaine en cours en sept cases ([ADR 0015](adr/0015-interface-atelier.md)).
+- **F-57 Interface** : présentation et ergonomie selon [design.md](design.md), thèmes clair et sombre.
 - **F-54 Test de départ** au premier lancement, puis **bilan** proposé toutes les 4 semaines ([ADR 0012](adr/0012-test-de-depart-et-bilans.md)).
 - **F-55 Tableau de progression** : courbes des indicateurs de [pedagogy.md](pedagogy.md), comparaison des bilans.
 - **F-56 Historique** : liste des tentatives, avec réponse, évaluation et réponses modèles.
