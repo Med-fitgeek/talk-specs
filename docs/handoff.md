@@ -124,6 +124,22 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 24. Jalon 7 lancé le 2026-12-23 : interface « Atelier » ([ADR 0015](adr/0015-interface-atelier.md), [design.md](design.md), T7.1 à T7.7 du [backlog](backlog.md)). Délégation (« oui, les quatre ») : la supervision enchaîne avec une session de développement à la fois, relit et fusionne. Restent à l'utilisateur le déploiement (un seul, en fin de jalon), les tests sur iPhone et toute dépense de plus de 1 $ sur un ticket.
 
+25. Jalon 7 développé le 2026-12-23 : T7.1 à T7.7 fusionnés (PR #47 à #53, `main` du dépôt `talk` en `f18a56e`), non déployé. Seul `talk-web` change : `pnpm --filter @talk/web run deploy`. Restent à l'utilisateur le déploiement et l'essai sur iPhone.
+
+    Recette T7.7 (rapportée par la session de développement : 48 écrans et états, build local dans Chrome, clair et sombre à 375 et 430 px, texte à 200 % en clair à 375 px) :
+
+    | Point | Résultat |
+    |---|---|
+    | Contrastes AA du texte | conforme (éléments désactivés exclus) |
+    | Contrastes des champs | corrigé (jeton `field-edge`) ; icônes et anneau de focus non mesurés |
+    | Cibles de 44 px, focus et clavier | corrigé |
+    | Panneau d'étape, réduction des animations, hors-ligne, débordement | conforme |
+    | Texte à 200 % | corrigé ; les noms d'onglets grossissent à peine, les dates des courbes pas du tout |
+    | Rien de perdu depuis le jalon 6 | corrigé : consigne d'installation et libellé du mode de réponse au test rétablis |
+    | `pnpm check`, e2e | 598 passés (10 tests de prompts ignorés), 26 sur 26 |
+
+    Non couverts par la recette : feedback d'une prise de parole et d'une production, clôture de session, la plupart des questions du test.
+
 ## 6. Archives
 16. Essai iPhone fait par l'utilisateur le 2026-12-23 (« pas mal », avec des améliorations) : cadrage dans l'[ADR 0014](adr/0014-chrono-et-parcours.md) et jalon 6 du [backlog](backlog.md). Délégation (« oui aux cinq ») : règles du jalon 5 pour T6.1 à T6.3 ; restent à l'utilisateur le déploiement, le téléphone et la validation de la maquette. T6.1 avant son test de départ.
 17. T6.1 fusionné (PR #43, `main` du dépôt `talk` en `47200f1`), `pnpm check` au vert sur `main`. `talk-api` puis `talk-web` déployés le 2026-12-23 depuis `47200f1` à la demande de l'utilisateur ; non essayé sur iPhone (vérifier à l'oral, voix coupée, que le délai de réponse reste mesuré). La courbe marque le changement au 2026-12-23 (`CHRONO_CHANGE_DAY`). Suite : T6.2, spec et maquette du parcours.

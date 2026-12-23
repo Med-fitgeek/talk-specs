@@ -25,7 +25,8 @@ La maquette contient des raccourcis (menu « Écrans », bascule de thème, clav
 | `ink` | `#111113` | `#f4f4f5` | texte, fait, sélection neutre |
 | `muted` | `#5c5c63` | `#a1a1aa` | texte secondaire |
 | `line` | `#e4e4e7` | `#2a2a2f` | séparateurs |
-| `line-strong` | `#c4c4ca` | `#48484f` | bords de champs, verrouillé |
+| `line-strong` | `#c4c4ca` | `#48484f` | bords de boutons et de pastilles, verrouillé |
+| `field-edge` | `#85858c` | `#74747d` | bords de champs (3:1 au moins) |
 | `soft` | `#f0f0f2` | `#222227` | zones mises en avant |
 | `accent` | `#46258f` | `#b8a4ff` | action, progression, chrono |
 | `on-accent` | `#ffffff` | `#160a3d` | texte sur accent |
@@ -38,7 +39,7 @@ La carte « Session du jour » est noire dans les deux thèmes (`#111113` ; en s
 - Police système arrondie (`ui-rounded`), aucun fichier à charger. Tailles en `rem` (NF-05) : titre d'écran 30, réplique 23, corps 16 à 17 (champs 17 au moins), secondaire 14, étiquette 12,5 en capitales, chiffres tabulaires.
 - Espacements sur une base de 4 px, marge d'écran 18. Rayons : cartes 22, champs 14, boutons et pastilles arrondis.
 - Bouton principal 54 px de haut ; toute cible 44 px au moins. Largeur maximale 430 px, centrée. Marges de sécurité iOS respectées.
-- Le manifeste et `theme-color` suivent le fond. L'icône de l'app ne change pas.
+- Le manifeste et `theme-color` suivent le fond. L'icône de l'app est « la réplique » : deux bulles qui se répondent, blanche et `#b8a4ff` sur `#111113`, sans marge.
 
 ## 4. Composants
 
@@ -76,7 +77,7 @@ Bouton (principal, contour, discret, danger) ; barre d'onglets (Aujourd'hui, Par
 
 ### Réglages
 
-Listes groupées : session (durée, voix de l'adversaire), rappel et micro, mes données.
+Listes groupées : session (durée, voix de l'adversaire), rappel et micro, mes données. La consigne d'installation est en bas de l'écran.
 
 ## 6. Accessibilité et mouvement
 
