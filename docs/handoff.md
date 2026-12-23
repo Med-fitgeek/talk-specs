@@ -110,6 +110,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 9. T5.0 fusionné le 2026-12-23 (PR #35, non déployé, pas essayé sur téléphone). Points connus, non bloquants : un test e2e hors-ligne (`progress.spec.ts`) a expiré une fois sur 6 passages ; le bouton « Évaluer » peut relancer un appel pendant qu'une évaluation est encore en cours.
 
+10. T5.1 (PR #36) et T5.2a (PR #37) fusionnés le 2026-12-23. Audits en attente pour la fin du jalon, dépôt `talk` : `content/reviews/2026-12-23-personas-audit.md` (3 personnages) et les notes de `joute-test-01` et `joute-test-03` (`packages/prompts/src/joute/grading/2026-12-23.md`).
+
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.

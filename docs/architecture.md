@@ -118,6 +118,7 @@ Une ligne par réponse à une carte, à partir du jalon 4. Elle porte le taux de
 | Champ | Type | Note |
 |---|---|---|
 | sessionId | string \| null | null en mode libre |
+| joute | { id, turn, turns }, facultatif | relie les tours d'une même joute (ADR 0013) |
 | exerciseType | ExerciseType | `flash-drill` au jalon 1, la liste grandit avec les formats |
 | itemIds | string[] | éléments du corpus concernés |
 | prompt | object | situation, consigne, contraintes |

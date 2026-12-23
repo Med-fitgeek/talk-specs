@@ -219,6 +219,24 @@ export const ProductionEvaluation = z.object({
 });
 ```
 
+## Joute (ADR 0013)
+
+`POST /joute` reçoit à chaque réponse `{ persona, turns: 4 | 6, timeLimitSeconds, techniques, exchanges: [{ line, answer }] }` (`answer` vide : temps écoulé). Tant qu'il reste des tours, il renvoie la réplique du personnage ; après la dernière réponse, le debrief :
+
+```ts
+export const JouteDebrief = z.object({
+  rubricVersion: z.literal("repartie-v1"),
+  turns: z.array(z.object({
+    turn: z.number().int().min(1).max(6),
+    criteria: z.object({ pertinence: Criterion, ton: Criterion, concision: Criterion, effet: Criterion }),
+    detectedTechniques: z.array(z.string()),
+  })).min(1).max(6),
+  bestVersion: z.object({ turn: z.number().int().min(1).max(6), technique: z.string(), text: z.string() }), // meilleure version de la réplique la plus faible
+  tip: z.string(),
+  privacyFlag: z.boolean(),
+});
+```
+
 ## Transcription
 
 Sortie de `POST /transcribe`. Les temps sont en millisecondes entières depuis le début de l'enregistrement.
