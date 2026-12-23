@@ -15,6 +15,7 @@ Reach for the doc that owns the decision before writing or changing anything:
 - Learning methods and exercise design rules: [docs/pedagogy.md](docs/pedagogy.md). It overrides other specs unless an ADR says otherwise.
 - What the MVP does and how it is accepted: [docs/PRD.md](docs/PRD.md) (requirement ids `F-xx`, `NF-xx`).
 - A module's levels, formats and content: [docs/modules/](docs/modules/).
+- The « Parcours » tab, its steps and their states: [docs/parcours.md](docs/parcours.md).
 - Grading: [docs/rubrics/](docs/rubrics/). Rubric ids are versioned (`repartie-v1`).
 - Architecture, data model, API: [docs/architecture.md](docs/architecture.md).
 - Why a choice was made: [docs/adr/](docs/adr/). A new structural decision gets a new ADR.
