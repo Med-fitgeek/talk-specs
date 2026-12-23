@@ -93,6 +93,7 @@ Les seuils sont à calibrer après deux semaines d'usage.
 - Niveau 1 vers 2 : les 5 techniques du niveau 1 au statut « acquis » et le score moyen sur les 10 derniers drills.
 - Niveau 2 vers 3 : délai médian des 10 derniers drills répondus, à l'oral comme à l'écrit, et 3 joutes terminées.
 - Niveau 3 vers 4 : score moyen des 10 derniers drills du registre informel. Niveau 4 vers 5 : note « effet » moyenne des 10 derniers drills du registre humour.
+- Seuls comptent les drills et les joutes faits depuis l'ouverture du niveau courant, dont la date est gardée dans le profil. Les techniques acquises avant restent acquises.
 - La condition est vérifiée sur l'appareil. Un niveau ouvert ne se referme pas, et on monte d'un niveau à la fois.
 
 ## Carnet de l'esprit de l'escalier

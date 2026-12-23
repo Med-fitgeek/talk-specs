@@ -81,6 +81,8 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | defaultAnswerMode | "text" \| "voice" | |
 | opponentVoice | boolean | synthèse vocale en joute |
 | levels | Record<ModuleId, number> | niveau courant par module |
+| repartieLevelSince | Date, facultatif | ouverture du niveau de repartie courant |
+| seenRepartieLevel | number, facultatif | dernier niveau annoncé à l'apprenant |
 | privacyAcknowledgedAt | Date \| null | |
 
 ### ContentItem (corpus, embarqué au build, lecture seule)
