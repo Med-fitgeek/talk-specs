@@ -15,7 +15,7 @@ F-54 demande un test de départ puis un bilan toutes les 4 semaines, à contenu 
   - 10 phrases à préciser (nouveau type `sentence`) ;
   - 10 extraits à reconnaître (nouveau type `excerpt`), sur les mêmes dix figures dans les trois versions.
 - **Déroulement** : drills de 20 s sans technique imposée ; prises de parole de 60 s à l'oral (3 minutes à l'écrit) structurées en PREP ; phrases et extraits sans chronomètre. Le mode de réponse est choisi au début et vaut pour tout le test.
-- **Correction** : drills et prises de parole par les évaluateurs existants (`repartie-v1`, `structuration-v1`). Phrases à préciser sur l'appareil, contre la liste des réponses acceptées de l'élément, avec la même tolérance que « définition vers mot ». Extraits sur l'appareil, par choix parmi six figures.
+- **Correction** : drills et prises de parole par les évaluateurs existants (`repartie-v1`, `structuration-v1`). Phrases à préciser sur l'appareil, contre la liste des réponses acceptées de l'élément, avec la même tolérance que « définition vers mot ». La consigne demande la forme du dictionnaire (verbe à l'infinitif, nom au singulier, adjectif au masculin singulier). Extraits sur l'appareil, par choix parmi six figures.
 - **Feedback** : aucun pendant le test. À la fin, les résultats et le détail de chaque réponse (rubrique, piste, réponses modèles, réponses acceptées). Exception à la règle de conception 3.
 - **Planification** : le test ne modifie ni FSRS, ni les statuts, ni les productions valides, ni le raccourcissement de la prise de parole. Exception à la règle de conception 6.
 - **Reprise** : chaque réponse est enregistrée aussitôt, un test interrompu reprend à l'item suivant. Les résultats sont calculés quand toutes les évaluations sont arrivées.
