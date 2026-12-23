@@ -52,17 +52,19 @@ Règles de composition :
 
 | Étape | Session de 10 min | Session de 15 min |
 |---|---|---|
-| Échauffement | cartes dues et nouvelles, 10 par jour au plus | idem |
+| Échauffement | cartes dues, 10 par jour au plus, puis la nouvelle notion | idem |
 | Production | une prise de parole PREP, ou 3 productions de mots et figures | idem |
 | Repartie | 4 drills éclairs | 6 drills éclairs |
 | Clôture | résumé | résumé |
 
 - La durée est indicative : la session n'a pas de chronomètre global.
+- Les cartes déjà répondues dans la journée comptent dans le plafond ; les cartes de la nouvelle notion s'y ajoutent.
+- Une notion découverte pendant l'échauffement n'ajoute pas d'étape le jour même.
 - L'étape de production prend le type qui n'a pas servi à la dernière (prise de parole, ou mots et figures). Si ce type n'a rien à proposer, l'autre le remplace ; si aucun, l'étape est omise.
 - Une étape sans contenu est omise. Hors-ligne, seules les révisions se font ; les autres étapes restent à faire.
 - Une seule session du jour par jour (heure de Paris). Son plan est fixé à sa création ; interrompue, elle reprend le même jour et s'abandonne le lendemain. Pour continuer après, le mode libre.
 - Ce qui est fait en mode libre ne retire pas d'étape à la session.
-- **Clôture**, calculée sur l'appareil : le point fort est le critère à la meilleure moyenne sur les évaluations de la session, le point à travailler le critère à la plus faible, avec la piste d'amélioration de la tentative la moins bien notée. Sans évaluation, seulement ce qui a été fait.
+- **Clôture**, calculée sur l'appareil : le point fort est le critère à la meilleure moyenne sur les évaluations de la session, le point à travailler le critère à la plus faible, avec la piste d'amélioration de la tentative la moins bien notée. Une production n'a pas de piste : sa correction, sinon son meilleur exemple, en tient lieu. Les critères sont comptés par rubrique. Sans évaluation, seulement ce qui a été fait.
 - La session longue du week-end attend les joutes et un deuxième cadre : après le jalon 5.
 - **Série** : un jour (heure de Paris) compte dès qu'un exercice ou une carte a reçu une réponse. La série en cours finit aujourd'hui, ou hier si rien n'est encore fait aujourd'hui.
 
