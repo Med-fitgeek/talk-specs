@@ -120,7 +120,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 14. T5.5b fusionné (PR #41) : déblocage des niveaux de repartie. Chrono de 10 s du niveau 4 non mis (« possible » dans la roadmap). Annonce d'ouverture non vue sur téléphone.
 
-15. Jalon 5 développé le 2026-12-23 : T5.6 fusionné (PR #42), `main` du dépôt `talk` en `747842e`, non déployé. Restent à l'utilisateur : déploiement (API avant l'app web), essai sur iPhone (voix, micro après la lecture, carnet, annonce de niveau, export des contestations), test de départ puis fiche des versions de test, et [audit-jalon-5.md](audit-jalon-5.md). Reste à faire côté développement : reporter les résultats des audits des jalons 2 et 3 dans les fiches de lot du dépôt `talk`. La délégation du jalon 5 prend fin ici.
+15. Jalon 5 développé le 2026-12-23 : T5.6 fusionné (PR #42), `main` du dépôt `talk` en `747842e`, `talk-api` puis `talk-web` déployés à la demande de l'utilisateur. Restent à l'utilisateur : essai sur iPhone (voix, micro après la lecture, carnet, annonce de niveau, export des contestations), test de départ puis fiche des versions de test, et [audit-jalon-5.md](audit-jalon-5.md). Reste à faire côté développement : reporter les résultats des audits des jalons 2 et 3 dans les fiches de lot du dépôt `talk`. La délégation du jalon 5 prend fin ici.
 
 ## 6. Archives
 
