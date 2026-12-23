@@ -48,6 +48,8 @@ Identiques au module Vocabulaire : nouveau, en apprentissage, reconnu, acquis (p
 | 4 | Substitution, construction, ironie et jeu |
 | 5 | Figures en repartie et en prise de parole structurée |
 
+**Déblocage** : même règle que le vocabulaire ([module 3](03-vocabulaire.md)). Au MVP, la production est proposée pour toute figure déjà présentée.
+
 ## Évaluation
 
 Rubrique : [rubrics/production.md](../rubrics/production.md).

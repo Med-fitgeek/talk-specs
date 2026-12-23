@@ -58,6 +58,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 - **F-40 Révisions espacées** : cartes de rappel (définition vers mot, mot vers définition, exemple vers figure, figure vers définition). La carte « nuance entre deux mots » est prévue en v2.
 - **F-41 Production** : employer un mot ou une figure dans une phrase à soi, évaluée par Claude. Un emploi correct marque l'élément comme acquis.
 - **F-42 Lot de départ** : au moins 150 mots et expressions et 25 figures de style validés.
+- **F-43 Déblocage** : les niveaux de vocabulaire et de figures s'ouvrent au fil de la présentation des éléments ([module 3](modules/03-vocabulaire.md)).
 
 ### Session et progression
 
@@ -65,7 +66,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 - **F-51 Mode libre** : choisir un module et un format.
 - **F-52 Rappel** : notification push quotidienne à l'heure choisie (sur iOS, uniquement avec l'app installée).
 - **F-53 Série de jours** affichée sur l'accueil.
-- **F-54 Test de départ** au premier lancement, puis **bilan** proposé toutes les 4 semaines.
+- **F-54 Test de départ** au premier lancement, puis **bilan** proposé toutes les 4 semaines ([ADR 0012](adr/0012-test-de-depart-et-bilans.md)).
 - **F-55 Tableau de progression** : courbes des indicateurs de [pedagogy.md](pedagogy.md), comparaison des bilans.
 - **F-56 Historique** : liste des tentatives, avec réponse, évaluation et réponses modèles.
 

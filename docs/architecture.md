@@ -87,7 +87,7 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | Champ | Type | Note |
 |---|---|---|
 | id | string | identifiant stable, par exemple `technique.recadrer` |
-| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" \| "topic" | |
+| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" \| "topic" \| "sentence" \| "excerpt" | les deux derniers servent au test (ADR 0012) |
 | module | ModuleId | |
 | level | number | niveau de la roadmap |
 | version | number | incrémenté à chaque modification de fond |
@@ -102,6 +102,17 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | status | "new" \| "learning" \| "recognized" \| "acquired" | |
 | validProductions | Date[] | jours des productions valides |
 | firstReviewedAt | Date \| null | première présentation de la carte, null tant qu'elle est nouvelle (ADR 0010) |
+
+### ReviewLog
+Une ligne par réponse à une carte, à partir du jalon 4. Elle porte le taux de rétention et la série.
+
+| Champ | Type | Note |
+|---|---|---|
+| itemId | string | |
+| cardType | string | |
+| reviewedAt | Date | |
+| success | boolean | |
+| firstPresentation | boolean | exclue du taux de rétention |
 
 ### Attempt
 | Champ | Type | Note |
@@ -125,8 +136,10 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | Champ | Type | Note |
 |---|---|---|
 | kind | "daily" \| "weekend" \| "free" \| "assessment" | |
-| plan | object | étapes prévues |
-| startedAt, endedAt | Date | |
+| day | string | jour civil à Paris |
+| plan | object | étapes prévues, et ce qui est fait dans chacune |
+| startedAt | Date | |
+| endedAt | Date \| null | null tant que la session n'est pas finie |
 | attemptIds | string[] | |
 
 ### EscalierEntry
@@ -144,8 +157,16 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | Champ | Type | Note |
 |---|---|---|
 | kind | "baseline" \| "monthly" | |
-| attemptIds | string[] | |
-| scores | object | agrégats par indicateur |
+| form | 1 \| 2 \| 3 | version de test (ADR 0012) |
+| answerMode | "text" \| "voice" | |
+| attemptIds | string[] | drills et prises de parole |
+| answers | { itemId, answer, correct }[] | phrases et extraits, corrigés sur l'appareil |
+| completedAt | Date \| null | |
+| scores | object \| null | agrégats par indicateur, null tant qu'une évaluation manque |
+
+Le mode libre ne crée pas de Session. Les tentatives d'un test sont rattachées à une Session `assessment`.
+
+**Export** (F-04) : un fichier JSON avec `formatVersion`, profil, tentatives, états de révision, journal, sessions et bilans. L'import remplace toutes les données, après confirmation. L'effacement vide tout et désactive le rappel.
 
 ## API du Worker
 

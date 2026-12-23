@@ -16,6 +16,8 @@ Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le bu
 - chaque clé de `sources` présente dans `content/SOURCES.md` ;
 - chaque technique citée par un scénario existe, et elle est validée si le scénario l'est ;
 - le cadre cité par `requires` existe, et il est validé si la technique l'est ;
+- la figure citée par un extrait existe, et elle est validée si l'extrait l'est ;
+- chaque version de test a les effectifs de l'ADR 0012, dès qu'un de ses éléments est validé (contrôle ajouté quand les trois versions sont complètes) ;
 - pour un cadre, `example.parts` reprend exactement les clés des étapes.
 
 Seuls les éléments `validated` sont embarqués dans l'app.
@@ -127,7 +129,28 @@ export const Topic = Base.extend({
   theme: z.string(),
 });
 
-export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic]);
+// Versions de test (ADR 0012). Scenario et Topic reçoivent `form: Form.optional()` :
+// un élément qui porte `form` est réservé au test et n'est jamais proposé à l'entraînement.
+export const Form = z.union([z.literal(1), z.literal(2), z.literal(3)]);
+
+// Phrase à préciser, module vocabulaire.
+export const Sentence = Base.extend({
+  kind: z.literal("sentence"),
+  form: Form,
+  sentence: z.string(), // un seul passage entre crochets : le mot vague
+  partOfSpeech: z.string(),
+  accepted: z.array(z.string()).min(3), // formes du dictionnaire
+});
+
+// Extrait à reconnaître, module figures.
+export const Excerpt = Base.extend({
+  kind: z.literal("excerpt"),
+  form: Form,
+  text: z.string(),
+  figure: z.string(), // id d'une figure validée
+});
+
+export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic, Sentence, Excerpt]);
 ```
 
 ## Sorties des évaluateurs

@@ -76,6 +76,8 @@ Décision de l'utilisateur du 2026-12-23, jusqu'à la fin du jalon 3 (« lance e
 
 Accord permanent : les tests qui appellent l'API Anthropic (`pnpm test:prompts`) peuvent tourner sans redemander, tant que la dépense reste sous le plafond mensuel et selon les règles d'économie de [prompts.md](prompts.md). Au-delà de 1 $ sur un ticket, demander.
 
+Décision de l'utilisateur du 2026-12-23, jusqu'à la fin du jalon 4 (« d'accord sur tout ») : la supervision enchaîne les tickets, une session de développement à la fois, relit et fusionne. Restent à l'utilisateur les audits (groupés en fin de jalon), le déploiement, les tests sur téléphone et toute dépense de plus de 1 $ sur un ticket.
+
 ## 4. Points de vigilance
 
 - Les relectures de contenu et les notations d'ancrages tournent en sous-agents Claude Code, sur l'abonnement, jamais par l'API. Sur un plan Pro, elles consomment beaucoup : limiter les sous-agents en parallèle.
@@ -99,6 +101,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 2. Lots suivants de T2.3 (125 mots, dont la relecture des 4 brouillons, puis 25 figures), 25 à 30 éléments par lot, audit utilisateur à chaque lot.
 3. T2.4b (production, prompt `production-evaluate@1`, ancrages), T2.4c (« mot plus précis »), puis T2.5 (hors-ligne).
 4. Jalon 3 lancé le 2026-12-23 : T3.1, T3.2a, T3.2b, T3.3, une session de développement à la fois (ADR 0011). T3.1 fusionné (PR #24), fiche PREP validée par l'utilisateur ; T3.2a fusionné (PR #25, 20 sujets validés, fiche d'audit de 3 sujets à remplir en fin de jalon) ; T3.2b fusionné (PR #26, `structuration-evaluate@1`, 16 ancrages par consensus, 10 sur 10 après deux précisions du prompt faites sur les ancrages de test, environ 0,30 $) ; T3.3 fusionné (PR #27 ; fiches d'audit scénarios et technique à remplir en fin de jalon). Jalon 3 terminé le 2026-12-23 (`main` `f2128be`, `pnpm check` et e2e au vert), `talk-api` et `talk-web` déployés à la demande de l'utilisateur. Reste à l'utilisateur : [audit-jalon-3.md](audit-jalon-3.md), [audit-jalon-2.md](audit-jalon-2.md). Essai sur téléphone fait par l'utilisateur le 2026-12-23, sans problème signalé. La délégation élargie prend fin ici. Jalons 4 et 5 ensuite, à sa demande.
+
+5. Jalon 4 lancé le 2026-12-23 : T4.1a, T4.1b, T4.2, T4.3a, T4.3b, T4.4, T4.5 (ADR 0012, règles de session dans pedagogy.md). Session longue du week-end reportée après le jalon 5.
 
 ## 6. Archives
 

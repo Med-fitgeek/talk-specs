@@ -48,6 +48,24 @@ Règles de composition :
 - Plafond des révisions : 10 cartes par jour, toutes catégories. Les deux cartes d'un même élément sont séparées quand d'autres cartes permettent de les intercaler, et celle qui demande le nom passe d'abord.
 - Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques.
 
+### Règles précises
+
+| Étape | Session de 10 min | Session de 15 min |
+|---|---|---|
+| Échauffement | cartes dues et nouvelles, 10 par jour au plus | idem |
+| Production | une prise de parole PREP, ou 3 productions de mots et figures | idem |
+| Repartie | 4 drills éclairs | 6 drills éclairs |
+| Clôture | résumé | résumé |
+
+- La durée est indicative : la session n'a pas de chronomètre global.
+- L'étape de production prend le type qui n'a pas servi à la dernière (prise de parole, ou mots et figures). Si ce type n'a rien à proposer, l'autre le remplace ; si aucun, l'étape est omise.
+- Une étape sans contenu est omise. Hors-ligne, seules les révisions se font ; les autres étapes restent à faire.
+- Une seule session du jour par jour (heure de Paris). Son plan est fixé à sa création ; interrompue, elle reprend le même jour et s'abandonne le lendemain. Pour continuer après, le mode libre.
+- Ce qui est fait en mode libre ne retire pas d'étape à la session.
+- **Clôture**, calculée sur l'appareil : le point fort est le critère à la meilleure moyenne sur les évaluations de la session, le point à travailler le critère à la plus faible, avec la piste d'amélioration de la tentative la moins bien notée. Sans évaluation, seulement ce qui a été fait.
+- La session longue du week-end attend les joutes et un deuxième cadre : après le jalon 5.
+- **Série** : un jour (heure de Paris) compte dès qu'un exercice ou une carte a reçu une réponse. La série en cours finit aujourd'hui, ou hier si rien n'est encore fait aujourd'hui.
+
 ## Mesure des progrès
 
 ### Test de départ
@@ -72,6 +90,8 @@ Fait au premier lancement, en 15 à 20 minutes :
 | Écart entre auto-évaluation et évaluation de Claude | Évaluations | MVP |
 | Régularité (série de jours, sessions par semaine) | Sessions | MVP |
 | Pauses et tics de langage | Transcription horodatée | v2 |
+
+Contenu, déroulement, correction et exceptions aux règles de conception : [ADR 0012](adr/0012-test-de-depart-et-bilans.md).
 
 ### Bilan mensuel
 

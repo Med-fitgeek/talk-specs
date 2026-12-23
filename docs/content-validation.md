@@ -60,6 +60,9 @@ draft ──▶ relecture agent ──▶ validated (validatedBy: agent)
 | `persona` | Objectif caché cohérent avec le style ; répliques d'ouverture dans le registre ; rien d'identifiable |
 | `scenario` | Enjeu clair ; techniques suggérées pertinentes ; réponse possible en moins de 20 secondes |
 | `topic` | Question ouverte, c'est-à-dire qui appelle un avis argumenté (« Faut-il… » et « A ou B » conviennent), à laquelle on peut répondre en 60 s sans connaissance spécialisée ; contexte professionnel ou personnel de la charte ; ni politique, ni religion, ni santé ; rien d'identifiable |
+| `sentence` | Le mot entre crochets est vraiment vague et la phrase dit assez pour le préciser ; chaque réponse acceptée remplace le passage sans changer le sens ni casser la syntaxe (après accord) ; pas d'oubli évident dans la liste |
+| `excerpt` | L'extrait illustre la figure déclarée et aucune autre de la liste ; il n'est repris d'aucun exemple de la fiche |
+| Élément de test (`form`) | Pas de quasi-doublon d'un contenu d'entraînement ; difficulté comparable entre les trois versions |
 
 Le relecteur cite dans son rapport les références consultées (URL) pour chaque point de sens. Un verdict `fix` ou `escalate` sur le sens ou une nuance doit s'appuyer sur une référence qui le soutient : une objection que les références ne soutiennent pas n'est pas un défaut. Au second tour, le relecteur reçoit le rapport du premier tour et vérifie les corrections ; il ne soulève un nouveau défaut que s'il cite une référence.
 

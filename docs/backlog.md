@@ -67,11 +67,13 @@ Objectif : faire chaque jour des drills éclairs réels.
 
 | Ticket | Contenu | Fait quand |
 |---|---|---|
-| T4.1 | Composition de session dans `engine` (F-50) | Session de 10 ou 15 min générée selon les règles |
-| T4.2 | Mode libre (F-51), série de jours (F-53) | |
-| T4.3 | Test de départ et bilan mensuel (F-54) | Résultats stockés en `Assessment` |
+| T4.1a | `engine` : composition de session (F-50, règles de [pedagogy.md](pedagogy.md)) ; schémas `Session` et `ReviewLog`, stockage, journal écrit à chaque carte | Tests du moteur au vert, réponses aux cartes journalisées |
+| T4.1b | Écran de session du jour, navigation Aujourd'hui / Libre / Progression / Réglages, durée de 10 ou 15 min dans les réglages | Une session complète se fait et reprend après interruption |
+| T4.2 | Mode libre (F-51), série de jours (F-53), déblocage des niveaux de vocabulaire et de figures (F-43) | Série affichée, niveau 2 ouvert selon la règle |
+| T4.3a | Types `sentence` et `excerpt`, champ `form`, jeu de test du relecteur étendu, trois versions de test validées (ADR 0012) | Environ 80 éléments `validated`, exclus de l'entraînement |
+| T4.3b | Écran de test, résultats en `Assessment`, proposition toutes les 4 semaines (F-54) | Un test interrompu reprend, résultats stockés |
 | T4.4 | Tableau de progression et historique (F-55, F-56) | Tous les indicateurs MVP affichés |
-| T4.5 | Export, import, effacement (F-04) | Aller-retour export puis import sans perte |
+| T4.5 | Export, import, effacement (F-04) | Aller-retour export puis import sans perte, rappel désactivé à l'effacement |
 
 ## Jalon 5 : Joute et carnet
 

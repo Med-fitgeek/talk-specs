@@ -37,6 +37,8 @@ Termes du produit, à employer tels quels dans les docs, le code et les prompts.
 - **Délai** (`latencyMs`) : temps entre la fin de la consigne et la première parole ou la première frappe.
 - **Débit** (`wordsPerMinute`) : mots par minute pendant la prise de parole.
 - **Test de départ** (`baseline`) et **bilan** (`monthly`) : évaluations standardisées qui mesurent les progrès.
+- **Version de test** (`form`) : lot réservé de contenu pour un test de départ ou un bilan, jamais vu à l'entraînement.
+- **Journal des révisions** (`ReviewLog`) : trace de chaque réponse à une carte.
 
 ## Sessions
 
