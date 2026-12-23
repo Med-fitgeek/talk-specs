@@ -75,6 +75,8 @@ Les ancrages fixent le niveau d'exigence des évaluations. Ils restent la partie
 
 ## 5. Mesurer la fiabilité des agents
 
+Exception (décision de l'utilisateur du 2026-12-23) : les 6 ancrages de calibration de `structuration-v1` sont notés par consensus d'agents. Il n'existe donc pas de référence utilisateur pour cette rubrique ni de contrôle d'accord ; les notateurs ne sont vérifiés que sur la repartie. Les audits du jalon en sont le seul contrôle humain.
+
 Les agents ne sont crus que s'ils ont prouvé qu'ils jugent comme l'utilisateur.
 
 - **Notateurs d'ancrages** : avant le premier usage, puis à chaque changement de modèle, les deux notateurs notent à l'aveugle les ancrages déjà notés par l'utilisateur (le jeu de référence, aujourd'hui 15 ancrages). Les notateurs ne reçoivent que les entrées collées dans leur consigne et n'ouvrent aucun fichier du dépôt : sinon ils pourraient lire les notes de l'utilisateur et le contrôle ne prouverait rien. Exigence : note retenue à 1 point près de celle de l'utilisateur sur au moins 90 % des critères, et aucun écart de 2 points ou plus sur Ton ou Effet. Sinon, on révise le skill avant de l'utiliser.
