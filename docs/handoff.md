@@ -123,6 +123,7 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 15. Jalon 5 développé le 2026-12-23 : T5.6 fusionné (PR #42), `main` du dépôt `talk` en `747842e`, `talk-api` puis `talk-web` déployés à la demande de l'utilisateur. Restent à l'utilisateur : essai sur iPhone (voix, micro après la lecture, carnet, annonce de niveau, export des contestations), test de départ puis fiche des versions de test, et [audit-jalon-5.md](audit-jalon-5.md). Reste à faire côté développement : reporter les résultats des audits des jalons 2 et 3 dans les fiches de lot du dépôt `talk`. La délégation du jalon 5 prend fin ici.
 
 ## 6. Archives
+16. Essai iPhone fait par l'utilisateur le 2026-12-23 (« pas mal », avec des améliorations) : cadrage dans l'[ADR 0014](adr/0014-chrono-et-parcours.md) et jalon 6 du [backlog](backlog.md). Délégation (« oui aux cinq ») : règles du jalon 5 pour T6.1 à T6.3 ; restent à l'utilisateur le déploiement, le téléphone et la validation de la maquette. T6.1 avant son test de départ.
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
 

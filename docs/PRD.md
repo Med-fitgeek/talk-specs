@@ -41,7 +41,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 
 ### Module Repartie
 
-- **F-20 Drill éclair** : une situation (pique, objection, question piège) avec un registre, une technique éventuellement imposée, et un chronomètre de 10 à 20 secondes. Après la réponse : évaluation sur la rubrique de repartie, deux à trois réponses modèles, une piste d'amélioration.
+- **F-20 Drill éclair** : une situation (pique, objection, question piège) avec un registre, une technique éventuellement imposée, et un chronomètre de 10 à 20 secondes. Après la réponse : évaluation sur la rubrique de repartie, deux à trois réponses modèles, une piste d'amélioration. La réplique n'apparaît qu'au lancement du chrono, le reste se lit avant ([ADR 0014](adr/0014-chrono-et-parcours.md)).
 - **F-21 Joute** : échange de 3 à 6 tours contre un personnage (client sceptique, collègue condescendant, ami taquin, etc.). Chronomètre par tour. Debrief à la fin, avec évaluation tour par tour et une meilleure version de la réplique la plus faible.
 - **F-22 Catalogue de techniques** : fiches des techniques de repartie (définition, quand l'utiliser, exemples). Chaque technique entre en répétition espacée, puis devient imposable dans les drills.
 - **F-23 Carnet de l'esprit de l'escalier** : saisie d'une situation réelle (contexte, ce qui a été dit, ce qu'on a répondu, ce qu'on aurait voulu répondre). L'app propose une anonymisation avant enregistrement, puis génère des drills à partir de la situation.
@@ -63,7 +63,7 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 ### Session et progression
 
 - **F-50 Session du jour** : composée automatiquement selon [pedagogy.md](pedagogy.md), durée cible configurable (10 ou 15 minutes).
-- **F-51 Mode libre** : choisir un module et un format.
+- **F-51 Mode libre** : choisir un module et un format. Présenté comme un parcours par catégorie ([ADR 0014](adr/0014-chrono-et-parcours.md), jalon 6).
 - **F-52 Rappel** : notification push quotidienne à l'heure choisie (sur iOS, uniquement avec l'app installée).
 - **F-53 Série de jours** affichée sur l'accueil.
 - **F-54 Test de départ** au premier lancement, puis **bilan** proposé toutes les 4 semaines ([ADR 0012](adr/0012-test-de-depart-et-bilans.md)).

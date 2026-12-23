@@ -89,6 +89,14 @@ Objectif : faire chaque jour des drills éclairs réels.
 | T5.5b | Registres et déblocage des niveaux de repartie (F-24) | Le niveau 2 s'ouvre selon la règle |
 | T5.6 | Contestation d'une évaluation et export en ancrage (F-62) | Un export donne un ancrage utilisable |
 
+## Jalon 6 : retours d'usage (ADR 0014)
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T6.1 | Chrono : lecture avant le lancement (drill, prise de parole), délai de lecture en joute, marque sur la courbe Rapidité ([ADR 0014](adr/0014-chrono-et-parcours.md)) | Aucun texte à lire ne décompte le chrono, sauf la réplique ou le sujet |
+| T6.2 | Parcours : spec et maquette cliquable | Validées par l'utilisateur |
+| T6.3 | Parcours : onglet, pages par catégorie, étapes, introductions de niveau | Découpé après T6.2 |
+
 ## Après le MVP
 
 - Drills hors-ligne : réserve locale de situations et évaluation différée.
