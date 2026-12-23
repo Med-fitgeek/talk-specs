@@ -118,6 +118,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 13. T5.5a fusionné (PR #40) : 8 techniques et 36 scénarios des niveaux 2 à 4. Fiche d'audit `content/reviews/2026-12-23-repartie-niveaux-2-4-audit.md` (5 éléments) pour la fin du jalon.
 
+14. T5.5b fusionné (PR #41) : déblocage des niveaux de repartie. Chrono de 10 s du niveau 4 non mis (« possible » dans la roadmap). Annonce d'ouverture non vue sur téléphone.
+
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
