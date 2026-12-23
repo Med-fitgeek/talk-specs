@@ -67,6 +67,7 @@ Règles de composition :
 - Passer au mode libre abandonne l'exercice affiché ; la session reprend à partir de ce qui est enregistré.
 - Un drill compte dès qu'il a une réponse ou que son temps est écoulé. Une étape qui n'a plus rien à proposer est passée.
 - **Clôture**, calculée sur l'appareil : le point fort est le critère à la meilleure moyenne sur les évaluations de la session, le point à travailler le critère à la plus faible, avec la piste d'amélioration de la tentative la moins bien notée. Une production n'a pas de piste : sa correction, sinon son meilleur exemple, en tient lieu. Les critères sont comptés par rubrique. Sans évaluation, seulement ce qui a été fait.
+- À partir du niveau 2 de repartie, l'étape de repartie alterne entre drills et joute ([ADR 0013](adr/0013-joute-et-carnet.md)).
 - La session longue du week-end attend les joutes et un deuxième cadre : après le jalon 5.
 - **Série** : un jour (heure de Paris) compte dès qu'un exercice ou une carte a reçu une réponse. La série en cours finit aujourd'hui, ou hier si rien n'est encore fait aujourd'hui.
 

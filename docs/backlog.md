@@ -79,12 +79,15 @@ Objectif : faire chaque jour des drills éclairs réels.
 
 | Ticket | Contenu | Fait quand |
 |---|---|---|
-| T5.1 | Corpus : 7 personnages validés | |
-| T5.2 | Joute : tours chronométrés, prompt `joute@1`, debrief (F-21) | Une joute de 4 tours en moins de 6 min |
-| T5.3 | Voix de l'adversaire avec `speechSynthesis` (F-14) | Désactivable dans le profil |
-| T5.4 | Carnet : saisie, anonymisation, génération de variantes (F-23) | Une situation réelle devient trois drills |
-| T5.5 | Registres et déblocage des niveaux de repartie (F-24) | |
-| T5.6 | Contestation d'une évaluation et export en ancrage (F-62) | |
+| T5.0 | Défauts de la recette du jalon 4 ([handoff.md](handoff.md)) : 1 à 6 corrigés, et bouton « Évaluer » dans l'historique pour le 7 (ADR 0013) ; tutoiement partout | Chaque défaut a un test ou une capture à 375 × 812 |
+| T5.1 | Jeu de test du relecteur étendu aux personnages, puis 7 personnages validés | Contrôle au vert, éléments `validated` |
+| T5.2a | Joute : moteur, prompt `joute@1`, ancrages (F-21, ADR 0013) | Tests du moteur et ancrages au vert |
+| T5.2b | Écran de joute et debrief (F-21) | Une joute de 4 tours en moins de 6 min |
+| T5.3 | Voix de l'adversaire avec `speechSynthesis` (F-14), avec T5.2b | Désactivable dans le profil |
+| T5.4 | Carnet : saisie, anonymisation, 3 variantes (F-23) | Une situation réelle devient trois drills |
+| T5.5a | Corpus de repartie des niveaux 2 à 4 : techniques et scénarios par registre | Éléments `validated` |
+| T5.5b | Registres et déblocage des niveaux de repartie (F-24) | Le niveau 2 s'ouvre selon la règle |
+| T5.6 | Contestation d'une évaluation et export en ancrage (F-62) | Un export donne un ancrage utilisable |
 
 ## Après le MVP
 

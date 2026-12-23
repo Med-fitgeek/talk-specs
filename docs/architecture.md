@@ -190,7 +190,7 @@ Règles communes :
 
 - Le service worker met en cache l'app et le corpus.
 - Fonctionnent hors-ligne : révisions espacées (cartes à réponse fermée), consultation des fiches, historique, progression.
-- Les cartes qui demandent une évaluation par Claude sont mises en file et évaluées au retour du réseau, ou remplacées par une carte fermée.
+- Une réponse restée sans évaluation se relance par un bouton « Évaluer » dans l'historique (ADR 0013).
 
 ## Tests
 

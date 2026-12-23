@@ -72,6 +72,8 @@ Chaque personnage est une fiche du corpus (`persona`) : rôle, objectif caché, 
 - Oncle qui a un avis sur tout
 - Interlocuteur condescendant
 
+L'ouverture de la joute, son déroulement et le choix des personnages : [ADR 0013](../adr/0013-joute-et-carnet.md).
+
 ## Roadmap par niveaux
 
 | Niveau | Contenu | Condition de passage |
@@ -97,7 +99,7 @@ Champs d'une entrée :
 Traitement :
 
 1. L'app propose une version anonymisée (noms, entreprises et détails identifiants remplacés), à valider.
-2. Claude génère deux à trois variantes de la situation pour l'entraînement.
+2. Claude génère trois variantes de la situation pour l'entraînement.
 3. Les variantes entrent dans la rotation des drills, avec une priorité plus élevée la première semaine.
 
 ## Évaluation
