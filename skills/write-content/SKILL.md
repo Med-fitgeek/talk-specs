@@ -15,6 +15,7 @@ Corpus items are the theory the app teaches. Claude drafts them; the user valida
    - a definition written in your own words, never copied from a dictionary or textbook, after checking the meaning (and, for a word, the register marking) of every item in at least one reference (CNRTL / TLFi, Wiktionnaire); list the URLs checked per item in your hand-off note, not in the item;
    - every criterion of the content charter in `docs/content-validation.md` (section 1), since the reviewer checks against it;
    - examples using fictional people and companies only;
+   - « tu » whenever the text addresses the learner, contexts and questions included (ADR 0013); lines said by a character keep the form of address the situation calls for;
    - double quotes around any YAML value that contains " : " (French spacing before a colon), otherwise YAML reads it as a key;
    - every example consistent with the item's `register` and `level` from the module roadmap in `docs/modules/`.
    A `topic` has no definition or examples: it is one open question a learner can speak on for 60 seconds without specialist knowledge, said as a person would ask it, in a professional or personal context of the charter, never about politics, religion or health, naming nobody and nothing real (checklist row `topic`). Vary the `theme`. Its module is `structuration`.

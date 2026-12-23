@@ -108,6 +108,8 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 
 8. Jalon 5 lancé le 2026-12-23 : T5.0 à T5.6 du [backlog](backlog.md), décisions dans l'[ADR 0013](adr/0013-joute-et-carnet.md). Délégation (« d'accord sur tout ») : règles du jalon 4. La supervision enchaîne, une session de développement à la fois, relit et fusionne. Restent à l'utilisateur les audits groupés en fin de jalon, le déploiement, les tests sur téléphone et toute dépense de plus de 1 $ sur un ticket.
 
+9. T5.0 fusionné le 2026-12-23 (PR #35, non déployé, pas essayé sur téléphone). Points connus, non bloquants : un test e2e hors-ligne (`progress.spec.ts`) a expiré une fois sur 6 passages ; le bouton « Évaluer » peut relancer un appel pendant qu'une évaluation est encore en cours.
+
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
