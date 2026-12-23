@@ -18,7 +18,8 @@ Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le bu
 - le cadre cité par `requires` existe, et il est validé si la technique l'est ;
 - la figure citée par un extrait existe, et elle est validée si l'extrait l'est ;
 - chaque version de test a les effectifs de l'ADR 0012, dès qu'un de ses éléments est validé (contrôle ajouté quand les trois versions sont complètes) ;
-- pour un cadre, `example.parts` reprend exactement les clés des étapes.
+- pour un cadre, `example.parts` reprend exactement les clés des étapes ;
+- une seule introduction par module et par niveau ; une introduction validée exige des mots ou des figures validés à ce niveau.
 
 Seuls les éléments `validated` sont embarqués dans l'app.
 
@@ -150,7 +151,14 @@ export const Excerpt = Base.extend({
   figure: z.string(), // id d'une figure validée
 });
 
-export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic, Sentence, Excerpt]);
+// Introduction d'un niveau de parcours (docs/parcours.md).
+export const Introduction = Base.extend({
+  kind: z.literal("introduction"),
+  module: z.enum(["vocabulaire", "figures"]),
+  text: z.string(),
+});
+
+export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic, Sentence, Excerpt, Introduction]);
 ```
 
 ## Sorties des évaluateurs
