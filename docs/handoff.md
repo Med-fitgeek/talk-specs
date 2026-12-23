@@ -109,3 +109,17 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
 ## 6. Archives
 
 Les conversations d'origine sont exportées hors des dépôts, dans `~/Documents/talk-conversations/` (supervision et développement, 2026-12-21). Elles ne sont pas nécessaires pour reprendre le travail.
+
+## Recette du jalon 4 (2026-12-23)
+
+Recette Playwright sur l'app déployée (`main` `0b7a3ce`), mode écrit, profil jetable, 16 évaluations : aucun défaut bloquant. Le test de départ de l'utilisateur reste à passer, plus tard. Non couverts : voix, téléphone, rappel, export, import, effacement.
+
+Défauts à corriger en tête du jalon 5 :
+
+1. Gênant : la courbe Rapidité ignore les drills sans réponse (`packages/engine/src/progress.ts`), alors que la rubrique les note 0.
+2. Gênant : à 375 × 812, « Valider » est hors écran pendant un drill écrit (vu en navigateur, à vérifier sur téléphone, clavier ouvert).
+3. Mineur : l'onglet « Libre » ne ramène pas à la liste des formats.
+4. Mineur : tutoiement de l'interface et vouvoiement de la fiche PREP et de certaines pistes.
+5. Mineur : la prise de parole écrite se valide par « Enregistrer », les drills par « Valider ».
+6. Mineur : le premier jour, l'accueil annonce un temps de production qui n'a pas lieu.
+7. À trancher : une réponse donnée hors-ligne n'est jamais évaluée (la spec ne demande pas de relance).
