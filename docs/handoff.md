@@ -138,9 +138,12 @@ Décision de l'utilisateur du 2026-12-22 : continuer sur le compte actuel en sur
     | Rien de perdu depuis le jalon 6 | corrigé : consigne d'installation et libellé du mode de réponse au test rétablis |
     | `pnpm check`, e2e | 598 passés (10 tests de prompts ignorés), 26 sur 26 |
 
-    Non couverts par la recette : feedback d'une prise de parole et d'une production, clôture de session, la plupart des questions du test.
+    Non couverts par la recette : feedback d'une prise de parole et d'une production, clôture de session, la plupart des questions du test. Déployé le 2026-12-24 (version `c68f2708`, commit `b0a92f1`) ; essai sur iPhone à faire.
 
 26. Nouvelle icône « la réplique » (PR #54) et `talk-web` déployé le 2026-12-23 depuis `main` (`44d70f3`, version `cd711f3a`) à la demande de l'utilisateur. `talk-api` inchangé. Essai sur iPhone à faire.
+
+27. Jalon 8 lancé le 2026-12-24 : direction « antique » ([ADR 0016](adr/0016-direction-antique.md), T8.1 à T8.3 du [backlog](backlog.md)). Le déploiement et les tests sur iPhone restent à l'utilisateur ; la fusion a été faite avec son accord.
+28. Recette T8.3 le 2026-12-24 (PR 55 à 57 du dépôt `talk`, fusionnées dans `main`) : `pnpm check` 598 passés (10 tests de prompts ignorés), e2e 28 sur 28, en local. Contrastes du texte, cibles de 44 px, débordement et hors-ligne (polices comprises) conformes ; polices : 280 368 octets. À 200 % de texte, des mots longs se coupent dans le parcours. Italique d'EB Garamond ajoutée avec l'accord de l'utilisateur (latin seul : ł ou ő sont penchés par le navigateur). Non couverts : iPhone réel, VoiceOver, réponse orale, feedback évalué d'une prise de parole et d'une production, la plupart des questions du test. Déployé le 2026-12-24 (version `c68f2708`, commit `b0a92f1`) ; essai sur iPhone à faire.
 
 ## 6. Archives
 16. Essai iPhone fait par l'utilisateur le 2026-12-23 (« pas mal », avec des améliorations) : cadrage dans l'[ADR 0014](adr/0014-chrono-et-parcours.md) et jalon 6 du [backlog](backlog.md). Délégation (« oui aux cinq ») : règles du jalon 5 pour T6.1 à T6.3 ; restent à l'utilisateur le déploiement, le téléphone et la validation de la maquette. T6.1 avant son test de départ.

@@ -114,6 +114,16 @@ Spec : [design.md](design.md). Les tickets se font dans l'ordre. Chacun laisse l
 | T7.6 | Progression (une mesure à la fois, historique par jour) et Réglages | Toutes les mesures et actions actuelles sont présentes |
 | T7.7 | Recette : contrastes, cibles de 44 px, focus, réduction des animations, hors-ligne | Recette notée dans la note de passation |
 
+## Jalon 8 : direction « antique » (ADR 0016)
+
+Spec : [design.md](design.md). Même règle qu'au jalon 7 : rien n'est retiré, `pnpm check` et e2e au vert, captures en clair et en sombre. Un seul déploiement, à la demande de l'utilisateur.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T8.1 | Jetons des deux thèmes, polices embarquées, rayons, onglets (« Accueil », nouvelles icônes), manifeste et logo | Aucune requête tierce ; polices disponibles hors-ligne ; poids ajouté noté |
+| T8.2 | Écrans : titres, réplique en citation, semaine, laurier, carte de session, chiffres romains, parcours en liste à filets, feedback, progression, réglages | Les écrans suivent la maquette et la section 5 |
+| T8.3 | Recette : contrastes, cibles, focus, texte à 200 %, hors-ligne, débordement | Recette notée dans la passation |
+
 ## Après le MVP
 
 - Drills hors-ligne : réserve locale de situations et évaluation différée.

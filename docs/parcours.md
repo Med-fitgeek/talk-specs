@@ -6,7 +6,7 @@ Depuis l'[ADR 0015](adr/0015-interface-atelier.md), la navigation et la présent
 
 ## Navigation
 
-- Onglets : Aujourd'hui, **Parcours** (ex-« Libre »), Progression, Réglages.
+- Onglets : Accueil (ex-« Aujourd'hui », [ADR 0016](adr/0016-direction-antique.md)), **Parcours** (ex-« Libre »), Progression, Réglages.
 - L'onglet ouvre la dernière catégorie consultée ; les quatre sont en pastilles. Chaque page montre sa barre de progression (étapes acquises sur le total).
 - « Réviser tout » est sur chaque page de catégorie, avec le nombre de cartes dues.
 - La page Techniques disparaît : ses fiches sont dans les étapes.

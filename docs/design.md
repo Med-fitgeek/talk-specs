@@ -1,6 +1,6 @@
 # Design « Atelier »
 
-Spec de l'interface, d'après l'[ADR 0015](adr/0015-interface-atelier.md). La spec fait foi ; la maquette ([maquettes/atelier](maquettes/atelier/) : `index.html`, écrans dans `screens.js`, jetons dans `systeme.html`) donne l'intention visuelle. Ses contenus sont fictifs.
+Spec de l'interface, d'après l'[ADR 0015](adr/0015-interface-atelier.md) (structure) et l'[ADR 0016](adr/0016-direction-antique.md) (direction « antique »). La spec fait foi ; la maquette [maquettes/antique](maquettes/antique/) (`ecrans.html`, `direction.html`, `logo.svg`) donne l'intention visuelle. [maquettes/atelier](maquettes/atelier/) reste la référence de la disposition des écrans que la nouvelle maquette ne montre pas. Les contenus sont fictifs.
 
 ## 1. Règle générale
 
@@ -12,7 +12,7 @@ La maquette contient des raccourcis (menu « Écrans », bascule de thème, clav
 
 - Une action principale par écran, en bas, à portée du pouce.
 - Pendant un exercice : plein écran, sans onglets, une croix pour quitter. Quitter garde le comportement actuel (reprise de session, joute abandonnée, test repris).
-- Le violet montre ce que tu peux faire. Sur « Aujourd'hui », ce qui est fait est en noir (en blanc en thème sombre).
+- L'accent montre ce que tu peux faire et ce qui est fait.
 - Aucune information portée par la couleur seule : toujours un mot, une icône ou une forme.
 - Rien n'interrompt un exercice.
 
@@ -20,36 +20,45 @@ La maquette contient des raccourcis (menu « Écrans », bascule de thème, clav
 
 | Jeton | Clair | Sombre | Usage |
 |---|---|---|---|
-| `bg` | `#fafafa` | `#0b0b0c` | fond |
-| `card` | `#ffffff` | `#17171a` | cartes, champs, onglets |
-| `ink` | `#111113` | `#f4f4f5` | texte, fait, sélection neutre |
-| `muted` | `#5c5c63` | `#a1a1aa` | texte secondaire |
-| `line` | `#e4e4e7` | `#2a2a2f` | séparateurs |
-| `line-strong` | `#c4c4ca` | `#48484f` | bords de boutons et de pastilles, verrouillé |
-| `field-edge` | `#85858c` | `#74747d` | bords de champs (3:1 au moins) |
-| `soft` | `#f0f0f2` | `#222227` | zones mises en avant |
-| `accent` | `#46258f` | `#b8a4ff` | action, progression, chrono |
-| `on-accent` | `#ffffff` | `#160a3d` | texte sur accent |
+| `bg` | `#ffffff` | `#141311` | fond |
+| `card` | `#ffffff` | `#1d1b18` | cartes, champs |
+| `ink` | `#1c1a17` | `#f2ede3` | texte |
+| `muted` | `#5e574c` | `#aba294` | texte secondaire |
+| `line` | `#d9d1c0` | `#38332b` | filets, bords de cartes |
+| `line-strong` | `#c9bfa9` | `#4d463b` | bords de pastilles, verrouillé |
+| `field-edge` | `#8c8272` | `#7c7466` | bords de champs (3:1 au moins) |
+| `soft` | `#f6f2ea` | `#25221d` | zones mises en avant |
+| `accent` | `#7a5a24` | `#d9b36c` | action, progression, chrono, fait |
+| `on-accent` | `#ffffff` | `#1c1a17` | texte sur accent |
 | `danger` | `#b42318` | `#ff8f86` | faux, effacement |
 | `good` | `#1f7a3d` | `#6fdc96` | juste |
 
-La carte « Session du jour » est noire dans les deux thèmes (`#111113` ; en sombre `card` avec un bord `line-strong`), avec un bouton `#b8a4ff` à texte `#160a3d`.
+La carte « Session du jour » est une carte ordinaire (bord `line`, bouton `accent`).
 
 - Le thème suit `prefers-color-scheme`. Pas de réglage dans l'app.
-- Police système arrondie (`ui-rounded`), aucun fichier à charger. Tailles en `rem` (NF-05) : titre d'écran 30, réplique 23, corps 16 à 17 (champs 17 au moins), secondaire 14, étiquette 12,5 en capitales, chiffres tabulaires.
-- Espacements sur une base de 4 px, marge d'écran 18. Rayons : cartes 22, champs 14, boutons et pastilles arrondis.
+- Titres d'écran et de carte, chiffres romains : EB Garamond 600. Répliques : EB Garamond 500 italique. Tout le reste : Nunito. Fichiers `woff2` (latin et latin étendu) servis par l'app et préchargés par le service worker, avec leur licence SIL OFL ; jamais d'appel à un service tiers.
+- Tailles en `rem` (NF-05) : titre d'écran 40 (32 pendant un exercice), titre de carte 28, réplique 27, corps 15 à 17 (champs 17 au moins), secondaire 13 à 14.
+- Espacements sur une base de 4 px, marge d'écran 24 (18 sous 380 px de large). Rayons : cartes, champs et boutons 8 ; pastilles et cases de la semaine rondes.
 - Bouton principal 54 px de haut ; toute cible 44 px au moins. Largeur maximale 430 px, centrée. Marges de sécurité iOS respectées.
-- Le manifeste et `theme-color` suivent le fond. L'icône de l'app est « la réplique » : deux bulles qui se répondent, blanche et `#b8a4ff` sur `#111113`, sans marge.
+- Le manifeste et `theme-color` suivent le fond. L'icône de l'app est [logo.svg](maquettes/antique/logo.svg), avec la marge nécessaire pour la version maskable.
+- Icônes d'onglets au trait (1,6) : temple (Accueil), chemin (Parcours), trois colonnes de hauteur croissante (Progression), curseurs (Réglages).
+
+### Détails antiques
+
+- Un laurier à côté du nombre de jours d'affilée, et nulle part ailleurs.
+- Chiffres romains pour les niveaux et les étapes (session, parcours), avec le nombre en chiffres arabes pour les lecteurs d'écran. Jamais pour les notes, durées, comptes ou chronos.
+- La réplique de l'autre : entre guillemets « », italique, filet `accent` à gauche.
+- Pas de colonnes, de textures ni d'autre décor.
 
 ## 4. Composants
 
-Bouton (principal, contour, discret, danger) ; barre d'onglets (Aujourd'hui, Parcours, Progression, Réglages) ; en-tête d'exercice (croix, avancement par segments, compteur) ; chrono (anneau, ou barre quand le clavier est ouvert et en joute, toujours avec le nombre) ; réplique en bulle ; bouton micro de 96 px ; notes en trois segments avec la valeur écrite ; encart de piste ; étape de parcours ; panneau montant ; liste groupée ; section dépliable ; pastilles ; état vide ou erreur (icône, titre, phrase, une action) ; chargement.
+Bouton (principal, contour, discret, danger) ; barre d'onglets (Accueil, Parcours, Progression, Réglages) ; en-tête d'exercice (croix, avancement par segments, compteur) ; chrono (anneau, ou barre quand le clavier est ouvert et en joute, toujours avec le nombre) ; réplique en citation ; bouton micro de 96 px ; notes en trois segments avec la valeur écrite ; encart de piste ; étape de parcours ; panneau montant ; liste groupée ; section dépliable ; pastilles ; état vide ou erreur (icône, titre, phrase, une action) ; chargement.
 
 ## 5. Écrans
 
-### Aujourd'hui
+### Accueil
 
-- Haut : salutation, nombre de jours d'affilée, semaine en cours en sept cases (lundi à dimanche, heure de Paris). Une case est cochée si le jour compte pour la série ([pedagogy.md](pedagogy.md)) ; le jour en cours non encore compté est entouré de pointillés.
+- Haut : salutation, nombre de jours d'affilée, semaine en cours en sept cases rondes (lundi à dimanche, heure de Paris). Une case est cochée si le jour compte pour la série ([pedagogy.md](pedagogy.md)) ; le jour en cours non encore compté est entouré de pointillés.
 - Carte « Session du jour » : seulement les étapes que la session aura, avec leur détail (dont les cartes dues) et une durée indicative. États : à commencer, à reprendre (étapes faites cochées), faite (résumé et lien vers le parcours), hors-ligne (révisions seules), rien au programme.
 - Test de départ ou bilan proposé : **sous** la carte de session ; au-dessus s'il est en cours ou attend ses résultats.
 - Niveau de repartie ouvert : annoncé ici, jamais au milieu d'un exercice.
