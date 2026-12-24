@@ -124,6 +124,21 @@ Spec : [design.md](design.md). Même règle qu'au jalon 7 : rien n'est retiré, 
 | T8.2 | Écrans : titres, réplique en citation, semaine, laurier, carte de session, chiffres romains, parcours en liste à filets, feedback, progression, réglages | Les écrans suivent la maquette et la section 5 |
 | T8.3 | Recette : contrastes, cibles, focus, texte à 200 %, hors-ligne, débordement | Recette notée dans la passation |
 
+## Jalon 9 : métal et mouvement (ADR 0017)
+
+Spec : [design.md](design.md). Même règle qu'au jalon 8.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T9.1 | Bronze `#8A5F14`, métal des deux thèmes, couronne de laurier, logo à la nouvelle teinte | Contrastes AA sur le point le plus clair du métal |
+| T9.2 | Mouvements du tableau de la section 3 | Rien ne bloque ni ne retarde ; « Réduire les animations » testé en navigateur |
+
+## Jalon 10 : découvertes dans le parcours (ADR 0018)
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T10.1 | Moteur (en TDD) : 3 découvertes par jour au choix dans le parcours, session inchangée ; textes d'attente | Tests du moteur et e2e au vert ; une 4e découverte est refusée le même jour |
+
 ## Après le MVP
 
 - Drills hors-ligne : réserve locale de situations et évaluation différée.

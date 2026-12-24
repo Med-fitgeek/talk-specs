@@ -28,8 +28,9 @@ La maquette contient des raccourcis (menu « Écrans », bascule de thème, clav
 | `line-strong` | `#c9bfa9` | `#4d463b` | bords de pastilles, verrouillé |
 | `field-edge` | `#8c8272` | `#7c7466` | bords de champs (3:1 au moins) |
 | `soft` | `#f6f2ea` | `#25221d` | zones mises en avant |
-| `accent` | `#7a5a24` | `#d9b36c` | action, progression, chrono, fait |
+| `accent` | `#8a5f14` | `#d9b36c` | action, progression, chrono, fait |
 | `on-accent` | `#ffffff` | `#1c1a17` | texte sur accent |
+| `late` | `#9e4a2f` | `#e08a6a` | chrono dans les 5 dernières secondes |
 | `danger` | `#b42318` | `#ff8f86` | faux, effacement |
 | `good` | `#1f7a3d` | `#6fdc96` | juste |
 
@@ -40,7 +41,7 @@ La carte « Session du jour » est une carte ordinaire (bord `line`, bouton `acc
 - Tailles en `rem` (NF-05) : titre d'écran 40 (32 pendant un exercice), titre de carte 28, réplique 27, corps 15 à 17 (champs 17 au moins), secondaire 13 à 14.
 - Espacements sur une base de 4 px, marge d'écran 24 (18 sous 380 px de large). Rayons : cartes, champs et boutons 8 ; pastilles et cases de la semaine rondes.
 - Bouton principal 54 px de haut ; toute cible 44 px au moins. Largeur maximale 430 px, centrée. Marges de sécurité iOS respectées.
-- Le manifeste et `theme-color` suivent le fond. L'icône de l'app est [logo.svg](maquettes/antique/logo.svg), avec la marge nécessaire pour la version maskable.
+- Le manifeste et `theme-color` suivent le fond. L'icône de l'app est [logo.svg](maquettes/antique/logo.svg), avec la marge nécessaire pour la version maskable. C'est la colonne T : un chapiteau ionique dont les volutes forment la barre du T, en métal doré sur fond sombre (`#0e0d0b` pour les marges des icônes), dans les deux thèmes.
 - Icônes d'onglets au trait (1,6) : temple (Accueil), chemin (Parcours), trois colonnes de hauteur croissante (Progression), curseurs (Réglages).
 
 ### Détails antiques
@@ -49,6 +50,32 @@ La carte « Session du jour » est une carte ordinaire (bord `line`, bouton `acc
 - Chiffres romains pour les niveaux et les étapes (session, parcours), avec le nombre en chiffres arabes pour les lecteurs d'écran. Jamais pour les notes, durées, comptes ou chronos.
 - La réplique de l'autre : entre guillemets « », italique, filet `accent` à gauche.
 - Pas de colonnes, de textures ni d'autre décor.
+
+### Métal ([ADR 0017](adr/0017-metal-et-mouvement.md))
+
+- `metal` clair : `linear-gradient(105deg, #62430a 0%, #8a5f14 24%, #996d1e 44%, #996d1e 52%, #8a5f14 70%, #5e3f08 100%)`, texte blanc. Aucun point sous le texte plus clair que `#996d1e`.
+- `metal` sombre : `linear-gradient(105deg, #b88f45 0%, #d9b36c 24%, #f3da9e 46%, #f3da9e 52%, #d9b36c 70%, #b88f45 100%)`, texte `on-accent`.
+- Filet de lumière en haut et ombre en bas (intérieurs), ombre portée légère sous le bouton principal.
+- Sur : bouton principal, jours cochés, segments des notes, barres de progression et du chrono, trait d'onglet actif, laurier. Texte et icônes en `accent` uni.
+
+### Mouvement
+
+| Moment | Mouvement | Durée |
+|---|---|---|
+| Arrivée sur un écran à onglets | éléments en cascade (fondu et 14 px), 60 ms d'écart | 450 ms |
+| Appui sur un bouton ou une ligne | échelle 0,97 | 120 ms |
+| Changement d'onglet | trait qui glisse, icône qui rebondit | 350 à 400 ms |
+| Accueil | laurier feuille par feuille, jours cochés un à un, jour en cours qui respire | moins de 1,5 s, puis calme |
+| Bouton principal | reflet qui passe | toutes les 6 s |
+| Réplique | fondu et filet qui descend ; elle est lisible dès le départ du chrono | 250 ms |
+| 5 dernières secondes | barre ou anneau et nombre en `late`, le nombre bat | 1 s par battement |
+| Feedback | piste d'abord, puis les segments se remplissent | moins de 1,5 s |
+| Clôture de session | grande couronne de laurier, puis titre, semaine et point fort en cascade | moins de 2 s |
+
+- Une animation ne bloque jamais un geste, et ne retarde ni le chrono ni la saisie.
+- Elle joue à l'arrivée, pas à chaque mise à jour de l'écran.
+- `prefers-reduced-motion` : tout est immédiat.
+- Laurier : couronne ouverte en haut, deux rameaux de feuilles pleines, en `metal` ; il remplace le laurier au trait.
 
 ## 4. Composants
 

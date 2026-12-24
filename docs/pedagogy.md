@@ -43,10 +43,11 @@ Règles de composition :
 - Les éléments récemment ratés reviennent plus vite dans les drills de production.
 - Une nouvelle notion au maximum par session.
 - Le week-end, une session longue (30 min) propose des joutes et un cadre de structuration plus exigeant.
-- Une seule nouvelle notion par jour, toutes catégories confondues (cadre, technique, mot, figure) : celle qui attend depuis le plus longtemps, dans cet ordre en cas d'égalité. Mots et figures sont introduits par niveau, `order`, puis id.
+- Une nouvelle notion par jour dans la session, toutes catégories confondues (cadre, technique, mot, figure) : celle qui attend depuis le plus longtemps, dans cet ordre en cas d'égalité. Mots et figures sont introduits par niveau, `order`, puis id.
 - Un mot ou une figure a deux cartes, présentées à l'introduction. Une carte restée sans réponse est reproposée.
+- Le parcours permet d'en découvrir davantage, au choix, jusqu'à 3 par jour, celle de la session comprise ([ADR 0018](adr/0018-decouvertes-dans-le-parcours.md)). La session n'en propose plus une fois qu'une découverte est faite dans la journée.
 - Plafond des révisions : 10 cartes par jour, toutes catégories. Les deux cartes d'un même élément sont séparées quand d'autres cartes permettent de les intercaler, et celle qui demande le nom passe d'abord.
-- Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques. Les révisions y sont offertes toutes mêlées ou par module ; la nouvelle notion du jour ne paraît que dans son module.
+- Un mode libre permet de choisir un module ou un format à la carte. Il alimente les mêmes statistiques. Les révisions y sont offertes toutes mêlées ou par module ; les découvertes s'y font depuis les étapes du parcours.
 
 ### Règles précises
 

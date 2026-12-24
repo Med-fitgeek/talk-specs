@@ -31,7 +31,7 @@ Un chemin vertical d'étapes, groupées par niveau. Chaque niveau affiche sa con
 | En cours | présentée, pas encore acquise | oui |
 | Acquise | règle d'acquisition de [pedagogy.md](pedagogy.md) ; pour un niveau de vocabulaire ou de figures, tous ses éléments acquis | oui |
 
-Les règles de déblocage et la règle d'une nouvelle notion par jour ne changent pas. Une étape « à découvrir » propose « Découvrir » si la nouvelle notion du jour est libre et que c'est la suivante dans l'ordre ; sinon elle indique quand elle viendra.
+Les règles de déblocage ne changent pas. Toute étape « à découvrir » d'un niveau ouvert propose « Découvrir » tant que moins de 3 découvertes ont été faites dans la journée ([ADR 0018](adr/0018-decouvertes-dans-le-parcours.md)) ; au-delà, elle indique que ce sera possible demain.
 
 ## Contenu d'une étape
 
