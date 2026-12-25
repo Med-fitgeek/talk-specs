@@ -162,9 +162,28 @@ Trois figures : métaphore, anaphore, hyperbole. Même règle qu'aux jalons pré
 | T11.5 | Remise à zéro (F-45) | Export proposé et confirmation demandée avant tout effacement |
 | T11.6 | Recette et essai sur iPhone | Retour de l'utilisateur sur le parcours |
 
-## Jalon 12 : généraliser la méthode (ADR 0019)
+## Jalon 12 : généraliser la méthode (ADR 0019 et [ADR 0022](adr/0022-lecons-de-techniques-et-de-cadres.md))
 
-À découper après le retour sur le pilote : leçons des autres figures, des techniques et de PREP ; drills après leçon ; champ `setting` et environ 60 situations de vie courante ; tirage 70/30 ; phrase corrigée à la découverte d'un mot.
+Trois vagues, une fusion et un déploiement par vague. `pnpm check` et e2e au vert ; prompts testés pour 1 $ au plus par ticket.
+
+### Vague 1 : repartie et vie courante
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T12.1 | Schéma `lesson` étendu aux techniques ; leçon de « reformuler » | L'utilisateur a validé le ton |
+| T12.2 | Les 4 autres leçons du niveau 1 (`write-content` puis `review-content`) | Relecture acceptée |
+| T12.3 | Moteur et écrans du parcours d'une technique ; drills après leçon (en TDD) | e2e du parcours ; aucun drill n'impose ni ne suggère une technique sans leçon |
+| T12.4 | Champ `setting`, étiquetage des 81 situations, tirage 70/30 (en TDD) | Sur 100 tirages, 60 à 80 de vie courante |
+| T12.5 | Environ 60 situations de vie courante | Relecture acceptée |
+| T12.6 | Prompt des étapes 3 et 4 sans chrono (rubrique inchangée), ancrages, recette | Tests de prompts au vert |
+
+### Vague 2
+
+Leçons des 6 autres figures du niveau 1 et des 5 techniques des niveaux 2 et 3.
+
+### Vague 3
+
+Leçons des 16 figures des niveaux 2 et 4, des 4 dernières techniques et de PREP ; phrase corrigée à la découverte d'un mot.
 
 ## Jalon 13 : refonte visuelle
 
