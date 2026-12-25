@@ -66,6 +66,27 @@ Quand une technique est imposée, un sixième critère s'ajoute :
 | 2 | Technique appliquée |
 | 3 | Technique appliquée avec naturel |
 
+## Cas particuliers
+
+Ils s'appliquent seulement quand la technique citée est imposée.
+
+### Disque rayé
+
+L'exercice n'a qu'un tour : la réplique compte comme une insistance, après un premier refus. L'absence de répétition dans la réponse, l'absence du premier refus et l'arrêt de l'échange ne sont ni pénalisés ni mentionnés.
+
+| Note Technique | Ce que montre la réponse |
+|---|---|
+| 0 | Elle cède, ou répond par une attaque |
+| 1 | Elle ajoute des raisons ou des justifications, ou hésite et laisse la porte ouverte |
+| 2 | Position claire et calme sans nouvelle raison, mais la demande n'est pas reconnue |
+| 3 | La demande est brièvement reconnue, puis la position est tenue avec calme, sans nouvelle raison ni ouverture ; une offre d'aide qui ne change pas la position reste admise |
+
+Quand l'exercice cite le premier refus, tenir la même position, avec les mêmes mots ou presque, est ce que la technique demande.
+
+### Silence assumé à l'oral
+
+La transcription commence au premier mot, la pause n'y apparaît donc pas. Son absence n'est ni pénalisée ni demandée. La note Technique porte sur ce que la pause sert à produire, une réponse posée : 3 courte, claire et calme ; 2 calme mais bavarde ou un peu réactive ; 1 hésitante ; 0 réplique à chaud. À l'écrit, la pause reste attendue, notée « (pause) ».
+
 ## Sortie attendue de l'évaluateur
 
 - Note et justification d'une phrase pour chaque critère (sauf Rapidité, calculée par l'app).
