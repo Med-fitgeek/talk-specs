@@ -148,3 +148,24 @@ Spec : [design.md](design.md). Même règle qu'au jalon 8.
 - Voix de synthèse plus naturelle (Piper ou Kokoro).
 - Synchronisation entre appareils.
 - Anglais.
+
+## Jalon 11 : pilote « apprendre avant de répondre » (ADR 0019)
+
+Trois figures : métaphore, anaphore, hyperbole. Même règle qu'aux jalons précédents : `pnpm check` et e2e au vert, un seul déploiement, à la demande de l'utilisateur.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T11.1 | Schéma `lesson`, contrôles de build, trois leçons (`write-content` puis `review-content`) | L'utilisateur a relu les trois leçons |
+| T11.2 | Moteur (en TDD) : étapes d'un parcours de notion, reprise, hors-ligne, cartes dues le lendemain, session les jours de notion ; `architecture.md` à jour | Tests du moteur au vert |
+| T11.3 | Écrans de la leçon et des cinq étapes, d'après la maquette | e2e du parcours complet ; « Réduire les animations » testé |
+| T11.4 | Correction des étapes 3 à 5 : thème et figure imposée transmis au prompt ; dire dans les rubriques si la version change ; ancrages | Tests de prompts au vert, 1 $ au plus |
+| T11.5 | Remise à zéro (F-45) | Export proposé et confirmation demandée avant tout effacement |
+| T11.6 | Recette et essai sur iPhone | Retour de l'utilisateur sur le parcours |
+
+## Jalon 12 : généraliser la méthode (ADR 0019)
+
+À découper après le retour sur le pilote : leçons des autres figures, des techniques et de PREP ; drills après leçon ; champ `setting` et environ 60 situations de vie courante ; tirage 70/30 ; phrase corrigée à la découverte d'un mot.
+
+## Jalon 13 : refonte visuelle
+
+Vrai blanc, moins de bronze, effet verre, style entre tradition et modernité. Maquettes et ADR avant tout code.

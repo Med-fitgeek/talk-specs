@@ -45,7 +45,8 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 - **F-21 Joute** : échange de 3 à 6 tours contre un personnage (client sceptique, collègue condescendant, ami taquin, etc.). Chronomètre par tour. Debrief à la fin, avec évaluation tour par tour et une meilleure version de la réplique la plus faible.
 - **F-22 Catalogue de techniques** : fiches des techniques de repartie (définition, quand l'utiliser, exemples). Chaque technique entre en répétition espacée, puis devient imposable dans les drills.
 - **F-23 Carnet de l'esprit de l'escalier** : saisie d'une situation réelle (contexte, ce qui a été dit, ce qu'on a répondu, ce qu'on aurait voulu répondre). L'app propose une anonymisation avant enregistrement, puis génère des drills à partir de la situation.
-- **F-24 Registres** : chaque situation est étiquetée par registre (pro assertif, pro diplomatique, informel, humour). La progression débloque les registres dans l'ordre de la roadmap.
+- **F-24 Registres** : chaque situation est étiquetée par registre (pro assertif, pro diplomatique, informel, humour). Les registres sont ouverts dès le niveau 1 (ADR 0019).
+- **F-25 Vie courante d'abord** : chaque situation porte un cadre de vie (`quotidien` ou `travail`) ; le tirage vise 70 % de `quotidien` ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)). Accepté si, sur 100 tirages avec un corpus suffisant, 60 à 80 sont de vie courante.
 
 ### Module Structuration
 
@@ -59,6 +60,9 @@ Les identifiants (`F-xx`) sont repris dans [backlog.md](backlog.md).
 - **F-41 Production** : employer un mot ou une figure dans une phrase à soi, évaluée par Claude. Un emploi correct marque l'élément comme acquis.
 - **F-42 Lot de départ** : au moins 150 mots et expressions et 25 figures de style validés.
 - **F-43 Déblocage** : les niveaux de vocabulaire et de figures s'ouvrent au fil de la présentation des éléments ([module 3](modules/03-vocabulaire.md)).
+
+- **F-44 Parcours d'une notion** : leçon, reconnaître, appliquer, créer, repartie ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)). Accepté si le parcours reprend après interruption, si les étapes 1 et 2 fonctionnent hors-ligne et si les étapes 3 à 5 sont corrigées par Claude.
+- **F-45 Remise à zéro** au passage à la nouvelle méthode : annoncée, export proposé, confirmée par l'utilisateur.
 
 ### Session et progression
 

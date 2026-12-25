@@ -33,6 +33,8 @@ Un chemin vertical d'étapes, groupées par niveau. Chaque niveau affiche sa con
 
 Les règles de déblocage ne changent pas. Toute étape « à découvrir » d'un niveau ouvert propose « Découvrir » tant que moins de 3 découvertes ont été faites dans la journée ([ADR 0018](adr/0018-decouvertes-dans-le-parcours.md)) ; au-delà, elle indique que ce sera possible demain.
 
+Pour une notion qui a une leçon, « Découvrir » ouvre son parcours en cinq étapes, en plein écran, et reprend à l'étape non faite ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)). La leçon reste consultable ensuite dans « Comprendre ».
+
 ## Contenu d'une étape
 
 Il s'ouvre dans un panneau, « S'entraîner » en premier.

@@ -30,6 +30,12 @@ Chaque élément (`figure`) contient : nom, définition, effet produit, usage à
 | Figure en repartie | Drill de repartie qui impose une figure (hyperbole, antithèse, question rhétorique) | v2 |
 | Chasse aux figures | Un texte ou discours court, repérer toutes les figures | v2 |
 
+### Parcours d'une figure
+
+Une figure qui a une leçon se découvre en cinq étapes : leçon, reconnaître, appliquer sur un thème donné, créer sur un sujet libre, placer dans une repartie ([ADR 0019](../adr/0019-apprendre-avant-de-repondre.md)). La « figure en repartie » (étape 5) entre ainsi dans le périmètre. Pilote : métaphore, anaphore, hyperbole.
+
+Les écrans d'exemples montrent un exemple par bloc, avec sa situation (famille, amis, travail), et au moins deux blocs sur trois de vie courante.
+
 ### Correction des cartes
 
 Sans appel à Claude. **Reconnaissance** : choix parmi six noms de figures débloquées au plus, dont la bonne, tirés au hasard. Une figure qui recouvre la bonne (champ `overlaps`, lu dans les deux sens : antiphrase et ironie, synecdoque et métonymie) n'est jamais proposée avec elle. **Définition** : réponse libre, puis la définition et l'effet sont affichés et l'apprenant choisit « réussi » ou « raté ».

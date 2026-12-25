@@ -19,6 +19,7 @@ Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le bu
 - la figure citée par un extrait existe, et elle est validée si l'extrait l'est ;
 - chaque version de test a les effectifs de l'ADR 0012, dès qu'un de ses éléments est validé (contrôle ajouté quand les trois versions sont complètes) ;
 - pour un cadre, `example.parts` reprend exactement les clés des étapes ;
+- la notion visée par une leçon existe, et elle est validée si la leçon l'est ; une seule leçon par notion ; `answer` désigne une option existante ;
 - une seule introduction par module et par niveau ; une introduction validée exige des mots ou des figures validés à ce niveau.
 
 Seuls les éléments `validated` sont embarqués dans l'app.
@@ -158,7 +159,31 @@ export const Introduction = Base.extend({
   text: z.string(),
 });
 
-export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic, Sentence, Excerpt, Introduction]);
+// Leçon d'une notion (ADR 0019). Une par figure, technique ou cadre.
+const Question = z.object({
+  question: z.string(),
+  quote: z.string().optional(),
+  options: z.array(z.string()).min(2).max(3),
+  answer: z.number().int().min(0), // index de la bonne option
+  explanation: z.string(),
+});
+
+export const Lesson = Base.extend({
+  kind: z.literal("lesson"),
+  target: z.string(), // id d'une figure, technique ou cadre
+  idea: z.string(),
+  illustration: z.object({ from: z.string(), to: z.string(), sentence: z.string() }).optional(),
+  examples: z.array(z.object({ situation: z.string(), text: z.string() })).min(3),
+  trap: Question,
+  recognize: z.array(Question).min(2),
+  applyTopics: z.array(z.string()).min(3), // thèmes donnés, étape 3
+  freeTopics: z.array(z.string()).min(4), // sujets au choix, étape 4
+  replies: z.array(z.string()).min(2), // répliques auxquelles répondre, étape 5
+});
+
+// Scenario et Persona reçoivent `setting: z.enum(["quotidien", "travail"])` (ADR 0019).
+
+export const ContentItem = z.discriminatedUnion("kind", [Technique, Framework, Word, Figure, Persona, Scenario, Topic, Sentence, Excerpt, Introduction, Lesson]);
 ```
 
 ## Sorties des évaluateurs

@@ -14,9 +14,11 @@ Répondre vite, juste et sur le bon ton à une pique, une objection, une questio
 4. **Être concis** : une repartie efficace tient en une ou deux phrases.
 5. **Tenir sur la durée** : enchaîner plusieurs échanges sans perdre le fil.
 
-## Registres
+## Cadre de vie et registres
 
-Débloqués dans cet ordre :
+La vie courante passe d'abord ([ADR 0019](../adr/0019-apprendre-avant-de-repondre.md)) : chaque situation porte un cadre de vie, `quotidien` (famille, amis, couple, voisins, commerces et services, soirées, inconnus) ou `travail`, et le tirage vise 70 % de `quotidien`. Les quatre registres sont ouverts dès le niveau 1 ; les niveaux montent avec les techniques et le chrono. Dans la roadmap ci-dessous, la mention d'un registre ne limite plus le tirage ; les conditions de passage ne changent pas.
+
+Registres :
 
 | Registre | Situations types |
 |---|---|

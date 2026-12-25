@@ -72,6 +72,15 @@ Règles de composition :
 - La session longue du week-end attend les joutes et un deuxième cadre : après le jalon 5.
 - **Série** : un jour (heure de Paris) compte dès qu'un exercice ou une carte a reçu une réponse. La série en cours finit aujourd'hui, ou hier si rien n'est encore fait aujourd'hui.
 
+### Apprendre avant de répondre
+
+[ADR 0019](adr/0019-apprendre-avant-de-repondre.md) :
+
+- Une figure ou une technique qui a une leçon se découvre en cinq étapes : leçon, reconnaître, appliquer (thème donné), créer (sujet libre), repartie. Chaque étape est un exercice de moins de 3 minutes.
+- Les jours avec une telle notion, la session enchaîne révisions, notion complète et drills, sans étape de production.
+- Un drill n'impose ou ne suggère une technique qu'après sa leçon (à partir du jalon 12).
+- Le tirage des situations vise 70 % de vie courante et 30 % de travail.
+
 ## Mesure des progrès
 
 ### Test de départ

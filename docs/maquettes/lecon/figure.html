@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette : apprendre la métaphore</title>
+<style>
+:root{--bg:#fff;--ink:#1c1a17;--muted:#5e574c;--line:#d9d1c0;--soft:#f6f2ea;--accent:#8a5f14;--on:#fff;--good:#1f7a3d;--bad:#b42318;--spring:cubic-bezier(.34,1.56,.64,1)}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--ink:#f2ede3;--muted:#aba294;--line:#3a352d;--soft:#1d1b18;--accent:#d9b36c;--on:#141311;--good:#6fcf8b;--bad:#ff8a7a}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif}
+main{overflow-x:clip;max-width:430px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;padding:12px 20px 16px}
+h1,h2,.q{font-family:"EB Garamond",Georgia,serif;font-weight:600;line-height:1.2}
+h1{font-size:34px}h2{font-size:27px}
+header{display:flex;align-items:center;gap:12px}
+.bars{display:flex;gap:6px;flex:1}
+.bars i{height:6px;flex:1;border-radius:3px;background:var(--line);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:0;background:var(--accent);transition:width .5s}
+.bars i.on::after{width:100%}
+button{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:12px 16px;text-align:left;transition:transform .15s,border-color .2s,background .2s}
+button:active{transform:scale(.97)}
+.back{border:0;padding:0;width:44px;min-height:44px;font-size:24px;text-align:center}
+.cta{background:var(--accent);border-color:var(--accent);color:var(--on);text-align:center;font-weight:700;width:100%}
+.cta:disabled{opacity:.35}
+#screen{flex:1;padding:22px 0;animation:in .4s var(--spring)}
+#screen>*+*{margin-top:16px}
+@keyframes in{from{opacity:0;transform:translateX(28px)}}
+.tag{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.hint{color:var(--muted);font-size:15px}
+.card{background:var(--soft);border-radius:18px;padding:18px}
+.q{font-size:23px;font-style:italic;font-weight:400}
+.ex{display:flex;gap:14px;align-items:flex-start;animation:up .5s both}
+.ex b{font-size:30px;line-height:1}
+.ex:nth-of-type(2){animation-delay:.15s}.ex:nth-of-type(3){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.fuse{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}
+.fuse div{background:var(--soft);border-radius:18px;padding:14px;font-size:40px;transition:transform .7s var(--spring)}
+.fuse small{display:block;font-size:14px;color:var(--muted)}
+.fuse.go div:first-child{transform:translateX(calc(50% + 6px))}
+.fuse.go div:last-child{transform:translateX(calc(-50% - 6px)) scale(.6);opacity:0}
+.stack{display:grid;gap:10px}
+.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent);animation:pop .4s var(--spring)}
+.wrong{border-color:var(--bad);animation:shake .35s}
+@keyframes pop{50%{transform:scale(1.04)}}
+@keyframes shake{30%{transform:translateX(-7px)}65%{transform:translateX(6px)}}
+textarea{width:100%;min-height:110px;font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border-radius:99px;padding:8px 14px;min-height:44px}
+.chips .sel{border-color:var(--accent);background:var(--soft);font-weight:700}
+.note{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0}
+.timer{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.timer i{display:block;height:100%;background:var(--accent);animation:drain 20s linear forwards}
+@keyframes drain{to{width:0}}
+footer{position:sticky;bottom:0;background:var(--bg);padding:10px 0 4px}
+.sim{font-size:12px;color:var(--muted);text-align:center;margin-top:8px}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><button class="back" id="back" aria-label="Revenir">‹</button><div class="bars" id="bars"><i></i><i></i><i></i><i></i><i></i></div></header>
+<section id="screen" aria-live="polite"></section>
+<footer><button class="cta" id="next">Continuer</button><p class="sim">Maquette : les corrections affichées sont simulées.</p></footer>
+</main>
+<script>
+const $=s=>document.querySelector(s), scr=$('#screen'), next=$('#next');
+let i=0;
+
+const mcq=(tag,title,quote,options,why)=>({tag,title,
+  html:`${quote?`<p class="card q">${quote}</p>`:''}<div class="stack">${options.map(([t,ok])=>`<button data-ok="${ok?1:0}">${t}</button>`).join('')}</div><p class="hint" id="why" hidden>${why}</p>`,
+  wait:true,
+  run(){scr.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{
+    if(b.dataset.ok==='1'){b.className='right';$('#why').hidden=false;next.disabled=false}else b.className='wrong'})}});
+
+const write=(tag,title,intro,themes,sample,feedback)=>({tag,title,wait:true,
+  html:`${intro}${themes?`<div class="chips">${themes.map(t=>`<button>${t}</button>`).join('')}</div>`:''}
+  <textarea id="t" aria-label="Ta phrase" placeholder="Écris ta phrase ici"></textarea>
+  <div class="chips"><button id="demo">Remplir un exemple</button><button id="fix">Corriger</button></div><div id="fb"></div>`,
+  run(){
+    scr.querySelectorAll('.chips button:not(#demo):not(#fix)').forEach(b=>b.onclick=()=>{
+      scr.querySelectorAll('.chips .sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')});
+    $('#demo').onclick=()=>$('#t').value=sample;
+    $('#fix').onclick=()=>{if(!$('#t').value.trim()){$('#t').focus();return}
+      $('#fb').innerHTML=`<div class="card ex">${feedback}</div>`;next.disabled=false;
+      $('#fb').scrollIntoView({behavior:'smooth',block:'end'})}}});
+
+const fb=(a,b,c,tip,better)=>`<div style="width:100%"><p class="note"><span>Métaphore présente</span><b style="font-size:17px">${a}</b></p><p class="note"><span>Image claire</span><b style="font-size:17px">${b}</b></p><p class="note"><span>Naturel à l'oral</span><b style="font-size:17px">${c}</b></p><p style="margin-top:10px"><strong>À travailler :</strong> ${tip}</p><p class="q" style="font-size:19px;margin-top:8px">${better}</p></div>`;
+
+const screens=[
+ {step:0,tag:'Leçon · l’idée',title:'La métaphore',
+  html:`<p>Tu appelles une chose par le nom d'une autre qui lui ressemble, <strong>sans « comme »</strong>.</p>
+  <div class="fuse" id="fuse"><div>🧔<small>mon père au réveil</small></div><div>🐻<small>un ours</small></div></div>
+  <p class="card q">« Le matin, mon père est un ours. »</p><p class="hint">En une image, on comprend : grognon, lent, à ne pas déranger.</p>`,
+  run(){setTimeout(()=>{const f=$('#fuse');if(!f)return;f.classList.add('go');f.firstElementChild.innerHTML='🐻<small>mon père au réveil</small>'},900)}},
+ {step:0,tag:'Leçon · des exemples',title:'Dans la vraie vie',
+  html:`<article class="card ex"><b>🏠</b><div><p class="hint">En famille</p><p class="q">« La cuisine de Mamie, c'est le quartier général. »</p></div></article>
+  <article class="card ex"><b>⚽</b><div><p class="hint">Entre amis</p><p class="q">« Léo est un mur : rien ne passe. »</p></div></article>
+  <article class="card ex"><b>💼</b><div><p class="hint">Au travail</p><p class="q">« Ce dossier est un champ de mines. »</p></div></article>`},
+ Object.assign(mcq('Leçon · le piège','Laquelle est une métaphore ?','',[['« Il est rusé comme un renard. »',0],['« Ce voisin est un renard. »',1]],'Avec « comme », c’est une comparaison. Sans mot de comparaison, c’est une métaphore.'),{step:0}),
+ Object.assign(mcq('Reconnaître · 1 sur 2','Que veut dire cette image ?','« Ma sœur est une pile électrique. »',[['Elle est pleine d’énergie',1],['Elle travaille dans l’électricité',0],['Elle est froide avec les gens',0]],'La pile donne son énergie à la personne.'),{step:1}),
+ Object.assign(mcq('Reconnaître · 2 sur 2','Trouve la métaphore','',[['« J’ai attendu mille ans à la boulangerie. »',0],['« La boulangerie, ce matin, c’était une ruche. »',1],['« La file avançait comme un escargot. »',0]],'La première exagère (hyperbole), la troisième compare.'),{step:1}),
+ Object.assign(write('Appliquer · thème donné','Parle d’un repas de famille','<p class="hint">Une phrase, avec une métaphore.</p>',null,'Le repas chez ma tante, c’est un tribunal avec du gratin.',fb('Oui','Oui','Bon','garde une seule image ; le tribunal suffit.','« Le dimanche chez ma tante, c’est le tribunal. »')),{step:2}),
+ Object.assign(write('Créer · ton choix','Choisis un sujet','',['Ton trajet','Un ami','Ton sommeil','Le sport','Ton voisin'],'Mon sommeil est un chat : il vient quand il veut.',fb('Oui','Oui','Très bon','ajoute la chute après une courte pause, elle porte mieux.','« Mon sommeil ? Un chat. Il vient quand il veut. »')),{step:3}),
+ Object.assign(write('Répartie · 20 secondes','Réponds avec une image','<div class="timer"><i></i></div><p class="card q">Un ami : « Toi, ranger ton appartement ? J’aimerais voir ça. »</p>',null,'Prends un ticket, l’inauguration du musée est samedi.',fb('Oui','Oui','Très bon','réponds dès la fin de sa phrase, sans « alors ».','« Réserve ta place, le musée ouvre samedi. »')),{step:4}),
+ {step:5,tag:'Terminé',title:'Tu as fait tes 3 métaphores',
+  html:`<p>Elles reviendront dans tes révisions.</p><article class="card ex"><div><p class="hint">Ta meilleure phrase</p><p class="q">« Mon sommeil ? Un chat. Il vient quand il veut. »</p></div></article><p class="hint">Essaie d'en placer une aujourd'hui dans une vraie conversation.</p>`}
+];
+
+function show(){
+  const s=screens[i];
+  scr.style.animation='none';scr.offsetHeight;scr.style.animation='';
+  scr.innerHTML=`<p class="tag">${s.tag}</p><h1>${s.title}</h1>${s.html}`;
+  next.disabled=!!s.wait;
+  next.textContent=i===screens.length-1?'Recommencer':'Continuer';
+  document.querySelectorAll('#bars i').forEach((b,k)=>b.classList.toggle('on',k<s.step||(k===s.step)));
+  $('#back').style.visibility=i?'visible':'hidden';
+  s.run?.();
+  scrollTo(0,0);
+}
+next.onclick=()=>{i=(i+1)%screens.length;show()};
+$('#back').onclick=()=>{i--;show()};
+show();
+</script>
+</body>
+</html>

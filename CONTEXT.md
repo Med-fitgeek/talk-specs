@@ -22,6 +22,9 @@ Termes du produit, à employer tels quels dans les docs, le code et les prompts.
 - **Situation** (`situation`) : ce que dit l'interlocuteur, avec son contexte et son registre.
 - **Registre** (`register`) : pro assertif, pro diplomatique, informel, humour.
 - **Technique** (`technique`) : manœuvre de repartie (recadrer, concéder puis contrer, etc.).
+- **Leçon** (`lesson`) : contenu validé qui enseigne une figure, une technique ou un cadre avant tout exercice.
+- **Parcours d'une notion** (`notionPath`) : les cinq étapes d'une découverte (leçon, reconnaître, appliquer, créer, repartie). À distinguer du Parcours, l'onglet.
+- **Cadre de vie** (`setting`) : `quotidien` ou `travail`, porté par chaque situation.
 - **Cadre** (`framework`) : structure de prise de parole (PREP, STAR, etc.).
 - **Sujet** (`topic`) : question sur laquelle l'apprenant fait une prise de parole.
 - **Carnet** (`escalier`) : carnet de l'esprit de l'escalier, situations réelles anonymisées transformées en drills.

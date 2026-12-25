@@ -99,6 +99,17 @@ Bouton (principal, contour, discret, danger) ; barre d'onglets (Accueil, Parcour
 - Feedback, dans l'ordre : piste d'amélioration ; réponse et mesures ; notes par critère ; réponses modèles **visibles** ; justifications dépliables ; découpage selon le cadre et version restructurée (prise de parole) dépliables.
 - Joute : échange en bulles, debrief avec la piste en tête et un tour par section dépliable.
 
+### Leçon et parcours d'une notion
+
+Maquette : [maquettes/lecon/figure.html](maquettes/lecon/figure.html) ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)).
+
+- Plein écran, sans onglets. En haut : retour et cinq segments, un par étape.
+- Une idée par écran ; un exemple par bloc, avec sa situation.
+- Questions à toucher : la bonne réponse grossit brièvement et s'explique ; une mauvaise tremble et reste rejouable. La couleur n'est pas le seul signal (icône ou texte).
+- Étapes 3 et 4 : champ écrit ou dictée (F-10), puis la correction par critère sous la réponse.
+- Étape 5 : règles du drill (réplique au lancement du chrono).
+- « Réduire les animations » supprime les mouvements sans rien retirer au contenu.
+
 ### Parcours
 
 - L'onglet ouvre la dernière catégorie consultée (Repartie à la première visite). Les quatre catégories sont en pastilles avec icône et nom ; la rangée défile, pour accueillir un cinquième module.
