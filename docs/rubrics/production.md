@@ -34,6 +34,8 @@ Le mot est-il employé dans son sens, ou la figure est-elle bien construite ?
 | 2 | Cohérent |
 | 3 | Cohérent et adapté au contexte demandé |
 
+Quand un thème est donné, il sert de contexte et ne fait jamais baisser une note.
+
 ## Règle d'acquisition
 
 Une production est **valide** si Exactitude vaut au moins 2 et Naturel au moins 2. Deux productions valides à des jours différents font passer l'élément au statut « acquis ».

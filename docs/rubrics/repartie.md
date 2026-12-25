@@ -78,3 +78,5 @@ Le schéma exact est défini dans [content/schemas.md](../../content/schemas.md)
 ## Exemples d'ancrage
 
 Dans le dépôt de code, `packages/prompts/src/repartie-evaluate/anchors.ts` : des exemples notés par l'utilisateur. Une partie calibre le prompt (au moins un par niveau de Ton et d'Effet), l'autre sert aux tests de non-régression et n'est jamais montrée au modèle. Voir [prompts.md](../prompts.md).
+
+Quand le drill impose une figure (étape 5 du parcours d'une notion), le critère Technique juge cette figure ; une figure sous-entendue compte.

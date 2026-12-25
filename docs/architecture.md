@@ -84,16 +84,25 @@ Tous les enregistrements portent `id` (UUID), `profileId`, `createdAt`, `updated
 | repartieLevelSince | Date, facultatif | ouverture du niveau de repartie courant |
 | seenRepartieLevel | number, facultatif | dernier niveau annoncé à l'apprenant |
 | privacyAcknowledgedAt | Date \| null | |
+| method | number | 2 depuis l'ADR 0019 ; son absence avec des données enregistrées déclenche la remise à zéro annoncée (F-45) |
 
 ### ContentItem (corpus, embarqué au build, lecture seule)
 | Champ | Type | Note |
 |---|---|---|
 | id | string | identifiant stable, par exemple `technique.recadrer` |
-| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" \| "topic" \| "sentence" \| "excerpt" | les deux derniers servent au test (ADR 0012) |
+| kind | "word" \| "figure" \| "technique" \| "framework" \| "persona" \| "scenario" \| "topic" \| "sentence" \| "excerpt" \| "lesson" | `sentence` et `excerpt` servent au test (ADR 0012) ; `lesson` : une par notion (ADR 0019) |
 | module | ModuleId | |
 | level | number | niveau de la roadmap |
 | version | number | incrémenté à chaque modification de fond |
 | data | selon `kind` | voir [content/schemas.md](../content/schemas.md) |
+
+### NotionPath
+Un enregistrement par notion commencée ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)), inclus dans l'export.
+
+| Champ | Type | Note |
+|---|---|---|
+| itemId | string | la notion |
+| done | number | étapes faites, de 0 à 5 |
 
 ### ReviewState
 | Champ | Type | Note |
@@ -140,7 +149,7 @@ Une ligne par réponse à une carte, à partir du jalon 4. Elle porte le taux de
 |---|---|---|
 | kind | "daily" \| "weekend" \| "free" \| "assessment" | |
 | day | string | jour civil à Paris |
-| plan | object | étapes prévues, et ce qui est fait dans chacune |
+| plan | object | étapes prévues, et ce qui est fait dans chacune ; l'étape `notion` `{ itemId, count: 5, done }` remplace la nouvelle notion de l'échauffement et la production |
 | startedAt | Date | |
 | endedAt | Date \| null | null tant que la session n'est pas finie |
 | attemptIds | string[] | |
@@ -181,6 +190,8 @@ Le mode libre ne crée pas de Session. Les tentatives d'un test sont rattachées
 | `POST /joute` | personnage, historique, réponse | réplique (streaming), puis debrief au dernier tour | Sonnet |
 | `POST /anonymize` | texte du carnet | proposition anonymisée | Haiku |
 | `GET /budget` | | consommation du mois | |
+
+`/evaluate` accepte aussi `topic` (production) et `imposedFigure` (drill, jamais avec une technique imposée). L'API et le web se déploient ensemble.
 
 Règles communes :
 

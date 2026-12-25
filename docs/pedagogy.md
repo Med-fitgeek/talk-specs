@@ -79,6 +79,10 @@ Règles de composition :
 - Une figure ou une technique qui a une leçon se découvre en cinq étapes : leçon, reconnaître, appliquer (thème donné), créer (sujet libre), repartie. Chaque étape est un exercice de moins de 3 minutes.
 - Les jours avec une telle notion, la session enchaîne révisions, notion complète et drills, sans étape de production.
 - Un drill n'impose ou ne suggère une technique qu'après sa leçon (à partir du jalon 12).
+- Une notion découverte mais non finie passe avant toute nouvelle notion dans la session.
+- Étapes 3 et 4 en registre courant, réplique de l'étape 5 en registre informel.
+- Les premières cartes d'une notion comptent dans le plafond des révisions.
+- Un jour avec seulement la leçon et la reconnaissance ne compte pas pour la série (aucune réponse n'est enregistrée comme tentative).
 - Le tirage des situations vise 70 % de vie courante et 30 % de travail.
 
 ## Mesure des progrès
