@@ -20,6 +20,8 @@ Le paquet `packages/corpus` du dépôt de code charge `content/` et refuse le bu
 - chaque version de test a les effectifs de l'ADR 0012, dès qu'un de ses éléments est validé (contrôle ajouté quand les trois versions sont complètes) ;
 - pour un cadre, `example.parts` reprend exactement les clés des étapes ;
 - la notion visée par une leçon existe, et elle est validée si la leçon l'est ; une seule leçon par notion ; `answer` désigne une option existante ;
+- la leçon d'une figure a `applyTopics`, `freeTopics` et `replies`, celle d'une technique a `applyLines`, `situations` et `challengeLines`, et aucune des deux n'a les champs de l'autre ;
+- dans la leçon d'une technique, le `text` de chaque exemple s'écrit « réplique » Toi : « réponse », pour que l'application affiche les deux séparément ;
 - une seule introduction par module et par niveau ; une introduction validée exige des mots ou des figures validés à ce niveau.
 
 Seuls les éléments `validated` sont embarqués dans l'app.
@@ -159,14 +161,18 @@ export const Introduction = Base.extend({
   text: z.string(),
 });
 
-// Leçon d'une notion (ADR 0019). Une par figure, technique ou cadre.
+// Leçon d'une notion (ADR 0019, ADR 0022). Une par figure, technique ou cadre.
 const Question = z.object({
   question: z.string(),
-  quote: z.string().optional(),
+  quote: z.string().optional(), // une phrase, une réplique entre « » ou un échange
   options: z.array(z.string()).min(2).max(3),
   answer: z.number().int().min(0), // index de la bonne option
   explanation: z.string(),
 });
+
+// Leçon d'une technique : une réplique à laquelle répondre, avec qui la dit et son registre.
+const LessonLine = z.object({ speaker: z.string(), line: z.string(), register: Register });
+const LessonSituation = LessonLine.extend({ situation: z.string() });
 
 export const Lesson = Base.extend({
   kind: z.literal("lesson"),
@@ -176,9 +182,14 @@ export const Lesson = Base.extend({
   examples: z.array(z.object({ situation: z.string(), text: z.string() })).min(3),
   trap: Question,
   recognize: z.array(Question).min(2),
-  applyTopics: z.array(z.string()).min(3), // thèmes donnés, étape 3
-  freeTopics: z.array(z.string()).min(4), // sujets au choix, étape 4
-  replies: z.array(z.string()).min(2), // répliques auxquelles répondre, étape 5
+  // Leçon d'une figure.
+  applyTopics: z.array(z.string()).min(3).optional(), // thèmes donnés, étape 3
+  freeTopics: z.array(z.string()).min(4).optional(), // sujets au choix, étape 4
+  replies: z.array(z.string()).min(2).optional(), // répliques auxquelles répondre, étape 5
+  // Leçon d'une technique.
+  applyLines: z.array(LessonLine).min(3).optional(), // répliques données, étape 3, sans chrono
+  situations: z.array(LessonSituation).min(4).optional(), // situations au choix, étape 4, sans chrono
+  challengeLines: z.array(LessonLine).min(2).optional(), // répliques chronométrées, étape 5
 });
 
 // Scenario et Persona reçoivent `setting: z.enum(["quotidien", "travail"])` (ADR 0019).

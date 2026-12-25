@@ -96,12 +96,15 @@ Bouton (principal, contour, discret, danger) ; barre d'onglets (Accueil, Parcour
 
 ### Leçon et parcours d'une notion
 
-Maquette : [maquettes/lecon/figure.html](maquettes/lecon/figure.html) ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)).
+Maquettes : [maquettes/lecon/figure.html](maquettes/lecon/figure.html) ([ADR 0019](adr/0019-apprendre-avant-de-repondre.md)) et [maquettes/lecon/fiche-et-exemples.html](maquettes/lecon/fiche-et-exemples.html) pour la fiche d'une technique et l'écran d'exemples.
 
 - Plein écran, sans onglets. En haut : retour et cinq segments, un par étape.
-- Une idée par écran ; un exemple par bloc, avec sa situation.
+- La leçon prend la teinte de son module (répartie chaude, figures violette).
+- Une idée par écran.
+- Écran d'exemples : trois situations différentes, deux de la vie courante puis une au travail quand il y en a une. Technique : la réplique et la réponse en deux bulles séparées, « Toi » au-dessus de la réponse. Figure : une carte par situation ; les autres exemples sont repliés sous « Tous les exemples ».
+- Une citation déjà entre guillemets, ou un échange, n'en reçoit pas d'autres.
 - Questions à toucher : la bonne réponse grossit brièvement et s'explique ; une mauvaise tremble et reste rejouable. La couleur n'est pas le seul signal (icône ou texte).
-- Étapes 3 et 4 : champ écrit ou dictée (F-10), puis la correction par critère sous la réponse.
+- Étapes 3 et 4 : champ écrit ou dictée (F-10), sans chrono, puis la correction par critère sous la réponse. Technique : étape 3 sur une réplique donnée, étape 4 sur une situation choisie dans une liste.
 - Étape 5 : règles du drill (réplique au lancement du chrono).
 - « Réduire les animations » supprime les mouvements sans rien retirer au contenu.
 
@@ -110,6 +113,8 @@ Maquette : [maquettes/lecon/figure.html](maquettes/lecon/figure.html) ([ADR 0019
 - L'onglet ouvre la dernière catégorie consultée (Repartie à la première visite). Les quatre catégories sont en pastilles avec icône et nom ; la rangée défile, pour accueillir un cinquième module.
 - Une page de catégorie : étapes acquises sur le total, formats (repartie), chemin d'étapes par niveau, condition des niveaux fermés, « Réviser tout » avec le nombre de cartes dues.
 - Toucher une étape ouvre son panneau : état, nom, « S'entraîner » (ou « Découvrir »), puis la fiche en sections dépliables. Le contenu et les règles de [parcours.md](parcours.md) ne changent pas. Une étape verrouillée montre sa condition.
+- Technique qui a une leçon et n'est pas encore découverte : le panneau montre « Repartie · niveau N », le nom, l'idée de la leçon, l'illustration en deux bulles, « 5 étapes, de la leçon au défi. Tu peux t'arrêter et reprendre. », le bouton « Découvrir » (ou « Continuer la découverte »), puis deux rangées dépliables : « Quand l'utiliser, quand l'éviter » (avec « À retenir ») et « Tous les exemples » (ceux de la leçon puis ceux de la fiche). En cours et acquise, le panneau garde sa forme générale.
+- Libellés d'une technique : « En cours », « Défi avec cette technique », « Le défi s'ouvre après une révision réussie. », « Rien à réviser ici pour l'instant. ».
 - Un niveau dont toutes les étapes sont acquises est replié sur une ligne.
 
 ### Progression
