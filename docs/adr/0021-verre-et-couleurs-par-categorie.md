@@ -22,3 +22,10 @@ Après la mise en ligne, l'utilisateur n'a retenu ni le bronze ni les variantes 
 ## Conséquences
 
 La touche traditionnelle repose sur la police des titres, les citations et l'encre noire. Les icônes d'installation et le logo ne changent pas.
+
+## Retour après essai sur iPhone (2026-12-25)
+
+- Les quatre rubriques du Parcours sont sur deux lignes. En clair, chaque bouton a le fond de sa couleur ; la rubrique choisie est plus soutenue, avec un contour de la même couleur en plus foncé (pas de noir).
+- La page d'une rubrique montre seulement les niveaux (« Niveau 1 », « Niveau 2 »…) ; les éléments apparaissent en ouvrant un niveau.
+- En clair, les cartes sont plus opaques, avec un bord visible. Le mode sombre ne change pas.
+- L'accueil n'affiche plus la date.

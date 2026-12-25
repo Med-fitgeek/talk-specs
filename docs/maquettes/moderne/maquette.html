@@ -133,6 +133,21 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 [data-acc="glass"] .week .done i{background:var(--ink);color:var(--bg)}
 [data-acc="glass"] .muted{color:color-mix(in srgb,var(--ink) 72%,transparent)}
 @media (prefers-reduced-transparency:reduce){[data-acc="glass"] body::before{display:none}}
+/* retour iPhone : pastilles de rubrique, cartes de niveau, mode clair */
+.chips{display:grid;grid-template-columns:1fr 1fr;overflow:visible;margin:0;padding:0}
+.cat{display:flex;align-items:center;justify-content:center;gap:6px}
+.cat svg{width:18px;height:18px}
+.levels{display:grid;gap:12px}
+.level{display:flex;align-items:center;gap:14px;width:100%;padding:16px;border-radius:24px}
+.level .grow{flex:1;display:grid;gap:4px}.level .seg{margin-top:4px}
+.level:disabled{opacity:.6;cursor:default;transform:none}
+[data-acc="glass"] .level{background:var(--g);border:1px solid var(--edge);box-shadow:0 8px 24px rgba(20,18,40,.08)}
+[data-acc="glass"][data-cat="vocab"]{--c1:#5fd3a6;--c2:#6fd6e8;--c3:#a5e3a0;--c4:#8fd0ff}
+@media (prefers-color-scheme:light){
+ [data-acc="glass"]{--g:rgba(255,255,255,.74);--edge:rgba(20,18,40,.13)}
+ [data-acc="glass"] .chips .cat{background:color-mix(in srgb,var(--k) 26%,#fff);color:var(--ink);border:1.5px solid color-mix(in srgb,var(--k) 45%,#fff)}
+ [data-acc="glass"] .chips .cat[aria-current]{background:color-mix(in srgb,var(--k) 58%,#fff);color:var(--ink);border:2px solid color-mix(in srgb,var(--k) 70%,#000)}
+}
 .picker .accent{border:1.5px solid var(--ink);background:none;font-weight:800;position:sticky;left:0;background:var(--bg);z-index:1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.morph span:first-child{display:none}}
 @media (prefers-reduced-transparency:reduce){.bar{background:var(--bg);backdrop-filter:none}}
@@ -166,13 +181,14 @@ const ic=n=>`<svg aria-hidden="true"><use href="#${n}"/></svg>`;
 const wave=(n,cls='')=>`<div class="wave ${cls}" aria-hidden="true">${Array.from({length:n},(_,k)=>`<i style="--h:${8+Math.round(Math.abs(Math.sin(k*1.7)*Math.cos(k*.45))*30)}px;--n:${k}"></i>`).join('')}</div>`;
 const top_=(k)=>`<div class="row"><button class="icon" data-go="step" aria-label="Revenir">${ic('back')}</button><div class="seg">${[0,1,2,3,4].map(i=>`<i class="${i<=k?'on':''}"></i>`).join('')}</div></div>`;
 const action=(label,go,icon='')=>`<div class="bar act"><button class="cta" data-go="${go}">${icon?ic(icon):''}${label}</button></div>`;
-const tabs=cur=>`<div class="bar tabs">${[['home','Accueil','home'],['path','Parcours','repartie'],['chart','Progression',''],['sliders','Réglages','']].map(([i,l,g])=>`<button ${g?`data-go="${g}"`:''} ${(g===cur||(g==='repartie'&&(cur==='step'||cur==='structure')))?'aria-current="page"':''}>${ic(i)}${l}</button>`).join('')}</div>`;
+const tabs=cur=>`<div class="bar tabs">${[['home','Accueil','home'],['path','Parcours','repartie'],['chart','Progression',''],['sliders','Réglages','']].map(([i,l,g])=>`<button ${g?`data-go="${g}"`:''} ${(g===cur||(g==='repartie'&&['step','structure','figures','vocab'].includes(cur)))?'aria-current="page"':''}>${ic(i)}${l}</button>`).join('')}</div>`;
 
-const chips=cur=>`<div class="chips">${[['repartie','Répartie'],['structure','Structuration'],['','Vocabulaire'],['step','Figures']].map(([g,l])=>`<button ${g?`data-go="${g}"`:''} ${g===cur?'aria-current="page"':''}>${l}</button>`).join('')}</div>`;
+const chips=cur=>`<div class="chips">${[['repartie','Répartie','cup','#ff7a59'],['structure','Structuration','path','#4f9cff'],['vocab','Vocabulaire','case','#3fc294'],['figures','Figures','micro','#9d7bff']].map(([g,l,i,c])=>`<button class="cat" style="--k:${c}" data-go="${g}" ${g===cur?'aria-current="page"':''}>${ic(i)}${l}</button>`).join('')}</div>`;
+const levels=list=>`<div class="levels">${list.map(([n,t,d,done,total,lock])=>`<button class="level" ${lock?'disabled':'data-go="step"'}><span class="grow"><span class="tag">Niveau ${n}</span><b>${t}</b><span class="muted small">${d}</span>${total?`<span class="seg">${Array.from({length:total},(_,k)=>`<i class="${k<done?'on':''}"></i>`).join('')}</span>`:''}</span>${lock?'':ic('chev')}</button>`).join('')}</div>`;
 const rows=(list,go)=>`<div class="list">${list.map(([g,n,d])=>`<button class="item" ${go?`data-go="${go}"`:''}><span class="glyph">${g}</span><span class="grow"><b>${n}</b><span class="muted small">${d}</span></span>${ic('chev')}</button>`).join('')}</div>`;
 const screens={
 home:{name:'Accueil',bar:tabs('home'),html:`
- <div class="row between" style="margin-top:6px"><p class="muted">Vendredi 25 décembre</p><span class="tag">${ic('flame')}4 jours</span></div>
+ <div class="row" style="margin-top:6px;justify-content:flex-end"><span class="tag">${ic('flame')}4 jours</span></div>
  <h1>Prêt à prendre<br>la parole ?</h1>
  <div class="week">${['L','M','M','J','V','S','D'].map((d,k)=>`<span class="${k<4?'done':k===4?'now':''}"><i>${k<4?ic('check'):''}</i>${d}</span>`).join('')}</div>
  <section class="hero"><p class="small" style="opacity:.75">Ta séance du jour · 10 min</p><h2>La métaphore,<br>puis 4 défis</h2><p class="small" style="opacity:.75">Révisions · nouvelle notion · répartie</p><button class="cta" data-go="lesson">${ic('playi')}Commencer</button></section>
@@ -180,7 +196,7 @@ home:{name:'Accueil',bar:tabs('home'),html:`
  <div class="list"><button class="item" data-go="speak"><span class="glyph">${ic('micro')}</span><span class="grow"><b>Une repartie à l'oral</b><span class="muted small">Un défi de 20 secondes</span></span>${ic('chev')}</button>
  <button class="item"><span class="glyph">A</span><span class="grow"><b>Test de départ</b><span class="muted small">Pour mesurer tes progrès, 15 min</span></span>${ic('chev')}</button></div>`},
 step:{name:'Une étape',bar:tabs('step'),html:`
- ${chips('step')}<p class="tag">Figures de style · niveau 1</p><h1>Images et insistance</h1>
+ <button class="icon" data-go="figures" aria-label="Revenir aux niveaux">${ic('back')}</button><p class="tag">Figures de style · niveau 1</p><h1>Images et insistance</h1>
  <p class="muted">Fais voir ce que tu dis, et fais-le retenir.</p>
  <div class="row"><div class="seg">${[1,1,1,0,0,0,0,0,0].map(v=>`<i class="${v?'on':''}"></i>`).join('')}</div><span class="small muted">3 sur 9</span></div>
  <div class="list">${[['M','Métaphore','En cours, étape 3 sur 5'],['A','Anaphore','En apprentissage'],['H','Hyperbole','En apprentissage'],['C','Comparaison','Nouvelle'],['G','Gradation','Nouvelle'],['P','Personnification','Nouvelle'],['R','Répétition','Nouvelle']].map(([g,n,s])=>`<button class="item" data-go="lesson"><span class="glyph">${g}</span><span class="grow"><b>${n}</b><span class="muted small">${s}</span></span>${ic('chev')}</button>`).join('')}</div>`},
@@ -188,12 +204,20 @@ repartie:{name:'Répartie',bar:tabs('step'),html:`
  ${chips('repartie')}<p class="tag">Répartie · niveau 1</p><h1>Avoir la réplique</h1>
  <p class="muted">Réponds vite et juste, en famille, entre amis comme au travail.</p>
  <div class="formats"><button data-go="speak">${ic('micro')}Défi éclair</button><button>${ic('cup')}Joute</button><button>${ic('door')}Carnet</button></div>
- <h2>Les techniques</h2>${rows([['R','Reformuler','En apprentissage'],['D','Demander une précision','Nouvelle'],['Q','Retourner la question','Nouvelle'],['C','Concéder puis contrer','Nouvelle'],['S','Silence assumé','Nouvelle']])}`},
+ <h2>Ton parcours</h2>${levels([[1,'Les bases','En cours · 1 sur 5 techniques',1,5],[2,'Sous pression','Termine le niveau 1',0,0,1],[3,'Entre proches','Termine le niveau 2',0,0,1]])}`},
 structure:{name:'Structuration',bar:tabs('step'),html:`
  ${chips('structure')}<p class="tag">Structuration</p><h1>Parler clair</h1>
  <p class="muted">Organise ton idée avant qu'elle parte dans tous les sens.</p>
  <section class="hero"><p class="small" style="opacity:.75">Cadre PREP · 60 secondes</p><h2>Point, raison,<br>exemple, point</h2><button class="cta" data-go="speak">${ic('micro')}Prendre la parole</button></section>
  ${rows([['P','La fiche PREP','Comprendre le cadre, avec un exemple']])}`},
+figures:{name:'Figures',bar:tabs('step'),html:`
+ ${chips('figures')}<p class="tag">Figures de style</p><h1>Donner à voir</h1>
+ <p class="muted">Des images et des effets pour qu'on retienne ce que tu dis.</p>
+ ${levels([[1,'Images et insistance','En cours · 3 sur 9 figures',3,9],[2,'Contrastes et nuances','Termine le niveau 1',0,0,1],[3,'À toi de jouer','Termine le niveau 2',0,0,1]])}`},
+vocab:{name:'Vocabulaire',bar:tabs('step'),html:`
+ ${chips('vocab')}<p class="tag">Vocabulaire</p><h1>Le mot juste</h1>
+ <p class="muted">Troque « faire » et « dire » contre le mot précis.</p>
+ ${levels([[1,'Verbes précis','En cours · 4 sur 60 mots',1,10],[2,'Relier ses idées','Termine le niveau 1',0,0,1],[3,'Expressions','Termine le niveau 2',0,0,1]])}`},
 lesson:{name:'Leçon · l’idée',bar:action('Voir des exemples','examples'),html:`
  ${top_(0)}<p class="tag">L'idée</p><h1>La métaphore</h1>
  <p style="font-size:19px">Appelle une chose par le nom d'une autre qui lui ressemble, <strong>sans « comme »</strong>.</p>
@@ -221,12 +245,11 @@ result:{name:'Ton retour',bar:action('Continuer','home'),html:`
  run(){$('#play').onclick=()=>document.querySelectorAll('.player .wave i').forEach((b,k)=>{b.classList.remove('on');setTimeout(()=>b.classList.add('on'),k*160)})}}
 };
 function go(k){
-  document.documentElement.dataset.cat={repartie:'repartie',structure:'structure',step:'figures',lesson:'figures',examples:'figures'}[k]||'';
+  document.documentElement.dataset.cat={repartie:'repartie',structure:'structure',vocab:'vocab',figures:'figures',step:'figures',lesson:'figures',examples:'figures'}[k]||'';
   const s=screens[k];
   $('#screen').innerHTML=`<div class="view">${s.html}</div>`;
   $('#bar').innerHTML=s.bar;
-  $('#picker').innerHTML=`<button class="accent" id="acc">Couleur : ${{glass:'verre',olive:'lavande claire',lav:'lavande foncée'}[document.documentElement.dataset.acc]||'bronze'}</button>`+Object.entries(screens).map(([id,v])=>`<button data-go="${id}" aria-pressed="${id===k}">${v.name}</button>`).join('');
-  $('#acc').onclick=()=>{const d=document.documentElement.dataset;d.acc={glass:'',olive:'lav',lav:'glass'}[d.acc]??'olive';go(k)};
+  $('#picker').innerHTML=''+Object.entries(screens).map(([id,v])=>`<button data-go="${id}" aria-pressed="${id===k}">${v.name}</button>`).join('');
   s.run?.();scrollTo(0,0);
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
