@@ -168,4 +168,10 @@ Trois figures : métaphore, anaphore, hyperbole. Même règle qu'aux jalons pré
 
 ## Jalon 13 : refonte visuelle
 
-Vrai blanc, moins de bronze, effet verre, style entre tradition et modernité. Maquettes et ADR avant tout code.
+[ADR 0020](adr/0020-tradi-moderne-et-voix-au-centre.md). Passe avant le jalon 12. Référence : [maquette](maquettes/moderne/maquette.html), validée le 2026-12-25. Même règle qu'aux jalons précédents : rien n'est retiré hors des décisions de l'ADR.
+
+| Ticket | Contenu | Fait quand |
+|---|---|---|
+| T13.1 | Jetons, bronze uni, titres, icônes, effet verre, boutons désactivés, mots affichés | Contrastes AA dans les deux thèmes |
+| T13.2 | Accueil, page d'étape, leçon, auto-évaluation ; introductions réécrites et relues | Captures en clair et en sombre |
+| T13.3 | Voix par défaut, écran d'enregistrement, débit, réécoute en mémoire | L'audio n'est ni stocké ni exporté (testé) |

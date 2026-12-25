@@ -1,6 +1,10 @@
-# Design « Atelier »
+# Design « Atelier », direction tradi-moderne
+
+**L'[ADR 0020](adr/0020-tradi-moderne-et-voix-au-centre.md) l'emporte sur les maquettes et sur ce document en cas d'écart** (détails antiques et métal retirés, voix au centre).
 
 Spec de l'interface, d'après l'[ADR 0015](adr/0015-interface-atelier.md) (structure) et l'[ADR 0016](adr/0016-direction-antique.md) (direction « antique »). La spec fait foi ; la maquette [maquettes/antique](maquettes/antique/) (`ecrans.html`, `direction.html`, `logo.svg`) donne l'intention visuelle. [maquettes/atelier](maquettes/atelier/) reste la référence de la disposition des écrans que la nouvelle maquette ne montre pas. Les contenus sont fictifs.
+
+**L'[ADR 0021](adr/0021-verre-et-couleurs-par-categorie.md) fixe les couleurs et les surfaces** : il remplace les valeurs `accent` et le métal ci-dessous.
 
 ## 1. Règle générale
 
@@ -36,27 +40,20 @@ La maquette contient des raccourcis (menu « Écrans », bascule de thème, clav
 
 La carte « Session du jour » est une carte ordinaire (bord `line`, bouton `accent`).
 
-- Le thème suit `prefers-color-scheme`. Pas de réglage dans l'app.
-- Titres d'écran et de carte, chiffres romains : EB Garamond 600. Répliques : EB Garamond 500 italique. Tout le reste : Nunito. Fichiers `woff2` (latin et latin étendu) servis par l'app et préchargés par le service worker, avec leur licence SIL OFL ; jamais d'appel à un service tiers.
+- Thème au choix dans Réglages : Auto (suit `prefers-color-scheme`, par défaut), Clair ou Sombre. Gardé dans le profil, appliqué dès l'ouverture sans flash, `theme-color` compris.
+- Grands titres : EB Garamond 600. Répliques : EB Garamond 500 italique. Tout le reste : Nunito. Fichiers `woff2` (latin et latin étendu) servis par l'app et préchargés par le service worker, avec leur licence SIL OFL ; jamais d'appel à un service tiers.
 - Tailles en `rem` (NF-05) : titre d'écran 40 (32 pendant un exercice), titre de carte 28, réplique 27, corps 15 à 17 (champs 17 au moins), secondaire 13 à 14.
 - Espacements sur une base de 4 px, marge d'écran 24 (18 sous 380 px de large). Rayons : cartes, champs et boutons 8 ; pastilles et cases de la semaine rondes.
 - Bouton principal 54 px de haut ; toute cible 44 px au moins. Largeur maximale 430 px, centrée. Marges de sécurité iOS respectées.
 - Le manifeste et `theme-color` suivent le fond. L'icône de l'app est [logo.svg](maquettes/antique/logo.svg), avec la marge nécessaire pour la version maskable. C'est la colonne T : un chapiteau ionique dont les volutes forment la barre du T, en métal doré sur fond sombre (`#0e0d0b` pour les marges des icônes), dans les deux thèmes.
-- Icônes d'onglets au trait (1,6) : temple (Accueil), chemin (Parcours), trois colonnes de hauteur croissante (Progression), curseurs (Réglages).
+- Icônes d'onglets au trait (1,6) : maison (Accueil), chemin (Parcours), trois colonnes de hauteur croissante (Progression), curseurs (Réglages).
 
-### Détails antiques
+### Détails ([ADR 0020](adr/0020-tradi-moderne-et-voix-au-centre.md))
 
-- Un laurier à côté du nombre de jours d'affilée, et nulle part ailleurs.
-- Chiffres romains pour les niveaux et les étapes (session, parcours), avec le nombre en chiffres arabes pour les lecteurs d'écran. Jamais pour les notes, durées, comptes ou chronos.
+- Bronze uni, sans dégradé ni reflet. Désactivé : gris neutre.
 - La réplique de l'autre : entre guillemets « », italique, filet `accent` à gauche.
-- Pas de colonnes, de textures ni d'autre décor.
-
-### Métal ([ADR 0017](adr/0017-metal-et-mouvement.md))
-
-- `metal` clair : `linear-gradient(105deg, #62430a 0%, #8a5f14 24%, #996d1e 44%, #996d1e 52%, #8a5f14 70%, #5e3f08 100%)`, texte blanc. Aucun point sous le texte plus clair que `#996d1e`.
-- `metal` sombre : `linear-gradient(105deg, #b88f45 0%, #d9b36c 24%, #f3da9e 46%, #f3da9e 52%, #d9b36c 70%, #b88f45 100%)`, texte `on-accent`.
-- Filet de lumière en haut et ombre en bas (intérieurs), ombre portée légère sous le bouton principal.
-- Sur : bouton principal, jours cochés, segments des notes, barres de progression et du chrono, trait d'onglet actif, laurier. Texte et icônes en `accent` uni.
+- Effet verre sur la barre d'onglets et la barre d'action seulement, opaque en repli.
+- Étapes et niveaux en chiffres arabes. Pas de laurier, de temple ni d'autre décor.
 
 ### Mouvement
 
@@ -65,17 +62,15 @@ La carte « Session du jour » est une carte ordinaire (bord `line`, bouton `acc
 | Arrivée sur un écran à onglets | éléments en cascade (fondu et 14 px), 60 ms d'écart | 450 ms |
 | Appui sur un bouton ou une ligne | échelle 0,97 | 120 ms |
 | Changement d'onglet | trait qui glisse, icône qui rebondit | 350 à 400 ms |
-| Accueil | laurier feuille par feuille, jours cochés un à un, jour en cours qui respire | moins de 1,5 s, puis calme |
-| Bouton principal | reflet qui passe | toutes les 6 s |
+| Accueil | jours cochés un à un, jour en cours qui respire | moins de 1,5 s, puis calme |
 | Réplique | fondu et filet qui descend ; elle est lisible dès le départ du chrono | 250 ms |
 | 5 dernières secondes | barre ou anneau et nombre en `late`, le nombre bat | 1 s par battement |
 | Feedback | piste d'abord, puis les segments se remplissent | moins de 1,5 s |
-| Clôture de session | grande couronne de laurier, puis titre, semaine et point fort en cascade | moins de 2 s |
+| Clôture de session | coche qui se dessine, puis titre, semaine et point fort en cascade | moins de 2 s |
 
 - Une animation ne bloque jamais un geste, et ne retarde ni le chrono ni la saisie.
 - Elle joue à l'arrivée, pas à chaque mise à jour de l'écran.
 - `prefers-reduced-motion` : tout est immédiat.
-- Laurier : couronne ouverte en haut, deux rameaux de feuilles pleines, en `metal` ; il remplace le laurier au trait.
 
 ## 4. Composants
 
